@@ -205,3 +205,7 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+**/trained_models
+**/test_2025*
+**/test_2026*
+**/models
