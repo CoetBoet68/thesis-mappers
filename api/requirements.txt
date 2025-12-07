@@ -11,3 +11,6 @@ transformers==4.45.0
 pydantic==2.9.0
 typing_extensions==4.12.2
 sentencepiece
+tiktoken
+protobuf
+accelerate>=0.26.0
