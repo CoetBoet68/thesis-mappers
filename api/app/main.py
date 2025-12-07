@@ -33,7 +33,6 @@ async def on_startup() -> None:
     load_model()
     await init_db_pool()
 
-    # WARMUP inference (tiny)
     try:
         logger.info("[App] Warmup: running dummy inference...")
         _, _, latency = infer_mapping(

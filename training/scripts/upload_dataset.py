@@ -69,7 +69,7 @@ def upload_dataset(conn, version: str, source_prefix: str = "initial_csv"):
             try:
                 target = json.loads(target_raw)
             except json.JSONDecodeError as e:
-                print(f"[ERROR] Invalid JSON in {csv_path}: {e} -- {target_raw}")
+                print(f"[ERROR] Invalid JSON in {csv_path}: {e} --  {target_raw}")
                 continue
 
             cur.execute(

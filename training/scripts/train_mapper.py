@@ -197,7 +197,7 @@ def build_hf_dataset(
         wrapped_inputs,
         targets,
         intents,
-        test_size=0.25,
+        test_size=0.15,
         random_state=cfg.seed,
         shuffle=True,
     )
