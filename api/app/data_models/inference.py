@@ -7,6 +7,7 @@ from pydantic import BaseModel, Field
 
 
 class InferenceRequest(BaseModel):
+    conversation: bool = False
     intent: str = Field(..., description="Intent name to select the mapping prompt")
     prompt: str = Field(..., description="User request to map")
     ref_date: Optional[datetime] = Field(
