@@ -5,12 +5,19 @@ from dataclasses import dataclass
 
 from dotenv import load_dotenv
 
-load_dotenv(override=True)
+load_dotenv()
 
 
-@dataclass
+def _required(name: str) -> str:
+    value = os.getenv(name)
+    if not value or not value.strip():
+        raise RuntimeError(f"Missing required setting: {name}")
+    return value
+
+
+@dataclass(repr=False)
 class Settings:
-    api_key: str | None
+    api_key: str
 
     db_host: str
     db_port: int
@@ -34,12 +41,12 @@ class Settings:
     @classmethod
     def from_env(cls) -> "Settings":
         return cls(
-            api_key=os.getenv("API_KEY") or None,
-            db_host=os.getenv("DB_HOST", "localhost"),
+            api_key=_required("API_KEY"),
+            db_host=_required("DB_HOST"),
             db_port=int(os.getenv("DB_PORT", "5432")),
-            db_user=os.getenv("DB_USER", "postgres"),
-            db_password=os.getenv("DB_PASSWORD", "postgres"),
-            db_name=os.getenv("DB_NAME", "postgres"),
+            db_user=_required("DB_USER"),
+            db_password=_required("DB_PASSWORD"),
+            db_name=_required("DB_NAME"),
             scw_endpoint=os.getenv("SCW_S3_ENDPOINT") or None,
             scw_region=os.getenv("SCW_S3_REGION", "pl-waw"),
             scw_access_key=os.getenv("SCW_S3_ACCESS_KEY") or None,
