@@ -7,7 +7,7 @@ import logging
 
 from .config import settings
 
-logger = logging.getLogger("bert.db")
+logger = logging.getLogger("mapper.db")
 
 _DB_POOL: Optional[asyncpg.Pool] = None
 
@@ -19,37 +19,18 @@ async def init_db_pool() -> asyncpg.Pool:
         logger.info("[DB] Pool already exists, returning existing pool.")
         return _DB_POOL
 
-    logger.info(
-        "[DB] Creating connection pool with:\n"
-        f"       host={settings.db_host}\n"
-        f"       port={settings.db_port}\n"
-        f"       user={settings.db_user}\n"
-        f"       db={settings.db_name}"
+    # asyncpg reads PGSSLMODE and PGSSLROOTCERT directly from the process environment.
+    _DB_POOL = await asyncpg.create_pool(
+        host=settings.db_host,
+        port=settings.db_port,
+        user=settings.db_user,
+        password=settings.db_password,
+        database=settings.db_name,
+        min_size=1,
+        max_size=10,
     )
-
-    try:
-        _DB_POOL = await asyncpg.create_pool(
-            host=settings.db_host,
-            port=settings.db_port,
-            user=settings.db_user,
-            password=settings.db_password,
-            database=settings.db_name,
-            min_size=1,
-            max_size=10,
-        )
-        logger.info("[DB] Connection pool successfully created.")
-        return _DB_POOL
-
-    except Exception as e:
-        logger.error(
-            "[DB] FAILED to create connection pool.\n"
-            f"       host={settings.db_host}\n"
-            f"       port={settings.db_port}\n"
-            f"       user={settings.db_user}\n"
-            f"       db={settings.db_name}\n"
-            f"       error={e}"
-        )
-        raise
+    logger.info("[DB] Connection pool successfully created.")
+    return _DB_POOL
 
 
 async def get_db_pool() -> asyncpg.Pool:
@@ -73,6 +54,6 @@ async def close_db_pool() -> None:
         await _DB_POOL.close()
         logger.info("[DB] DB pool closed successfully.")
     except Exception as e:
-        logger.error(f"[DB] Error closing pool: {e}")
+        logger.error("[DB] Error closing pool: %s", type(e).__name__)
 
     _DB_POOL = None
