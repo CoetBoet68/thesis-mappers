@@ -165,6 +165,7 @@ CONTRACTS = {
 OPERATIONS = {
     "jira_context": {
         "issues": 0,
+        "tasks": 0,
         "remaining": 0,
         "activity": 0,
         "assigned": 0,
@@ -181,6 +182,7 @@ OPERATIONS = {
         "authored": 0,
         "assigned pulls": 0,
         "reviews": 0,
+        "required": 0,
         "recent pulls": 0,
     },
     "github_action": {"post": 3, "draft": 2},
