@@ -1,4 +1,5 @@
 """Training contract for the mapper. Resource scope comes from the signed-in connection."""
+
 from datetime import datetime
 import re
 from typing import Annotated, Literal
@@ -35,9 +36,14 @@ def check_bounds(lower: str | None, upper: str | None, *, date_only=False) -> No
     def parse(value):
         if value is None:
             return None
-        if len(value) > 40 or not re.fullmatch(
-            r"\d{4}-\d\d-\d\d(?:T\d\d:\d\d(?::\d\d(?:\.\d{1,6})?)?(?:Z|[+-]\d\d:\d\d)?)?", value
-        ) or (len(value) == 10 and not date_only):
+        if (
+            len(value) > 40
+            or not re.fullmatch(
+                r"\d{4}-\d\d-\d\d(?:T\d\d:\d\d(?::\d\d(?:\.\d{1,6})?)?(?:Z|[+-]\d\d:\d\d)?)?",
+                value,
+            )
+            or (len(value) == 10 and not date_only)
+        ):
             raise ValueError("Expected an ISO date and time.")
         stamp = datetime.fromisoformat(value)
         if date_only and stamp.date() == datetime.max.date():
@@ -67,9 +73,16 @@ class Search(Fields):
     @model_validator(mode="after")
     def filters(self):
         check_bounds(self.created_from, self.created_to, date_only=True)
-        if self.issue_id and (self.assigned_to_me or self.issue_types or self.text
-                              or self.created_from or self.created_to):
-            raise ValueError("Exact issue lookup cannot be combined with search filters.")
+        if self.issue_id and (
+            self.assigned_to_me
+            or self.issue_types
+            or self.text
+            or self.created_from
+            or self.created_to
+        ):
+            raise ValueError(
+                "Exact issue lookup cannot be combined with search filters."
+            )
         return self
 
 
@@ -91,7 +104,9 @@ class IssueComment(Fields):
 class PullList(Fields):
     repo: Repo | None = None
     state: Literal["open", "closed", "all"] = "open"
-    pull_filter: Literal["required", "requested", "unreviewed", "authored", "assigned"] | None = None
+    pull_filter: (
+        Literal["required", "requested", "unreviewed", "authored", "assigned"] | None
+    ) = None
 
     @model_validator(mode="after")
     def filters(self):
@@ -145,7 +160,67 @@ CONTRACTS = {
 }
 
 
+# Owner corrections for meeting-v1 retain the exact arguments produced by FLAN.
+# They are stored for review only. No correction is ever dispatched to a provider.
+OPERATIONS = {
+    "jira_context": {
+        "issues": 0,
+        "remaining": 0,
+        "activity": 0,
+        "assigned": 0,
+        "jira recent": 0,
+        "search": 1,
+        "issue": 1,
+        "comments": 1,
+        "comments on selection": 0,
+    },
+    "jira_action": {"create": 1, "jira comment": 2},
+    "github_context": {
+        "pull": 2,
+        "pulls": (0, 1),
+        "authored": 0,
+        "assigned pulls": 0,
+        "reviews": 0,
+        "recent pulls": 0,
+    },
+    "github_action": {"post": 3, "draft": 2},
+    "calendar_context": {"events": 0, "next": 1, "days": 1, "day": 1},
+    "calendar_action": {"book": 3, "missing time": 0},
+}
+DIALOGUE = {
+    "complete": 1,
+    "select": 1,
+    "repeat": 0,
+    "group": 0,
+    "chat": 0,
+    "notes": 0,
+    "brief": 0,
+    "clarify": 0,
+}
+
+
 def validate_target(intent: str, target: dict) -> None:
+    if "operation" in target:
+        op = target["operation"]
+        args = target.get("arguments")
+        if (
+            set(target) != {"operation", "arguments"}
+            or not isinstance(op, str)
+            or not isinstance(args, list)
+        ):
+            raise ValueError("Expected operation and arguments.")
+        size = OPERATIONS.get(intent, {}).get(op, DIALOGUE.get(op))
+        if (
+            size is None
+            or len(args) not in (size if isinstance(size, tuple) else (size,))
+            or not all(
+                isinstance(v, str) and v.strip() and len(v) <= 2000 for v in args
+            )
+        ):
+            raise ValueError(
+                "Check intent, operation and the number of literal arguments."
+            )
+        return
     fields = target.copy()
     endpoint = fields.pop("endpoint", None)
     if not isinstance(endpoint, str) or endpoint not in CONTRACTS:
