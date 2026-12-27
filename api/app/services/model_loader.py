@@ -10,6 +10,7 @@ from transformers import AutoModelForSeq2SeqLM, AutoTokenizer, T5Tokenizer
 
 from app.core.config import settings
 from app.services.prompts import build_instruction
+from app.services.jira import map_jira
 
 import logging
 
@@ -176,7 +177,12 @@ def infer_mapping(
     """
     Returns (raw_output_str, parsed_json_or_none, latency_seconds)
     """
-    from time import time
+    from time import perf_counter, time
+
+    if intent in {"jira_context", "jira_action"}:
+        start = perf_counter()
+        mapping = map_jira(intent, prompt, ref_date)
+        return json.dumps(mapping, ensure_ascii=False), mapping, perf_counter() - start
 
     if _MODEL is None or _TOKENIZER is None:
         load_model()

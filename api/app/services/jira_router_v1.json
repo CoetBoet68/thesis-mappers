@@ -1,0 +1,108 @@
+{
+  "C": 0.1,
+  "classes": {
+    "/jira/issues/comments:add": {
+      "bias": -3.36532617,
+      "weights": {
+        "colon": -0.61369501,
+        "comment": 1.31722424,
+        "date": -0.00928863,
+        "empty_body": -1.83982322,
+        "issue_noun": -0.7025912,
+        "key": 3.08833358,
+        "literal": 1.02918231,
+        "multiple_keys": -2.36193921,
+        "new_or_write": 0.50217649,
+        "ordered": -0.77811448,
+        "read": -0.88161947,
+        "topic": -0.28915443,
+        "type": -1.30428066,
+        "uncertain": -0.53402055,
+        "write": 2.99511997
+      }
+    },
+    "/jira/issues/comments:list": {
+      "bias": 0.416809,
+      "weights": {
+        "colon": -0.76137802,
+        "comment": 1.21097429,
+        "date": -0.30033997,
+        "empty_body": -0.29590674,
+        "issue_noun": -0.25369879,
+        "key": 2.45776061,
+        "literal": -1.0086252,
+        "multiple_keys": -0.14215927,
+        "new_or_write": -0.26098589,
+        "ordered": 1.05822234,
+        "read": 0.62630794,
+        "topic": -0.32146016,
+        "type": -0.62975717,
+        "uncertain": -1.64300461,
+        "write": -3.27380626
+      }
+    },
+    "/jira/issues:create": {
+      "bias": -0.73379561,
+      "weights": {
+        "colon": 0.14751826,
+        "comment": -1.94079119,
+        "date": -0.703284,
+        "empty_body": -0.06030203,
+        "issue_noun": -0.35060844,
+        "key": -1.22096371,
+        "literal": -0.19341805,
+        "multiple_keys": -0.03924099,
+        "new_or_write": 1.70972482,
+        "ordered": -0.02205916,
+        "read": -0.89069776,
+        "topic": -0.54476049,
+        "type": 2.21360721,
+        "uncertain": -2.22610018,
+        "write": 1.97209695
+      }
+    },
+    "/jira/issues:search": {
+      "bias": 3.44336656,
+      "weights": {
+        "colon": -0.3146294,
+        "comment": -3.02161529,
+        "date": 0.8882102,
+        "empty_body": -0.01034888,
+        "issue_noun": 0.91683775,
+        "key": -1.19202789,
+        "literal": 0.27662153,
+        "multiple_keys": -0.01076704,
+        "new_or_write": -1.43893355,
+        "ordered": -0.38007212,
+        "read": 0.13371912,
+        "topic": 0.65820574,
+        "type": 0.42923472,
+        "uncertain": -1.73845975,
+        "write": -2.50343568
+      }
+    },
+    "clarify": {
+      "bias": 0.23894623,
+      "weights": {
+        "colon": 1.54218417,
+        "comment": 2.43420796,
+        "date": 0.12470241,
+        "empty_body": 2.20638087,
+        "issue_noun": 0.39006067,
+        "key": -3.13310259,
+        "literal": -0.10376059,
+        "multiple_keys": 2.55410651,
+        "new_or_write": -0.51198188,
+        "ordered": 0.12202342,
+        "read": 1.01229017,
+        "topic": 0.49716934,
+        "type": -0.7088041,
+        "uncertain": 6.14158509,
+        "write": 0.81002502
+      }
+    }
+  },
+  "examples": 15000,
+  "threshold": 0.9,
+  "version": 1
+}
