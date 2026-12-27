@@ -12,8 +12,8 @@ from typing import Dict, List, Tuple
 
 import boto3
 from dotenv import load_dotenv
+from reviewed import load_approved, model_files
 import numpy as np
-import psycopg2
 from sklearn.model_selection import train_test_split
 from datasets import Dataset, DatasetDict
 
@@ -94,48 +94,14 @@ def load_env():
     load_dotenv()
 
 
-def get_pg_conn():
-    return psycopg2.connect(
-        host=os.getenv("POSTGRES_HOST"),
-        port=os.getenv("POSTGRES_PORT"),
-        dbname=os.getenv("POSTGRES_DB"),
-        user=os.getenv("POSTGRES_USER"),
-        password=os.getenv("POSTGRES_PASSWORD"),
+def fetch_dataset() -> Tuple[List[str], List[str], List[str], List[str]]:
+    examples = load_approved()
+    return (
+        [x.ref_date.isoformat(sep=" ") for x in examples],
+        [x.intent for x in examples],
+        [x.prompt for x in examples],
+        [json.dumps(x.target, separators=(",", ":"), sort_keys=True) for x in examples],
     )
-
-
-def fetch_dataset(conn) -> Tuple[List[str], List[str], List[str], List[str]]:
-    with conn.cursor() as cur:
-        cur.execute(
-            "SELECT ref_date, intent, prompt, target FROM mapper_training ORDER BY id"
-        )
-        rows = cur.fetchall()
-
-    if not rows:
-        raise RuntimeError("No data found in mapper_training. Upload dataset first.")
-
-    ref_dates: List[str] = []
-    intents: List[str] = []
-    prompts: List[str] = []
-    targets: List[str] = []
-
-    for ref_date, intent, prompt, target in rows:
-        if hasattr(ref_date, "isoformat"):
-            ref_dates.append(ref_date.isoformat(sep=" "))
-        else:
-            ref_dates.append(str(ref_date))
-
-        intents.append(intent)
-        prompts.append(prompt)
-        try:
-            parsed = json.loads(target) if isinstance(target, str) else target
-            targets.append(
-                json.dumps(parsed, separators=(",", ":"), sort_keys=True)
-            )
-        except Exception:
-            targets.append(str(target))
-
-    return ref_dates, intents, prompts, targets
 
 
 def ask_model_name() -> str:
@@ -663,32 +629,20 @@ def upload_to_s3(local_dir: Path, run_name: str):
     base_key_prefix = f"{prefix}/{run_name}" if prefix else run_name
     print(f"[INFO] Uploading model to s3://{bucket}/{base_key_prefix}/")
 
-    for root, _, files in os.walk(local_dir):
-        root_path = Path(root)
-        for f in files:
-            full_path = root_path / f
-            rel_path = full_path.relative_to(local_dir)
-            key = f"{base_key_prefix}/{rel_path.as_posix()}"
-            s3.upload_file(str(full_path), bucket, key)
-
+    # Reports contain individual predictions. Keep them, logs and checkpoints local.
+    for path in model_files(local_dir):
+        s3.upload_file(str(path), bucket, f"{base_key_prefix}/{path.name}")
     print("[OK] Upload complete.")
 
 
 def main():
     load_env()
+    ref_dates, intents, prompts, targets = fetch_dataset()
     cfg = build_train_config()
     model_type = get_model_type(cfg.model_name)
 
     print(f"\n[INFO] Config: {cfg}")
     print(f"[INFO] Detected model type: {model_type}")
-
-    conn = get_pg_conn()
-    try:
-        ref_dates, intents, prompts, targets = fetch_dataset(conn)
-    finally:
-        conn.close()
-
-    print(f"[INFO] Loaded {len(prompts)} examples from mapper_training")
 
     wrapped_inputs = [
         build_instruction(intent, prompt, ref_date)
@@ -777,15 +731,17 @@ def main():
 
     trainer.save_model()
     tokenizer.save_pretrained(output_dir)
+    with (output_dir / "manifest.json").open("w", encoding="utf-8") as file:
+        json.dump({"run_name": run_name, "reviewed_dataset_sha256": os.environ["REVIEWED_SHA256"]}, file)
 
     print("[INFO] Training finished. Evaluating on validation set...")
 
     if model_type == "seq2seq":
-        exact, field_metrics, examples, preds, labels = evaluate_metrics_seq2seq(
+        exact, field_metrics, _, preds, labels = evaluate_metrics_seq2seq(
             trainer, tokenized_ds["validation"], tokenizer, cfg
         )
     else:
-        exact, field_metrics, examples, preds, labels = evaluate_metrics_causal(
+        exact, field_metrics, _, preds, labels = evaluate_metrics_causal(
             model, tokenizer, ds["validation"], cfg
         )
 
@@ -832,12 +788,6 @@ def main():
         f"  Field accuracy:    {field_metrics['field_accuracy']:.3f}\n"
         f"  JSON parse rate:   {field_metrics['json_parse_rate']:.3f}"
     )
-
-    print("\n[SAMPLES]")
-    for i, (pred, label) in enumerate(examples, start=1):
-        print(f"  Example {i}:")
-        print(f"    PRED: {pred}")
-        print(f"    GOLD: {label}")
 
     print(f"\nArtifacts in: {report_dir}")
     print("  - metrics.json")

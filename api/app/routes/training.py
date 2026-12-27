@@ -1,11 +1,12 @@
 from __future__ import annotations
 
-from datetime import datetime, timezone
-from fastapi import APIRouter, Depends
 import json
+from datetime import datetime, timezone
 
-from app.core.security import verify_api_key
+from fastapi import APIRouter, Depends, HTTPException, Response
+
 from app.core.db import get_db_pool
+from app.core.security import verify_api_key
 from app.data_models.training import TrainingExampleIn, TrainingExampleOut
 
 router = APIRouter(
@@ -15,45 +16,44 @@ router = APIRouter(
 )
 
 
-def _to_utc_naive(dt: datetime) -> datetime:
-    if dt.tzinfo is None:
-        return dt
-    return dt.astimezone(timezone.utc).replace(tzinfo=None)
-
-
-@router.post("", response_model=TrainingExampleOut, status_code=201)
-async def add_training_example(payload: TrainingExampleIn) -> TrainingExampleOut:
+@router.post(
+    "", response_model=TrainingExampleOut, status_code=201,
+    responses={200: {"model": TrainingExampleOut, "description": "Already stored"},
+               409: {"description": "The input has a different target"}},
+)
+async def add_training_example(payload: TrainingExampleIn, response: Response) -> TrainingExampleOut:
     pool = await get_db_pool()
-
-    ref_date = _to_utc_naive(payload.ref_date)
-    date_added = payload.created_at or datetime.now(timezone.utc)
-    date_added = _to_utc_naive(date_added)
-
-    async with pool.acquire() as conn:
+    date_added = payload.created_at or datetime.now(timezone.utc).replace(tzinfo=None)
+    target = json.dumps(payload.target, allow_nan=False)
+    async with pool.acquire() as conn, conn.transaction(isolation="read_committed"):
+        # The service role can only SELECT and INSERT. Serialise equal prompts
+        # through commit so a concurrent retry observes the first insertion.
+        await conn.execute(
+            "SELECT pg_advisory_xact_lock(hashtextextended($1, 742))", payload.prompt
+        )
         row = await conn.fetchrow(
             """
-            INSERT INTO mapper_training (ref_date, intent, prompt, target, source, date_added)
-            VALUES ($1, $2, $3, $4::jsonb, $5, $6)
-            RETURNING id, ref_date, intent, prompt, target, source, date_added
+            SELECT id, ref_date, intent, prompt, target, source, date_added, target = $4::jsonb AS same
+              FROM mapper_training
+             WHERE prompt = $1 AND intent = $2 AND ref_date = $3
+             ORDER BY same, id LIMIT 1
             """,
-            ref_date,
-            payload.intent,
-            payload.prompt,
-            json.dumps(payload.target),   # dict -> JSON string
-            payload.source or "chat",
-            date_added,
+            payload.prompt, payload.intent, payload.ref_date, target,
         )
-
-    target_value = row["target"]
-    if isinstance(target_value, str):
-        target_value = json.loads(target_value)
-
-    return TrainingExampleOut(
-        id=row["id"],
-        ref_date=row["ref_date"],
-        intent=row["intent"],
-        prompt=row["prompt"],
-        target=target_value,
-        source=row["source"],
-        date_added=row["date_added"],
-    )
+        if row is not None:
+            if not row["same"]:
+                raise HTTPException(409, "Conflicting correction. Review the existing example first.")
+            response.status_code = 200
+        else:
+            row = await conn.fetchrow(
+                """
+                INSERT INTO mapper_training (ref_date, intent, prompt, target, source, date_added)
+                VALUES ($1, $2, $3, $4::jsonb, $5, $6)
+                RETURNING id, ref_date, intent, prompt, target, source, date_added
+                """,
+                payload.ref_date, payload.intent, payload.prompt, target, payload.source, date_added,
+            )
+    result = dict(row)
+    if isinstance(result["target"], str):
+        result["target"] = json.loads(result["target"])
+    return TrainingExampleOut(**result)
