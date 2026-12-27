@@ -41,7 +41,8 @@ _UNSUPPORTED = re.compile(
     r"\b(?:tomorrow|next (?:week|month)|due (?:by|on)|assigned to|assign to|"
     r"priority|status|unresolved|unassigned|overdue|earlier than|later than|since|before \d{4}|"
     r"after \d{4}|last year|in (?:january|february|march|april|may|june|july|august|september|october|november|december)|(?:mon|tues|wednes|thurs|fri|satur|sun)day)\b"
-    r"|\b\d{1,4}[-/]\d{1,2}[-/]\d{1,4}\b",
+    r"|\b\d{1,4}[-/]\d{1,2}[-/]\d{1,4}\b"
+    r"|\b(?:days? ago|(?:past|last|next) \w+ days?)\b",
     re.IGNORECASE,
 )
 _ASC = re.compile(
@@ -72,7 +73,7 @@ def _days(command: str, ref: str | None) -> dict:
         start, end = map(date.fromisoformat, tokens)
     elif len(tokens) != 1:
         raise ValueError("Multiple dates")
-    elif tokens[0][0].isdigit():
+    elif re.fullmatch(r"\d{4}-\d\d-\d\d", tokens[0]):
         start = end = date.fromisoformat(tokens[0])
     else:
         if not ref:
@@ -95,6 +96,8 @@ def _days(command: str, ref: str | None) -> dict:
         elif token.endswith("days ago"):
             n = token.split()[0]
             count = int(n) if n.isdigit() else {"two": 2, "three": 3, "seven": 7}[n]
+            if not count:
+                raise ValueError("Invalid day offset")
             start = end = today - timedelta(days=count)
         elif token.endswith("days"):
             n = token.split()[1]
@@ -184,7 +187,16 @@ def _search(command: str, value: str | None, ref: str | None) -> dict | None:
 
 
 def _comments(command: str, key: str) -> dict | None:
-    if not NOTE.search(command) or _DATE.search(command):
+    if not NOTE.search(command) or _DATE.search(command) or _UNSUPPORTED.search(command):
+        return None
+    # This endpoint lists one entire thread. Never broaden a qualified
+    # request into an unrestricted list by dropping its author, phrase or cap.
+    if re.search(
+        r"\b(?:by (?!creat(?:ed|ion)\b)|authored|my|mine|since|mention\w*|contain\w*|matching|"
+        r"(?:comments?|repl(?:y|ies)) (?:about|with)|\d+)\b",
+        KEY.sub("", command),
+        re.IGNORECASE,
+    ):
         return None
     # Resolve a single directional phrase before checking for conflicting orders.
     older = r"(?:oldest|earliest|least recent|old)"
@@ -229,7 +241,11 @@ def _write_parts(prompt: str, endpoint: str) -> tuple[str, str] | None:
     )
     match = re.search(marker, prompt, re.IGNORECASE)
     if match:
-        return prompt[: match.start()], prompt[match.end() :]
+        # "Update ABC-1 with note ..." needs the field name to distinguish
+        # adding a comment from editing the issue. Never include it in the body.
+        named_note = endpoint == ADD and match[0].lower().startswith("with ")
+        end = match.end() if named_note else match.start()
+        return prompt[:end], prompt[match.end() :]
     if endpoint == CREATE:
         match = re.search(
             r"\b(?:bug|task|feature|story)\s+(?:in jira\s+)?(?:for|to|about)\s+",
@@ -247,7 +263,12 @@ def _second_command(text: str) -> bool:
     text = re.sub(
         r"\b(?:the|our|a|event|change|activity|audit) log\b", "", text, flags=re.IGNORECASE
     )
-    text = re.sub(r"\b(?:an|the|our) update (?:for|from|about)\b", "", text, flags=re.IGNORECASE)
+    text = re.sub(
+        r"\b(?:an|the|our) update(?=[.!?]| (?:for|from|about)\b)",
+        "",
+        text,
+        flags=re.IGNORECASE,
+    )
     segments = re.split(r"[.!?]\s+", text)
     commands = re.compile(
         r"\b(?:post|create|file|open|delete|leave|comment|add|write|show|fetch|list|schedule|make|another|"
@@ -279,12 +300,38 @@ def _missing_payload(outside: str, value: str) -> bool:
     )
 
 
+def _read_features(prompt: str) -> str:
+    """Disambiguate the grammatical roles of topics for the existing classifier."""
+    # A fronted topic before an explicit key describes the conversation.
+    # Keep every word for validation. Only the routing features distinguish
+    # this use of "about" from a filter after "find tasks about ...".
+    if NOTE.search(prompt):
+        lead = re.match(r"^about (?:the |our )?[\w -]{1,60},\s+", prompt, re.IGNORECASE)
+        if lead and KEY.match(prompt, lead.end()):
+            return prompt[len("about ") :]
+    # In a simple issue search the second word of a phrase can be a noun
+    # such as "record" or "report", even when it also names a write action.
+    term = re.fullmatch(
+        r"((?:list|find|show|check|get|search) (?:jira )?"
+        r"(?:issues|tickets|tasks|features|bugs|stories) (?:containing|mentioning|matching|for) )"
+        r"([a-z]+(?: [a-z]+){1,5})[.?]?",
+        prompt,
+        re.IGNORECASE,
+    )
+    if term and WRITE.search(term[2]) and not re.search(
+        r"\b(?:and|then|also|plus|next|afterwards|my|me|assigned)\b", term[2], re.I
+    ):
+        return f'{term[1]}"{term[2]}"'
+    return prompt
+
+
 def map_jira(intent: str, prompt: str, ref_date: str | None = None, *, weights=None) -> dict | None:
     """Map one explicit English request. Never fall back to generated ticket IDs or write text."""
     prompt = prompt.strip()
     if not prompt or len(prompt) > 4096 or "\x00" in prompt:
         return None
-    endpoint = route(intent, prompt, weights)
+    routing_text = _read_features(prompt) if intent == "jira_context" else prompt
+    endpoint = route(intent, routing_text, weights)
     if not endpoint:
         return None
     literals = list(QUOTE.finditer(prompt))
@@ -316,7 +363,7 @@ def map_jira(intent: str, prompt: str, ref_date: str | None = None, *, weights=N
             # may follow a quoted summary. Reject unrestricted trailing commands.
             destination = r"(?:to|in|on) (?:our |the )?(?:jira|backlog|board|jira board)"
             kind = r"(?:a |an |the )?(?:new )?(?:jira )?(?:task|story|bug|feature)"
-            field = r"(?:its |the |a |this )?(?:title|summary|name)"
+            field = r"(?:its |the |a |this )?(?:exact )?(?:title|summary|name)"
             declaration = rf"(?:as (?:{kind}|{field})|(?:as )?{field} (?:of|for|on) {kind})"
             suffix = rf"(?:{destination}(?: {declaration})?|{declaration}(?: {destination})?)"
             if not re.fullmatch(suffix, after.strip(" .?!"), re.IGNORECASE):
@@ -324,6 +371,15 @@ def map_jira(intent: str, prompt: str, ref_date: str | None = None, *, weights=N
     if value == "" or re.search('[“”"]', command) or _UNCERTAIN.search(command):
         return None
     outside = QUOTE.sub("", prompt)
+    if endpoint == COMMENTS:
+        # A sentence-initial lead-in is not a second request. Keep the
+        # sentence break so "Delete the issue. Go ahead and list..." fails.
+        outside = re.sub(
+            r"(^|[.!?]\s+)(?:please )?go ahead and (?=(?:list|show|read|fetch|get|display)\b)",
+            r"\1",
+            outside,
+            flags=re.IGNORECASE,
+        )
     if _COMPOUND.search(outside) or _second_command(outside) or ";" in outside:
         return None
     if (
