@@ -79,6 +79,29 @@ class JiraTests(unittest.TestCase):
         mapped = context("Find bugs about caching created today", "2029-01-01T01:00:00+02:00")
         self.assertEqual(mapped["created_from"], "2028-12-31T00:00:00Z")
 
+    def test_relative_numeric_offsets_do_not_become_iso_dates(self):
+        for days in ("2", "two"):
+            result = context(f"List bugs filed {days} days ago")
+            self.assertEqual(result["created_from"], "2028-02-28T00:00:00Z")
+            self.assertEqual(result["created_to"], "2028-02-28T23:59:59Z")
+        for prompt in (
+            "List bugs filed 0 days ago",
+            "List bugs filed 4000 days ago",
+            "List bugs filed fifty days ago",
+            "Show issues filed since 2 days ago",
+            "Find tasks in the past 3000 days",
+        ):
+            with self.subTest(prompt=prompt):
+                self.assertIsNone(context(prompt))
+
+    def test_write_terms_used_as_search_nouns(self):
+        for text, phrase in (
+            ("Check Jira issues for sales report", "sales report"),
+            ("Find Jira issues containing service record", "service record"),
+        ):
+            self.assertEqual(context(text), {"endpoint": SEARCH, "text": phrase})
+        self.assertIsNone(context("Show bugs containing logs and open a task"))
+
     def test_invalid_or_ambiguous_search(self):
         for text in [
             "Which bugs were filed today and yesterday?",
@@ -107,6 +130,48 @@ class JiraTests(unittest.TestCase):
             if order:
                 expected["orderBy"] = "created " + order
             self.assertEqual(context("Read comments on duo9-4466" + suffix), expected)
+
+    def test_comment_requests_after_a_preface(self):
+        for prompt, direction in (
+            ("About our demonstration, EX-41 is our ticket. Read its comments.", None),
+            ("The ticket is ex-41. Please go ahead and list replies, newest first.", "DESC"),
+            ("Go ahead and show replies to EX-41 oldest first.", "ASC"),
+        ):
+            expected = {"endpoint": COMMENTS, "issue_id": "EX-41"}
+            if direction:
+                expected["orderBy"] = f"created {direction}"
+            with self.subTest(prompt=prompt):
+                self.assertEqual(context(prompt), expected)
+
+    def test_do_not_drop_qualifications_or_second_commands(self):
+        for prompt in (
+            "Go ahead and list comments on EX-41 by Quinn.",
+            "Show comments on EX-41 mentioning renewal.",
+            "Read the last 2 comments on EX-41.",
+            "Read comments on EX-41 since Monday.",
+            "Delete EX-41. Go ahead and list its comments.",
+            "List comments on EX-41 and show replies on EX-42.",
+            "About our release, EX-41 or EZ-5 is pending. Read its comments.",
+        ):
+            with self.subTest(prompt=prompt):
+                self.assertIsNone(context(prompt))
+
+    def test_update_noun_and_literal_comment_body(self):
+        expected = {
+            "endpoint": ADD,
+            "issue_id": "OPS-67",
+            "body": "Two checks passed. Next check: 13:15.",
+        }
+        self.assertEqual(
+            action("We reviewed our update. Please put this comment on ops-67: " + expected["body"]),
+            expected,
+        )
+        self.assertEqual(
+            action("Update ops-67 with note Check dependencies."),
+            dict(expected, body="Check dependencies."),
+        )
+        self.assertIsNone(action("Update the story. Add a comment on OPS-67: Approved."))
+        self.assertIsNone(action("Update the status of OPS-67 with note Approved."))
 
     def test_comment_literals(self):
         for command in [
@@ -144,6 +209,8 @@ class JiraTests(unittest.TestCase):
             'Log "Index colour swatches" as a new Jira task.',
             'File a task with title "Index colour swatches" in Jira.',
             'Create a task with "Index colour swatches" as the title.',
+            'Record "Index colour swatches" as the exact summary of a new Jira task.',
+            'Create a task with "Index colour swatches" as its exact title.',
         ):
             with self.subTest(prompt=prompt):
                 self.assertEqual(
