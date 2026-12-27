@@ -1,9 +1,8 @@
 """Offline Jira mapping and service dispatch tests. No settings from the host."""
 
-import json
 import sys
 import unittest
-from unittest.mock import MagicMock, Mock, patch
+from unittest.mock import Mock, patch
 
 from app.services.jira import map_jira
 from app.services.jira_router import ADD, COMMENTS, CREATE, SEARCH, model, route
@@ -28,9 +27,13 @@ class JiraTests(unittest.TestCase):
         ]:
             with self.subTest(prompt=prompt):
                 self.assertIsNone(map_jira(intent, prompt, REF))
-        self.assertEqual(set(model()["classes"]), {"clarify", ADD, CREATE, SEARCH, COMMENTS})
+        self.assertEqual(
+            set(model()["classes"]), {"clarify", ADD, CREATE, SEARCH, COMMENTS}
+        )
         self.assertIsNone(
-            route("jira_context", "Read comments on TEAM-21", dict(model(), threshold=1))
+            route(
+                "jira_context", "Read comments on TEAM-21", dict(model(), threshold=1)
+            )
         )
 
     def test_search_terms_and_date_conventions(self):
@@ -76,7 +79,9 @@ class JiraTests(unittest.TestCase):
                 result = context('Find issues mentioning "stale login" ' + phrase)
                 self.assertEqual(result["created_from"], lo + "T00:00:00Z")
                 self.assertEqual(result["created_to"], hi + "T23:59:59Z")
-        mapped = context("Find bugs about caching created today", "2029-01-01T01:00:00+02:00")
+        mapped = context(
+            "Find bugs about caching created today", "2029-01-01T01:00:00+02:00"
+        )
         self.assertEqual(mapped["created_from"], "2028-12-31T00:00:00Z")
 
     def test_relative_numeric_offsets_do_not_become_iso_dates(self):
@@ -134,7 +139,10 @@ class JiraTests(unittest.TestCase):
     def test_comment_requests_after_a_preface(self):
         for prompt, direction in (
             ("About our demonstration, EX-41 is our ticket. Read its comments.", None),
-            ("The ticket is ex-41. Please go ahead and list replies, newest first.", "DESC"),
+            (
+                "The ticket is ex-41. Please go ahead and list replies, newest first.",
+                "DESC",
+            ),
             ("Go ahead and show replies to EX-41 oldest first.", "ASC"),
         ):
             expected = {"endpoint": COMMENTS, "issue_id": "EX-41"}
@@ -163,14 +171,19 @@ class JiraTests(unittest.TestCase):
             "body": "Two checks passed. Next check: 13:15.",
         }
         self.assertEqual(
-            action("We reviewed our update. Please put this comment on ops-67: " + expected["body"]),
+            action(
+                "We reviewed our update. Please put this comment on ops-67: "
+                + expected["body"]
+            ),
             expected,
         )
         self.assertEqual(
             action("Update ops-67 with note Check dependencies."),
             dict(expected, body="Check dependencies."),
         )
-        self.assertIsNone(action("Update the story. Add a comment on OPS-67: Approved."))
+        self.assertIsNone(
+            action("Update the story. Add a comment on OPS-67: Approved.")
+        )
         self.assertIsNone(action("Update the status of OPS-67 with note Approved."))
 
     def test_comment_literals(self):
@@ -222,10 +235,18 @@ class JiraTests(unittest.TestCase):
                     },
                 )
         self.assertEqual(
-            action('For the log. Add "Run at 20:00. Send results." as a comment on EX-120.'),
-            {"endpoint": ADD, "issue_id": "EX-120", "body": "Run at 20:00. Send results."},
+            action(
+                'For the log. Add "Run at 20:00. Send results." as a comment on EX-120.'
+            ),
+            {
+                "endpoint": ADD,
+                "issue_id": "EX-120",
+                "body": "Run at 20:00. Send results.",
+            },
         )
-        self.assertIsNone(action('Create a task with title "A" in Jira and close the old one.'))
+        self.assertIsNone(
+            action('Create a task with title "A" in Jira and close the old one.')
+        )
 
     def test_empty_field_instructions_are_not_text(self):
         for prompt in (
@@ -248,12 +269,17 @@ class JiraTests(unittest.TestCase):
             with self.subTest(prompt=prompt):
                 self.assertEqual(
                     action(prompt),
-                    {"endpoint": CREATE, "issuetype": "task", "summary": "Rebuild index"},
+                    {
+                        "endpoint": CREATE,
+                        "issuetype": "task",
+                        "summary": "Rebuild index",
+                    },
                 )
         expected = context('Find stories about "stale links" filed yesterday')
         self.assertIsNotNone(expected)
         self.assertEqual(
-            context('What stories did we file yesterday that include "stale links"?'), expected
+            context('What stories did we file yesterday that include "stale links"?'),
+            expected,
         )
 
     def test_unambiguous_sort_phrases_and_conflicts(self):
@@ -267,9 +293,17 @@ class JiraTests(unittest.TestCase):
             with self.subTest(phrase=phrase):
                 self.assertEqual(
                     context("Show comments on ABC-7 in " + phrase),
-                    {"endpoint": COMMENTS, "issue_id": "ABC-7", "orderBy": "created " + direction},
+                    {
+                        "endpoint": COMMENTS,
+                        "issue_id": "ABC-7",
+                        "orderBy": "created " + direction,
+                    },
                 )
-        for phrase in ("increasing and decreasing", "newest and oldest first", "sorted by author"):
+        for phrase in (
+            "increasing and decreasing",
+            "newest and oldest first",
+            "sorted by author",
+        ):
             self.assertIsNone(context("Show comments on ABC-7 " + phrase))
 
     def test_meeting_nouns_do_not_disable_action_guards(self):
@@ -282,8 +316,12 @@ class JiraTests(unittest.TestCase):
             {"endpoint": ADD, "issue_id": "A-2", "body": "Done."},
         )
         self.assertIsNone(action("Update the customer. Post a reply on A-2: Done."))
-        self.assertIsNone(action('To close this issue, leave "Done." in the comments on A-2.'))
-        self.assertIsNone(action('Close ticket A-2 and post "Done." as a reply to A-2.'))
+        self.assertIsNone(
+            action('To close this issue, leave "Done." in the comments on A-2.')
+        )
+        self.assertIsNone(
+            action('Close ticket A-2 and post "Done." as a reply to A-2.')
+        )
 
     def test_decline_uncertain_writes(self):
         for text in [
@@ -309,34 +347,38 @@ class JiraTests(unittest.TestCase):
 
 
 class ServiceTests(unittest.TestCase):
-    def test_inference_contract_and_non_jira_dispatch(self):
-        # Only stub dependencies used by the non-Jira branch and keep settings offline.
-        fake_config = Mock()
-        fake_config.settings.model_cache_dir = "/tmp"
-        standins = {
-            "app.core.config": fake_config,
-            "torch": MagicMock(),
-            "transformers": Mock(),
-            "boto3": Mock(),
-        }
-        with patch.dict(sys.modules, standins):
+    def test_all_intents_use_flan_including_jira(self):
+        from app.services import neural
+
+        config = Mock()
+        config.settings.model_cache_dir = "/tmp"
+        with patch.dict(sys.modules, {"app.core.config": config}):
             from app.services import model_loader as loader
 
-            with patch.object(
-                loader, "load_model", side_effect=AssertionError("unexpected download")
+            tokenizer = Mock()
+            tokenizer.encode.return_value = [1, 2]
+            with (
+                patch.object(loader, "load_model"),
+                patch.object(loader, "_TOKENIZER", tokenizer),
+                patch.object(
+                    neural, "decode", return_value=['["clarify"]']
+                ) as inference,
             ):
-                for text in ["Comment on DX-12: Draft.", "Comment on DX-12 and DX-13: Draft."]:
-                    raw, obj, seconds = loader.infer_mapping("jira_action", text, REF)
-                    self.assertEqual(obj, action(text))
-                    self.assertEqual(json.loads(raw), obj)
-                    self.assertGreaterEqual(seconds, 0)
-                tokenizer = Mock(return_value={"input_ids": Mock(), "attention_mask": Mock()})
-                tokenizer.batch_decode.return_value = ['"endpoint":"/gcal/events:list"']
-                with (
-                    patch.object(loader, "_MODEL", Mock()) as model_mock,
-                    patch.object(loader, "_TOKENIZER", tokenizer),
+                for intent in (
+                    "jira_action",
+                    "jira_context",
+                    "github_action",
+                    "github_context",
+                    "calendar_action",
+                    "calendar_context",
                 ):
-                    _, obj, _ = loader.infer_mapping("calendar_context", "List meetings.", REF)
-                    self.assertEqual(obj, {"endpoint": "/gcal/events:list"})
-                    self.assertEqual(tokenizer.call_args.kwargs["max_length"], 128)
-                    self.assertEqual(model_mock.generate.call_args.kwargs["max_length"], 384)
+                    raw, obj, seconds = loader.infer_mapping(
+                        intent, "Comment on DX-12: Draft.", REF
+                    )
+                    self.assertEqual(obj, {"operation": "clarify", "arguments": []})
+                    self.assertEqual(
+                        inference.call_args.args[2],
+                        [intent + " | - | Comment on DX-12: Draft."],
+                    )
+                    self.assertGreaterEqual(seconds, 0)
+                self.assertEqual(inference.call_count, 6)

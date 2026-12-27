@@ -2,15 +2,13 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-from typing import Any, Optional, Tuple, Dict
+from typing import Any, Optional
 
 import boto3
 import torch
 from transformers import AutoModelForSeq2SeqLM, AutoTokenizer, T5Tokenizer
 
 from app.core.config import settings
-from app.services.prompts import build_instruction
-from app.services.jira import map_jira
 
 import logging
 
@@ -24,7 +22,9 @@ CACHE_ROOT = Path(settings.model_cache_dir)
 
 
 def _build_s3_client():
-    if not (settings.scw_endpoint and settings.scw_access_key and settings.scw_secret_key):
+    if not (
+        settings.scw_endpoint and settings.scw_access_key and settings.scw_secret_key
+    ):
         raise RuntimeError(
             "Missing SCW_S3_ENDPOINT / SCW_S3_ACCESS_KEY / SCW_S3_SECRET_KEY env vars"
         )
@@ -133,10 +133,20 @@ def load_model() -> None:
     else:
         tokenizer = AutoTokenizer.from_pretrained(load_path)
 
-    if tokenizer.pad_token_id is None and getattr(tokenizer, "eos_token_id", None) is not None:
+    if (
+        tokenizer.pad_token_id is None
+        and getattr(tokenizer, "eos_token_id", None) is not None
+    ):
         tokenizer.pad_token = tokenizer.eos_token
 
     model = AutoModelForSeq2SeqLM.from_pretrained(load_path)
+    from app.services.neural import apply_update, adapter_file
+
+    file = adapter_file(
+        CACHE_ROOT, _build_s3_client, settings.scw_bucket, settings.scw_prefix
+    )
+    apply_update(model, file)
+    logger.info("Loaded FLAN-T5 meeting adapter %s", file.stem)
     device = _get_device()
     model.to(device)
     model.eval()
@@ -169,49 +179,27 @@ def _try_parse_json(text: str) -> Any:
 
 
 def infer_mapping(
-    intent: str,
-    prompt: str,
-    ref_date: Optional[str] = None,
-    max_new_tokens: int = 256,
-) -> Tuple[str, Any, float]:
-    """
-    Returns (raw_output_str, parsed_json_or_none, latency_seconds)
-    """
-    from time import perf_counter, time
-
-    if intent in {"jira_context", "jira_action"}:
-        start = perf_counter()
-        mapping = map_jira(intent, prompt, ref_date)
-        return json.dumps(mapping, ensure_ascii=False), mapping, perf_counter() - start
+    intent: str, prompt: str, ref_date=None, max_new_tokens=128, context=None
+):
+    """Generate an operation and ordered slots. Calendar offsets are relative to ref_date."""
+    from app.services.neural import decode, parse
+    from time import perf_counter
 
     if _MODEL is None or _TOKENIZER is None:
         load_model()
-
-    assert _MODEL is not None and _TOKENIZER is not None
-
-    device = _get_device()
-
-    instruction = build_instruction(intent, prompt, ref_date)
-    enc = _TOKENIZER(
-        [instruction],
-        return_tensors="pt",
-        padding=True,
-        truncation=True,
-        max_length=128,
-    )
-    enc = {k: v.to(device) for k, v in enc.items()}
-
-    start = time()
-    with torch.no_grad():
-        gen_ids = _MODEL.generate(
-            input_ids=enc["input_ids"],
-            attention_mask=enc.get("attention_mask"),
-            max_length=128 + max_new_tokens,
-            num_beams=1,
+    start = perf_counter()
+    if len(prompt) > 4000 or len(_TOKENIZER.encode(prompt)) > 480:
+        # Never execute from a cropped prompt. The prefix is only a hint for notes.
+        snippet = _TOKENIZER.decode(
+            _TOKENIZER.encode(prompt)[:420], skip_special_tokens=True
         )
-    end = time()
-
-    raw = _TOKENIZER.batch_decode(gen_ids, skip_special_tokens=True)[0]
-    parsed = _try_parse_json(raw)
-    latency = end - start
-    return raw, parsed, latency
+        (raw,) = decode(
+            _MODEL, _TOKENIZER, [f"{intent} | {context or '-'} | {snippet}"]
+        )
+        plan = parse(raw)
+        if not plan or plan["operation"] != "notes":
+            plan = None
+    else:
+        (raw,) = decode(_MODEL, _TOKENIZER, [f"{intent} | {context or '-'} | {prompt}"])
+        plan = parse(raw)
+    return raw, plan, perf_counter() - start
