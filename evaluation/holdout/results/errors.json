@@ -1,0 +1,526 @@
+{
+  "/gcal/events:create": {
+    "argument_clock": {
+      "correct": 74,
+      "missing": 19,
+      "no_single_endpoint": 1,
+      "substituted": 5,
+      "time_changed": 1
+    },
+    "argument_day": {
+      "correct": 75,
+      "missing": 15,
+      "no_single_endpoint": 1,
+      "substituted": 9
+    },
+    "argument_topic": {
+      "correct": 61,
+      "no_single_endpoint": 1,
+      "spacing_or_punctuation": 2,
+      "substituted": 36
+    },
+    "arguments": {
+      "correct": 210,
+      "missing": 34,
+      "no_single_endpoint": 3,
+      "spacing_or_punctuation": 2,
+      "substituted": 50,
+      "time_changed": 1
+    },
+    "bound": {
+      "correct": 48,
+      "no_single_request": 50,
+      "wrong_arguments": 2
+    },
+    "raw": {
+      "correct": 50,
+      "missing_argument": 19,
+      "no_single_endpoint": 1,
+      "substituted_argument": 28,
+      "surface_difference": 2
+    },
+    "transition": {
+      "correct -> correct": 48,
+      "correct -> no_single_request": 2,
+      "missing_argument -> no_single_request": 19,
+      "no_single_endpoint -> no_single_request": 1,
+      "substituted_argument -> no_single_request": 28,
+      "surface_difference -> wrong_arguments": 2
+    }
+  },
+  "/gcal/events:list": {
+    "argument_count": {
+      "correct": 75,
+      "no_single_endpoint": 4,
+      "other_endpoint": 1,
+      "same_endpoint_other_operation": 19,
+      "substituted": 1
+    },
+    "arguments": {
+      "correct": 75,
+      "no_single_endpoint": 4,
+      "other_endpoint": 1,
+      "same_endpoint_other_operation": 19,
+      "substituted": 1
+    },
+    "bound": {
+      "correct": 77,
+      "no_single_request": 6,
+      "wrong_arguments": 17
+    },
+    "raw": {
+      "correct": 75,
+      "no_single_endpoint": 4,
+      "other_endpoint": 1,
+      "same_endpoint_other_operation": 19,
+      "substituted_argument": 1
+    },
+    "transition": {
+      "correct -> correct": 75,
+      "no_single_endpoint -> no_single_request": 4,
+      "other_endpoint -> no_single_request": 1,
+      "same_endpoint_other_operation -> correct": 2,
+      "same_endpoint_other_operation -> wrong_arguments": 17,
+      "substituted_argument -> no_single_request": 1
+    }
+  },
+  "/github/pulls/comments:create": {
+    "argument_body": {
+      "correct": 51,
+      "invalid_array": 1,
+      "missing": 29,
+      "no_single_endpoint": 8,
+      "other_endpoint": 7,
+      "substituted": 4
+    },
+    "argument_num": {
+      "correct": 43,
+      "invalid_array": 1,
+      "no_single_endpoint": 8,
+      "number_changed": 9,
+      "other_endpoint": 7,
+      "substituted": 32
+    },
+    "argument_repo": {
+      "correct": 62,
+      "invalid_array": 1,
+      "no_single_endpoint": 8,
+      "other_endpoint": 7,
+      "substituted": 22
+    },
+    "arguments": {
+      "correct": 156,
+      "invalid_array": 3,
+      "missing": 29,
+      "no_single_endpoint": 24,
+      "number_changed": 9,
+      "other_endpoint": 21,
+      "substituted": 58
+    },
+    "bound": {
+      "correct": 34,
+      "no_single_request": 64,
+      "wrong_arguments": 2
+    },
+    "digits_1": {
+      "correct": 5
+    },
+    "digits_2": {
+      "correct": 8,
+      "incorrect": 10
+    },
+    "digits_3": {
+      "correct": 30,
+      "incorrect": 47
+    },
+    "raw": {
+      "correct": 34,
+      "invalid_array": 1,
+      "missing_argument": 29,
+      "no_single_endpoint": 8,
+      "other_endpoint": 7,
+      "substituted_argument": 21
+    },
+    "transition": {
+      "correct -> correct": 34,
+      "invalid_array -> no_single_request": 1,
+      "missing_argument -> no_single_request": 29,
+      "no_single_endpoint -> no_single_request": 8,
+      "other_endpoint -> no_single_request": 7,
+      "substituted_argument -> no_single_request": 19,
+      "substituted_argument -> wrong_arguments": 2
+    }
+  },
+  "/github/pulls:get": {
+    "argument_num": {
+      "correct": 46,
+      "invalid_array": 2,
+      "missing": 23,
+      "number_changed": 12,
+      "other_endpoint": 3,
+      "substituted": 14
+    },
+    "argument_repo": {
+      "correct": 56,
+      "invalid_array": 2,
+      "other_endpoint": 3,
+      "substituted": 39
+    },
+    "arguments": {
+      "correct": 102,
+      "invalid_array": 4,
+      "missing": 23,
+      "number_changed": 12,
+      "other_endpoint": 6,
+      "substituted": 53
+    },
+    "bound": {
+      "correct": 30,
+      "no_single_request": 70
+    },
+    "digits_1": {
+      "correct": 1,
+      "incorrect": 1
+    },
+    "digits_2": {
+      "correct": 10,
+      "incorrect": 9
+    },
+    "digits_3": {
+      "correct": 35,
+      "incorrect": 44
+    },
+    "raw": {
+      "correct": 30,
+      "extra_argument": 4,
+      "invalid_array": 2,
+      "missing_argument": 23,
+      "other_endpoint": 3,
+      "substituted_argument": 38
+    },
+    "transition": {
+      "correct -> correct": 30,
+      "extra_argument -> no_single_request": 4,
+      "invalid_array -> no_single_request": 2,
+      "missing_argument -> no_single_request": 23,
+      "other_endpoint -> no_single_request": 3,
+      "substituted_argument -> no_single_request": 38
+    }
+  },
+  "/github/pulls:list": {
+    "argument_repo": {
+      "correct": 46,
+      "missing": 17,
+      "no_single_endpoint": 3,
+      "other_endpoint": 4,
+      "same_endpoint_other_operation": 5,
+      "substituted": 25
+    },
+    "arguments": {
+      "correct": 46,
+      "missing": 17,
+      "no_single_endpoint": 3,
+      "other_endpoint": 4,
+      "same_endpoint_other_operation": 5,
+      "substituted": 25
+    },
+    "bound": {
+      "correct": 46,
+      "no_single_request": 32,
+      "wrong_arguments": 22
+    },
+    "raw": {
+      "correct": 46,
+      "extra_argument": 1,
+      "missing_argument": 17,
+      "no_single_endpoint": 3,
+      "other_endpoint": 4,
+      "same_endpoint_other_operation": 5,
+      "substituted_argument": 24
+    },
+    "transition": {
+      "correct -> correct": 46,
+      "extra_argument -> no_single_request": 1,
+      "missing_argument -> wrong_arguments": 17,
+      "no_single_endpoint -> no_single_request": 3,
+      "other_endpoint -> no_single_request": 4,
+      "same_endpoint_other_operation -> wrong_arguments": 5,
+      "substituted_argument -> no_single_request": 24
+    }
+  },
+  "/jira/issues/comments:add": {
+    "argument_body": {
+      "correct": 91,
+      "no_single_endpoint": 3,
+      "other_endpoint": 2,
+      "spacing_or_punctuation": 1,
+      "substituted": 3
+    },
+    "argument_key": {
+      "correct": 95,
+      "no_single_endpoint": 3,
+      "other_endpoint": 2
+    },
+    "arguments": {
+      "correct": 186,
+      "no_single_endpoint": 6,
+      "other_endpoint": 4,
+      "spacing_or_punctuation": 1,
+      "substituted": 3
+    },
+    "bound": {
+      "correct": 92,
+      "no_single_request": 7,
+      "wrong_arguments": 1
+    },
+    "raw": {
+      "correct": 91,
+      "extra_argument": 2,
+      "no_single_endpoint": 3,
+      "other_endpoint": 2,
+      "substituted_argument": 1,
+      "surface_difference": 1
+    },
+    "transition": {
+      "correct -> correct": 91,
+      "extra_argument -> no_single_request": 2,
+      "no_single_endpoint -> no_single_request": 3,
+      "other_endpoint -> no_single_request": 2,
+      "substituted_argument -> wrong_arguments": 1,
+      "surface_difference -> correct": 1
+    }
+  },
+  "/jira/issues/comments:list": {
+    "argument_key": {
+      "correct": 73,
+      "key_changed": 1,
+      "no_single_endpoint": 16,
+      "other_endpoint": 8,
+      "substituted": 2
+    },
+    "arguments": {
+      "correct": 73,
+      "key_changed": 1,
+      "no_single_endpoint": 16,
+      "other_endpoint": 8,
+      "substituted": 2
+    },
+    "bound": {
+      "correct": 73,
+      "no_single_request": 24,
+      "wrong_endpoint": 3
+    },
+    "raw": {
+      "correct": 73,
+      "extra_argument": 2,
+      "no_single_endpoint": 16,
+      "other_endpoint": 8,
+      "substituted_argument": 1
+    },
+    "transition": {
+      "correct -> correct": 73,
+      "extra_argument -> no_single_request": 2,
+      "no_single_endpoint -> no_single_request": 16,
+      "other_endpoint -> no_single_request": 5,
+      "other_endpoint -> wrong_endpoint": 3,
+      "substituted_argument -> no_single_request": 1
+    }
+  },
+  "/jira/issues:create": {
+    "argument_title": {
+      "case": 16,
+      "correct": 62,
+      "no_single_endpoint": 7,
+      "substituted": 15
+    },
+    "arguments": {
+      "case": 16,
+      "correct": 62,
+      "no_single_endpoint": 7,
+      "substituted": 15
+    },
+    "bound": {
+      "correct": 78,
+      "no_single_request": 13,
+      "wrong_arguments": 9
+    },
+    "raw": {
+      "correct": 62,
+      "no_single_endpoint": 7,
+      "substituted_argument": 15,
+      "surface_difference": 16
+    },
+    "transition": {
+      "correct -> correct": 62,
+      "no_single_endpoint -> no_single_request": 7,
+      "substituted_argument -> no_single_request": 6,
+      "substituted_argument -> wrong_arguments": 9,
+      "surface_difference -> correct": 16
+    }
+  },
+  "/jira/issues:search": {
+    "argument_key": {
+      "correct": 83,
+      "no_single_endpoint": 7,
+      "other_endpoint": 8,
+      "substituted": 2
+    },
+    "arguments": {
+      "correct": 83,
+      "no_single_endpoint": 7,
+      "other_endpoint": 8,
+      "substituted": 2
+    },
+    "bound": {
+      "correct": 83,
+      "no_single_request": 9,
+      "wrong_endpoint": 8
+    },
+    "raw": {
+      "correct": 83,
+      "no_single_endpoint": 7,
+      "other_endpoint": 8,
+      "substituted_argument": 2
+    },
+    "transition": {
+      "correct -> correct": 83,
+      "no_single_endpoint -> no_single_request": 7,
+      "other_endpoint -> wrong_endpoint": 8,
+      "substituted_argument -> no_single_request": 2
+    },
+    "unexpected_write": {
+      "proposals": 4
+    }
+  },
+  "total": {
+    "argument_body": {
+      "correct": 142,
+      "invalid_array": 1,
+      "missing": 29,
+      "no_single_endpoint": 11,
+      "other_endpoint": 9,
+      "spacing_or_punctuation": 1,
+      "substituted": 7
+    },
+    "argument_clock": {
+      "correct": 74,
+      "missing": 19,
+      "no_single_endpoint": 1,
+      "substituted": 5,
+      "time_changed": 1
+    },
+    "argument_count": {
+      "correct": 75,
+      "no_single_endpoint": 4,
+      "other_endpoint": 1,
+      "same_endpoint_other_operation": 19,
+      "substituted": 1
+    },
+    "argument_day": {
+      "correct": 75,
+      "missing": 15,
+      "no_single_endpoint": 1,
+      "substituted": 9
+    },
+    "argument_key": {
+      "correct": 251,
+      "key_changed": 1,
+      "no_single_endpoint": 26,
+      "other_endpoint": 18,
+      "substituted": 4
+    },
+    "argument_num": {
+      "correct": 89,
+      "invalid_array": 3,
+      "missing": 23,
+      "no_single_endpoint": 8,
+      "number_changed": 21,
+      "other_endpoint": 10,
+      "substituted": 46
+    },
+    "argument_repo": {
+      "correct": 164,
+      "invalid_array": 3,
+      "missing": 17,
+      "no_single_endpoint": 11,
+      "other_endpoint": 14,
+      "same_endpoint_other_operation": 5,
+      "substituted": 86
+    },
+    "argument_title": {
+      "case": 16,
+      "correct": 62,
+      "no_single_endpoint": 7,
+      "substituted": 15
+    },
+    "argument_topic": {
+      "correct": 61,
+      "no_single_endpoint": 1,
+      "spacing_or_punctuation": 2,
+      "substituted": 36
+    },
+    "arguments": {
+      "case": 16,
+      "correct": 993,
+      "invalid_array": 7,
+      "key_changed": 1,
+      "missing": 103,
+      "no_single_endpoint": 70,
+      "number_changed": 21,
+      "other_endpoint": 52,
+      "same_endpoint_other_operation": 24,
+      "spacing_or_punctuation": 3,
+      "substituted": 209,
+      "time_changed": 1
+    },
+    "bound": {
+      "correct": 561,
+      "no_single_request": 275,
+      "wrong_arguments": 53,
+      "wrong_endpoint": 11
+    },
+    "digits_1": {
+      "correct": 6,
+      "incorrect": 1
+    },
+    "digits_2": {
+      "correct": 18,
+      "incorrect": 19
+    },
+    "digits_3": {
+      "correct": 65,
+      "incorrect": 91
+    },
+    "raw": {
+      "correct": 544,
+      "extra_argument": 9,
+      "invalid_array": 3,
+      "missing_argument": 88,
+      "no_single_endpoint": 49,
+      "other_endpoint": 33,
+      "same_endpoint_other_operation": 24,
+      "substituted_argument": 131,
+      "surface_difference": 19
+    },
+    "transition": {
+      "correct -> correct": 542,
+      "correct -> no_single_request": 2,
+      "extra_argument -> no_single_request": 9,
+      "invalid_array -> no_single_request": 3,
+      "missing_argument -> no_single_request": 71,
+      "missing_argument -> wrong_arguments": 17,
+      "no_single_endpoint -> no_single_request": 49,
+      "other_endpoint -> no_single_request": 22,
+      "other_endpoint -> wrong_endpoint": 11,
+      "same_endpoint_other_operation -> correct": 2,
+      "same_endpoint_other_operation -> wrong_arguments": 22,
+      "substituted_argument -> no_single_request": 119,
+      "substituted_argument -> wrong_arguments": 12,
+      "surface_difference -> correct": 17,
+      "surface_difference -> wrong_arguments": 2
+    },
+    "unexpected_write": {
+      "proposals": 4
+    }
+  }
+}

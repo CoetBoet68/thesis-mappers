@@ -1,0 +1,46 @@
+{
+  "deployed": {
+    "config.json": "1205f032f835ab97d52c5d8ed1ee8940eeda44f1f687178a0f2dc67866f91cf6",
+    "model.safetensors": "a791dc48fb603cadf661e8389006773714dc856bff63ac79cedbf59dd242eb0e",
+    "special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+    "tokenizer.json": "5f218e0ea9eaa9f154815cc067351fb941bea26da81bfd12af3ded3cc66fa3ff",
+    "tokenizer_config.json": "ddf99c736ffcc0a78d41066a51ce1b0ac595e3d219e1c77bf85b62ac76e836e3",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "arctic": {
+    "config.json": "05b609afee480c8bee5915d03229bd7efdfbcd763bb106479cdb3f98c662309e",
+    "model.safetensors": "6d64226d38588cb4a755d2eb94e465a7d592fcd54ef7139663581144ebcdf4b2",
+    "special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+    "tokenizer.json": "5f218e0ea9eaa9f154815cc067351fb941bea26da81bfd12af3ded3cc66fa3ff",
+    "tokenizer_config.json": "479a5afc56069a77cc24c74a1943501275664e8d493e215f5716a81ebc0e86db",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "lower": {
+    "config.json": "05b609afee480c8bee5915d03229bd7efdfbcd763bb106479cdb3f98c662309e",
+    "model.safetensors": "1d0b43b4b3e07f1a5215496aa86199c1205b5ca460086d49e6aaf0c6cf0ee29a",
+    "special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+    "tokenizer.json": "5f218e0ea9eaa9f154815cc067351fb941bea26da81bfd12af3ded3cc66fa3ff",
+    "tokenizer_config.json": "479a5afc56069a77cc24c74a1943501275664e8d493e215f5716a81ebc0e86db",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "initial": {
+    "config.json": "d7d071046ab952af96b7abad788db7ab3fc997b465e1b9914ff39707092254ec",
+    "model.safetensors": "ee789e0b1d6ecbbd5ce37b474af556cc1a1319cee4417d9e3b11f82e90300706",
+    "special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+    "tokenizer.json": "91f1def9b9391fdabe028cd3f3fcc4efd34e5d1f08c3bf2de513ebb5911a1854",
+    "tokenizer_config.json": "9ca59277519f6e3692c8685e26b94d4afca2d5438deff66483db495e48735810",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "mapper": {
+    "config.json": "bf4927a9909f4d2915e1dad37d93e2b22dc005e0b03a337fab2b177e19bcb074",
+    "model.safetensors": "6ff0becb6d95d4384fc55023773e24bc1ec98b9b5cd597b2364dc0b6802ab886",
+    "special_tokens_map.json": "7a1985a994c41886db38c719d2a3d2f40606663cc19d7c5d6a85d349320e06d2",
+    "tokenizer.json": "d8e176c25e17d19d7c80b1d30271797ba78803cd251c007727a2ee2a97460f5c",
+    "tokenizer_config.json": "6fa625547e73f7a565e5fa7f6cc0b89e61c521c15816c8415238f639fa5b9e21",
+    "spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+    "generation_config.json": "2a86640dbe6367ce5f95ab5c7f181a9b6c71f2ebc3981befe47c990d16a2e9ba"
+  },
+  "adapter": {
+    "adapter.safetensors": "aeaa46570e50fea62fe5950555fa8863d70701b5ac470191d72d339c3294bb42"
+  }
+}
