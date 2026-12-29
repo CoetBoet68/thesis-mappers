@@ -1,0 +1,46 @@
+{
+  "repository": "CoetBoet68/thesis-mappers",
+  "tag": "thesis-v2",
+  "files": {
+    "mapper/config.json": {
+      "sha256": "bf4927a9909f4d2915e1dad37d93e2b22dc005e0b03a337fab2b177e19bcb074",
+      "bytes": 1557,
+      "asset": null
+    },
+    "mapper/model.safetensors": {
+      "sha256": "6ff0becb6d95d4384fc55023773e24bc1ec98b9b5cd597b2364dc0b6802ab886",
+      "bytes": 990345064,
+      "asset": "mapper.safetensors"
+    },
+    "mapper/special_tokens_map.json": {
+      "sha256": "7a1985a994c41886db38c719d2a3d2f40606663cc19d7c5d6a85d349320e06d2",
+      "bytes": 2543,
+      "asset": null
+    },
+    "mapper/tokenizer.json": {
+      "sha256": "d8e176c25e17d19d7c80b1d30271797ba78803cd251c007727a2ee2a97460f5c",
+      "bytes": 2422332,
+      "asset": null
+    },
+    "mapper/tokenizer_config.json": {
+      "sha256": "6fa625547e73f7a565e5fa7f6cc0b89e61c521c15816c8415238f639fa5b9e21",
+      "bytes": 20771,
+      "asset": null
+    },
+    "mapper/spiece.model": {
+      "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+      "bytes": 791656,
+      "asset": null
+    },
+    "mapper/generation_config.json": {
+      "sha256": "2a86640dbe6367ce5f95ab5c7f181a9b6c71f2ebc3981befe47c990d16a2e9ba",
+      "bytes": 142,
+      "asset": null
+    },
+    "adapter/adapter.safetensors": {
+      "sha256": "aeaa46570e50fea62fe5950555fa8863d70701b5ac470191d72d339c3294bb42",
+      "bytes": 7096688,
+      "asset": "adapter.safetensors"
+    }
+  }
+}
