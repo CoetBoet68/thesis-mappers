@@ -1,0 +1,312 @@
+[issue]
+Can we bring Jira ticket {key} up on screen?
+What's the latest on {key} in Jira?
+Look the issue up for me, the reference is {key}.
+I need to see the details of {key} before we move on.
+{key} is next on the board. What's in it?
+Read out the summary on Jira issue {key}.
+Let's go back to ticket {key} for a second.
+Do you have the description of task {key} handy?
+Find the Jira card with key {key}.
+Would you check who owns {key}?
+Which priority did we give to {key} in Jira?
+Could I get a quick rundown of bug {key}?
+What are we tracking under {key} exactly?
+Jira lookup please, {key}.
+Give us the current status for issue {key}.
+Refresh my memory about {key} from the backlog.
+Put the details for {key} in front of us.
+What's the request behind ticket {key}?
+I'd like to read through {key} in Jira.
+Help me check the acceptance criteria on {key}.
+Someone mentioned {key} earlier. Bring up the issue.
+Is Jira task {key} still open?
+Can you fetch {key} from our Jira board?
+Pull up the task whose reference is {key}.
+Where does {key} stand now?
+[comments]
+Read the discussion attached to Jira issue {key}.
+What's everyone saying on {key}?
+Bring the comment thread for ticket {key} into view.
+On {key}, can we see all the comments?
+Find the replies under {key} on Jira.
+What did the team write in the comments for {key}?
+Does ticket {key} have any comments yet?
+I need the conversation from {key}, please.
+Give me the comments so far for issue {key}.
+Which notes have people left against {key} in Jira?
+Let's review what was posted under {key}.
+Catch us up on the discussion in Jira for {key}.
+Would you mind reading out the comments on {key}?
+Find out whether anybody replied on ticket {key}.
+{key} has a discussion. Can you pull it up?
+Let's see the Jira comments that belong to {key}.
+Please retrieve the comments section of issue {key}.
+Who's commented on {key} so far?
+What feedback was left in the thread for {key}?
+Could we look at the remarks on Jira task {key}?
+I want the replies people have added to {key}.
+Before deciding, check the comments underneath {key}.
+Pull the conversation history for Jira ticket {key}.
+Summarise the comments attached to {key} for us.
+We need the list of comments from {key} in Jira.
+[create]
+Could you log a new Jira task called {title}
+Make a ticket in our backlog titled {title}
+I'd like a new Jira issue with the summary {title}
+We should capture this as a Jira task: {title}
+Raise a new task for us in Jira named {title}
+Put this into Jira as a task: {title}
+Let's add a card to the board with the title {title}
+Please make us a task titled {title}
+I need a ticket for this in Jira: {title}
+Open a fresh Jira task under the name {title}
+File the following task in our project: {title}
+Set up this Jira ticket for me: {title}
+Can we get a new task on the board called {title}
+Create a backlog task in Jira with this title: {title}
+Take an action item in Jira named {title}
+Turn this into a Jira task called {title}
+Start a ticket with this exact summary: {title}
+Could someone create a task in Jira titled {title}
+Here's a task to add to Jira: {title}
+Register a Jira issue with the title {title}
+I want a new task raised called {title}
+Record this as a new task on our Jira board: {title}
+Add a ticket to the project and call it {title}
+Let's track this in a fresh Jira task: {title}
+For Jira, create a task. The summary is {title}
+[jira comment]
+Could you reply on Jira ticket {key} with this: {body}
+Put a comment under {key} saying {body}
+I want to leave the following note on Jira issue {key}: {body}
+Please add my reply to {key}: {body}
+On ticket {key}, write this comment: {body}
+We need to tell the team on {key} that {body}
+Post the following on the Jira thread for {key}: {body}
+I'd like a comment on {key} that reads {body}
+Can you leave a message on issue {key} saying {body}
+For {key} in Jira, add a note: {body}
+Add this to the discussion on {key}: {body}
+Drop a response on Jira issue {key} with the text {body}
+Would you comment against ticket {key} that {body}
+Please write on {key} in Jira that {body}
+Reply to the comments for {key} with {body}
+Let's add a Jira comment, ticket {key}: {body}
+Post my update as a comment on {key}: {body}
+Make a note in the comments of Jira task {key}: {body}
+Could we put this on {key} as a reply: {body}
+Comment back on issue {key} and say {body}
+Leave my response in the {key} thread: {body}
+Can you post a comment for {key} on Jira stating {body}
+Write this in the comments under {key}: {body}
+I have a comment to add to Jira ticket {key}: {body}
+Tell them in a comment on {key} that {body}
+[pulls]
+What's still open for review over in {repo} on GitHub?
+Let's check which pull requests are open in {repo}.
+Take me through the open PRs on {repo}.
+Pull up the active pull requests in the {repo} repository.
+Have we got any open PRs under {repo}?
+What pull requests are outstanding for {repo}?
+Give us a list of unmerged open PRs for {repo}.
+For the GitHub repo {repo}, list the PRs that are open.
+Bring up the open pull request queue for {repo}.
+How many PRs are still open in {repo}?
+Which pull requests on {repo} haven't closed yet?
+Before we finish, check the open PRs for {repo}.
+I'd like to see every open pull request from {repo}.
+Show us the pull requests that are open against {repo}.
+Are there any active PRs in the repo {repo}?
+Get the open PR list for the GitHub project {repo}.
+Can we look at the PRs left open on {repo}?
+Tell me what's in the open PR queue on {repo}.
+Run through all open pull requests for the repository {repo}.
+Please find the open pull requests belonging to {repo}.
+From {repo}, could I get all its open PRs?
+Go to GitHub and check the open PRs in {repo}.
+Bring the team's currently open pulls for {repo} up.
+{repo} is next. Which PRs are still open there?
+Find out if the repo {repo} has any pull requests open.
+[pull]
+Can we inspect PR #{num} on {repo}?
+What's going on with pull request {num} in {repo}?
+Show the changes described in {repo}#{num} on GitHub.
+For {repo}, bring up PR number {num}.
+Who opened pull request #{num} against {repo}?
+I need to check the status of {repo} PR {num}.
+What's the title of {repo} pull request #{num}?
+Look up GitHub PR {num} in the repository {repo}.
+We were discussing {repo}#{num}. Find that PR.
+Give us the details of pull request {num} on {repo}.
+Is PR #{num} still open over in {repo}?
+Please read the description of {repo} PR #{num}.
+Fetch a specific pull request from {repo}, number {num}.
+I'd like a summary of GitHub pull request #{num} in {repo}.
+Open the details for PR {num} on {repo} for me.
+Do you have a link to the PR {repo}#{num}?
+Which branch did PR #{num} in {repo} come from?
+Let's take a closer look at pull request {num} from {repo}.
+Bring {repo} PR#{num} into view for a moment.
+What's GitHub showing for {repo}#{num}?
+Where are we on PR {num} in {repo}?
+Get me the author of the pull request {repo}#{num}.
+Could you find pull request number {num} under {repo}?
+Read out PR #{num} from the GitHub repo {repo}.
+I want to see the pull request marked #{num} in {repo}.
+[post]
+Can you add this comment on {repo} PR #{num}: {body}
+Tell them on GitHub pull request {num} in {repo} that {body}
+Please reply to {repo}#{num} with the comment {body}
+Write this under PR {num} in {repo}: {body}
+Leave a note on pull request #{num} for {repo} saying {body}
+On {repo} PR {num}, add my response: {body}
+Post this to the discussion on {repo}#{num}: {body}
+Add my comment to PR #{num} in the repo {repo}: {body}
+I'd like to comment on {repo} pull request {num} that {body}
+Can we give feedback on {repo} PR#{num} saying {body}
+For PR {num} on {repo}, leave this comment: {body}
+Put a reply on GitHub for {repo}#{num} that says {body}
+Write a response for pull request {num} against {repo}: {body}
+Comment in the thread for {repo}#{num} with {body}
+Let's post this on {repo} PR #{num}: {body}
+Would you add a comment to {repo}#{num} saying {body}
+On GitHub, comment on PR {num} in {repo}: {body}
+Please note on {repo} pull request #{num} that {body}
+Add the following to the comments for {repo}#{num}: {body}
+That PR in {repo}, number {num}, needs this comment: {body}
+I have a reply for {repo} PR {num}: {body}
+To the {repo} pull request #{num} add a comment that reads {body}
+Send this comment to GitHub PR #{num} on {repo}: {body}
+Leave my feedback on PR {num} from {repo}: {body}
+Post on the pull request {repo}#{num} that {body}
+[events]
+Which meetings are lined up over the next {count} days?
+Let me see the next {count} entries in my calendar.
+Check the schedule for the coming {count} days.
+Give me my next {count} appointments in order.
+Read the agenda for the next {count} days, please.
+What are the next {count} events on my calendar?
+Can we review my calendar for the following {count} days?
+Bring up the first {count} upcoming meetings.
+What do I have booked over the next {count} days?
+I need a rundown of my next {count} calendar events.
+Find the meetings scheduled in the next {count} days.
+Get me the next {count} items on our meeting schedule.
+Which events fall within the next {count} days?
+Show just my next {count} meetings in Google Calendar.
+How does my diary look for the coming {count} days?
+Could I have the next {count} appointments from Google Calendar?
+List the calls on my calendar in the next {count} days.
+What's on the agenda for my next {count} meetings?
+I'd like the calendar entries for the next {count} days.
+Pull out the next {count} upcoming calendar items.
+What does the team calendar show for the coming {count} days?
+Take me through my next {count} scheduled meetings.
+Are there any meetings in the next {count} days?
+Find the next {count} events I have booked.
+Let's see the schedule covering the next {count} days.
+[book]
+Book a call called {topic} tomorrow at {clock}
+Set up {topic} on my calendar for tomorrow at {clock}
+Let's schedule a meeting titled {topic} for tomorrow at {clock}
+Tomorrow at {clock}, put {topic} in Google Calendar
+Could you arrange {topic} tomorrow at {clock}
+Add a calendar entry named {topic} tomorrow at {clock}
+Create a meeting tomorrow at {clock} called {topic}
+Put a meeting in the diary for tomorrow at {clock} titled {topic}
+Can you make a calendar event for {topic} tomorrow at {clock}
+Please pencil in {topic} for tomorrow at {clock}
+For tomorrow at {clock}, book us a call named {topic}
+Reserve a slot tomorrow at {clock} for {topic}
+Schedule {topic} as a meeting tomorrow at {clock}
+Let's get {topic} on the calendar tomorrow at {clock}
+Create an appointment named {topic} for tomorrow at {clock}
+I need you to book {topic} tomorrow at {clock}
+Arrange a session called {topic} for tomorrow at {clock}
+Tomorrow at {clock} set up a meeting titled {topic}
+Add {topic} to my meetings tomorrow at {clock}
+We should have a call called {topic} tomorrow at {clock}
+Set a calendar appointment for tomorrow at {clock} called {topic}
+I'd like to schedule {topic} tomorrow at {clock}
+Book a meeting for tomorrow at {clock} under the name {topic}
+Put {topic} on my schedule for tomorrow at {clock}
+Make a new event tomorrow at {clock} titled {topic}
+[draft]
+Leave a comment in the GitHub repo {repo} that says {body}
+I need to reply to a pull request in {repo}: {body}
+Can you post a PR comment on {repo} saying {body}
+For the repo {repo}, draft a pull request reply with {body}
+Comment on the GitHub pull request in {repo} that {body}
+Write my feedback on that PR in {repo}: {body}
+Add this to the GitHub PR discussion in {repo}: {body}
+I'd like to leave a note on the {repo} pull request saying {body}
+Please put this on the PR over in {repo}: {body}
+Prepare a comment on a {repo} pull request saying {body}
+For that GitHub review in {repo}, reply that {body}
+Reply on the {repo} PR with the message {body}
+There's a comment to add on the pull request for {repo}: {body}
+Post my response to the PR from {repo}: {body}
+Tell the pull request author on {repo} that {body}
+We've got to comment on the {repo} PR that {body}
+Please attach this feedback to the pull request in {repo}: {body}
+Drop this comment on the GitHub review for {repo}: {body}
+Let the reviewer know on that PR in {repo} that {body}
+Can we leave a reply under the {repo} pull request stating {body}
+Send my comment to the pull request in {repo}: {body}
+The PR on {repo} needs a response that says {body}
+Would you leave the {repo} pull request this note: {body}
+I'd like my PR feedback in {repo} to read {body}
+Put the following on the {repo} GitHub pull request as a comment: {body}
+[availability]
+Is there space on my calendar for {topic}?
+Can I fit a meeting in around {clock}?
+Does my calendar look free at {clock} tomorrow?
+Was {topic} already booked for us?
+Which meetings start after {clock} tomorrow?
+Did I accept the invitation to {topic}?
+Who's due to attend the meeting called {topic}?
+When are we supposed to meet for {topic}?
+Have I got a call at {clock} today?
+Look up the start time of {topic} in the calendar.
+Are we double booked at {clock} tomorrow?
+I need the calendar details for {topic}.
+Tell me when {topic} is scheduled.
+Which appointments end before {clock}?
+Check if there's a meeting named {topic} in my diary.
+Does {topic} clash with any of my other meetings?
+What's the first calendar event after {clock} tomorrow?
+When is the next session for {topic} on my calendar?
+Who organised the {topic} call?
+What meetings did I have before {clock} today?
+Find the invitation for the {topic} meeting.
+I want to know whether I'm still free after {clock}.
+Could you check my calendar for a call about {topic}?
+Is there a gap in our meeting schedule at {clock}?
+What day have we set aside for the {topic} meeting?
+[unscheduled]
+Let's block off a meeting slot to discuss {topic}.
+Could you arrange a team call for {topic}?
+We should put {topic} in the diary.
+Find time and book the {topic} meeting.
+Get us together for a meeting about {topic}.
+Please set up a quick session called {topic}.
+Let's make a new event for {topic}.
+Save a date on the team calendar for {topic}.
+I need you to organise the {topic} meeting.
+Start a calendar invitation for {topic}.
+Could we arrange a follow-up session on {topic}?
+Put an appointment on my schedule named {topic}.
+Schedule a call with the group to discuss {topic}.
+Please create a calendar booking for {topic}.
+I want a slot reserved for the {topic} session.
+Can you plan a meeting to go over {topic}?
+Add a calendar reminder to meet about {topic}.
+Set aside some meeting time for {topic}.
+Let's have a call about {topic}. Book it.
+Make a new meeting invitation called {topic}.
+Book a session with the team about {topic}.
+Get {topic} scheduled in Google Calendar.
+I'd like to set up a meeting for {topic}.
+Reserve some time in our diary for {topic}.
+Make sure the meeting on {topic} gets booked.

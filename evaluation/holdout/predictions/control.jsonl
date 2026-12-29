@@ -1,0 +1,900 @@
+{"id": "01-01-1", "unadapted": "\"endpoint\":\"bld-221\",\"endpoint\":\"csv\""}
+{"id": "01-01-2", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"mk-204\""}
+{"id": "01-01-3", "unadapted": "\"endpoint\":\"rpt-142\",\"endpoint\":\"jira_context\",\"orderBy\":\"created DESC\""}
+{"id": "01-01-4", "unadapted": "\"endpoint\":\"https://www.jira.com/support/issues/arc-294\",\"orderBy\":\"created DESC\""}
+{"id": "01-02-1", "unadapted": "\"endpoint\":\"TST-179\",\"endpoint\":\"\",\"start\":\"TST-179\""}
+{"id": "01-02-2", "unadapted": "\"endpoint\":\"OPS-196\",\"endpoint\":\"\""}
+{"id": "01-02-3", "unadapted": "\"endpoint\":\"URL-293\",\"endpoint\":\"https:\"/en.wikipedia.org/wiki/Local_access\",\"timeMax\":\"2025-04-01T23:59:59Z\",\"timeMin\":\"2025-04-01T00:00:00Z\""}
+{"id": "01-02-4", "unadapted": "\"endpoint\":\"DOC-136\",\"endpoint\":\"\",\"start\":\"DOC-136\""}
+{"id": "01-03-1", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "01-03-2", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "01-03-3", "unadapted": "\"created_from\":\"BLD-244\",\"created_to\":\"CPG-244\""}
+{"id": "01-03-4", "unadapted": "\"created_from\":\"ENG-165\",\"created_to\":\"\",\"endpoint\":\"jira_context\""}
+{"id": "01-04-1", "unadapted": "\"endpoint\":\"ARC-119\",\"endpoint\":\"\",\"start\":\"ARC-119\""}
+{"id": "01-04-2", "unadapted": "\"endpoint\":\"HLP-185\",\"endpoint\":\"\",\"start\":\"HLP-185\""}
+{"id": "01-04-3", "unadapted": "\"endpoint\":\"dashboard\",\"endpoint\":\"dashboard\",\"start\":\"dashboard\""}
+{"id": "01-04-4", "unadapted": "\"endpoint\":\"CLI-163\",\"endpoint\":\"CLI-163\""}
+{"id": "01-05-1", "unadapted": "\"endpoint\":\"lnd-199\",\"endpoint\":\"ui\""}
+{"id": "01-05-2", "unadapted": "ARC-253"}
+{"id": "01-05-3", "unadapted": "INT-255"}
+{"id": "01-05-4", "unadapted": "\"endpoint\":\"bld-129\",\"endpoint\":\"csv export\""}
+{"id": "01-06-1", "unadapted": "\"endpoint\":\"navigation failed\",\"endpoint\":\"navigation failed\""}
+{"id": "01-06-2", "unadapted": "\"endpoint\":\"https://www.jira.com/issue/ops-199\",\"issue_id\":\"OPS-199\""}
+{"id": "01-06-3", "unadapted": "\"endpoint\":\"ops-238\",\"endpoint\":\"jira_context\",\"issue_id\":\"OPS-238\""}
+{"id": "01-06-4", "unadapted": "\"endpoint\":\"https://www.jira.com/issue/doc-289\",\"issue_id\":\"CPG-289\""}
+{"id": "01-07-1", "unadapted": "\"end\":null,\"endpoint\":\"INT-200\",\"start\":null,\"summary\":\"Consider a second\""}
+{"id": "01-07-2", "unadapted": "\"end\":null,\"endpoint\":\"NAV-237\",\"start\":null,\"summary\":\"\""}
+{"id": "01-07-3", "unadapted": "\"end\":null,\"endpoint\":\"ENG-116\",\"start\":null,\"summary\":\"\""}
+{"id": "01-07-4", "unadapted": "- | Go back to ticket LND-176 for a second."}
+{"id": "01-08-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"startpoint\":\"\""}
+{"id": "01-08-2", "unadapted": "\"endpoint\":\"uat-199\",\"task_id\":\"CPG-199\""}
+{"id": "01-08-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Test IDX-237\""}
+{"id": "01-08-4", "unadapted": "\"endpoint\":\"https://www.jira.com/task/1221/\",\"task_id\":\"PAY-221\""}
+{"id": "01-09-1", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "01-09-2", "unadapted": "\"created_from\":\"TST-217\",\"created_to\":\"TST-217\""}
+{"id": "01-09-3", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "01-09-4", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "01-10-1", "unadapted": "\"endpoint\":\"map-210\",\"endpoint\":\"\",\"start\":\"map-210\""}
+{"id": "01-10-2", "unadapted": "\"endpoint\":\"nav-205\",\"state\":\"state\""}
+{"id": "01-10-3", "unadapted": "\"endpoint\":\"rpt-124\",\"state\":\"state\""}
+{"id": "01-10-4", "unadapted": "\"endpoint\":\"ARC-246\",\"endpoint\":\"https:\"/r//arc-246.\",\"start\":\"https:\"/r//arc-246\""}
+{"id": "01-11-1", "unadapted": "\"endpoint\":\"LND-238\",\"endpoint\":\"\""}
+{"id": "01-11-2", "unadapted": "LOG-279 is not in the next release"}
+{"id": "01-11-3", "unadapted": "LOG-142 is in the next sprint."}
+{"id": "01-11-4", "unadapted": "DOC-255 is in the next sprint."}
+{"id": "01-12-1", "unadapted": "\"endpoint\":\"https://bugzilla.com/bug/169\",\"endpoint\":\"https://bugzilla.com/bug/169\",\"summary\":\"DOC-169\""}
+{"id": "01-12-2", "unadapted": "\"endpoint\":\"INT-296\",\"endpoint\":\"\",\"summary\":\"Test-296\""}
+{"id": "01-12-3", "unadapted": "\"endpoint\":\"https://www.wikihow.com/bug/444\",\"endpoint\":\"https://www.wikihow.com/bug/444\",\"summary\":\"AUD-144\""}
+{"id": "01-12-4", "unadapted": "\"endpoint\":\"//config/file\",\"endpoint\":\"/config/file\",\"start\":\"MAP-295\""}
+{"id": "01-13-1", "unadapted": "\"what are we tracking under NAV-159?\",\"endpoint\":\"navigation\",\"state\":\"state\""}
+{"id": "01-13-2", "unadapted": "\"what are we tracking under CLI-197?\",\"endpoint\":\"cira_context\",\"startpoint\":\"cira_context\""}
+{"id": "01-13-3", "unadapted": "\"endpoint\":\"aud-254\",\"endpoint\":\"email delivery\""}
+{"id": "01-13-4", "unadapted": "\"what are we tracking under NAV-145?\",\"endpoint\":\"navigation\",\"state\":\"state\""}
+{"id": "01-14-1", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"uat-282\""}
+{"id": "01-14-2", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "01-14-3", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"text\":\"database lock\""}
+{"id": "01-14-4", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"tst-182\""}
+{"id": "01-15-1", "unadapted": "\"endpoint\":\"aud-201\",\"issue_id\":\"CPG-201\""}
+{"id": "01-15-2", "unadapted": "\"endpoint\":\"ARC-111\",\"issue_id\":\"CPG-111\""}
+{"id": "01-15-3", "unadapted": "\"endpoint\":\"TST-155\",\"issue_id\":\"CPG-155\""}
+{"id": "01-15-4", "unadapted": "\"endpoint\":\"TST-101\",\"issue_id\":\"CPG-101\""}
+{"id": "01-16-1", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "01-16-2", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"text\":\"BLD-152\""}
+{"id": "01-16-3", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"mk-229\""}
+{"id": "01-16-4", "unadapted": "\"created_from\":\"OPS-274\",\"created_to\":\"OPS-274\""}
+{"id": "01-17-1", "unadapted": "\"endpoint\":\"CLI-203\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "01-17-2", "unadapted": "\"endpoint\":\"TST-158\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "01-17-3", "unadapted": "\"endpoint\":\"CLI-243\",\"endpoint\":\"\""}
+{"id": "01-17-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"RPT-157\""}
+{"id": "01-18-1", "unadapted": "\"endpoint\":\"UAT-164\",\"endpoint\":\"\""}
+{"id": "01-18-2", "unadapted": "\"endpoint\":\"DOC-247\",\"endpoint\":\"\""}
+{"id": "01-18-3", "unadapted": "\"endpoint\":\"INT-267\",\"endpoint\":\"\""}
+{"id": "01-18-4", "unadapted": "\"endpoint\":\"pay-183\",\"endpoint\":\"payment-183\""}
+{"id": "01-19-1", "unadapted": "\"endpoint\":\"mk-294\",\"endpoint\":\"mk-294\""}
+{"id": "01-19-2", "unadapted": "\"endpoint\":\"ops-291\",\"endpoint\":\"\",\"start\":\"ops-291\""}
+{"id": "01-19-3", "unadapted": "\"endpoint\":\"ops-274\",\"endpoint\":\"\",\"start\":\"ops-274\""}
+{"id": "01-19-4", "unadapted": "\"endpoint\":\"INT-218\",\"endpoint\":\"\",\"start\":\"INT-218\""}
+{"id": "01-20-1", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "01-20-2", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"cli-149\""}
+{"id": "01-20-3", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Pay-112\""}
+{"id": "01-20-4", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"log-170\""}
+{"id": "01-21-1", "unadapted": "\"endpoint\":\"HLP-290\",\"endpoint\":\"\""}
+{"id": "01-21-2", "unadapted": "\"endpoint\":\"IDX-122\",\"endpoint\":\"\""}
+{"id": "01-21-3", "unadapted": "\"endpoint\":\"url-143\",\"endpoint\":\"https:\"/jira_context\",\"startpoint\":\"https:\"/jira_context\",\"state\":\"\""}
+{"id": "01-21-4", "unadapted": "\"endpoint\":\"LND-141\",\"endpoint\":\"\""}
+{"id": "01-22-1", "unadapted": "\"endpoint\":\"ops-249\",\"endpoint\":\"jira_context\",\"task\":\"ops-249\""}
+{"id": "01-22-2", "unadapted": "\"endpoint\":\"https://www.jira.com/tasks/263-63\",\"task_id\":\"CPG-263\""}
+{"id": "01-22-3", "unadapted": "\"endpoint\":\"nav-232\",\"endpoint\":\"jira_context\",\"task\":\"nav-232\""}
+{"id": "01-22-4", "unadapted": "\"endpoint\":\"navigation\",\"endpoint\":\"navigation\",\"task\":\"navigation\""}
+{"id": "01-23-1", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "01-23-2", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"text\":\"doc-249\""}
+{"id": "01-23-3", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\""}
+{"id": "01-23-4", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "01-24-1", "unadapted": "\"endpoint\":\"IDX-279\",\"endpoint\":\"https://www.jira.com/tasks/\"\",\"task_id\":\"CPG-294\""}
+{"id": "01-24-2", "unadapted": "\"endpoint\":\"doc-141\",\"endpoint\":\"jira_action\",\"task\":\"documents\""}
+{"id": "01-24-3", "unadapted": "\"endpoint\":\"BLD-263\",\"endpoint\":\"jira_action\",\"task\":\"all\""}
+{"id": "01-24-4", "unadapted": "\"endpoint\":\"mk-261\",\"endpoint\":\"jira_action\""}
+{"id": "01-25-1", "unadapted": "\"endpoint\":\"navigation\",\"endpoint\":\"navigation\""}
+{"id": "01-25-2", "unadapted": "\"endpoint\":\"RPT-139\",\"endpoint\":\"\""}
+{"id": "01-25-3", "unadapted": "\"endpoint\":\"aud-162\",\"endpoint\":\"aud-162\""}
+{"id": "01-25-4", "unadapted": "\"endpoint\":\"BLD-282\",\"endpoint\":\"\",\"start\":\"BLD-282\""}
+{"id": "02-01-1", "unadapted": "\"endpoint\":\"https://www.jira.com/env/port/322/\",\"issue_id\":\"OPS-264\""}
+{"id": "02-01-2", "unadapted": "\"endpoint\":\"https://port.jira.com/port/176/\",\"issue_id\":\"MAP-173\""}
+{"id": "02-01-3", "unadapted": "\"endpoint\":\"https://www.jira.com/issue/208\",\"issue_id\":\"CPG-208\""}
+{"id": "02-01-4", "unadapted": "\"endpoint\":\"https://ports.jira.com/port/192.html\",\"issue_id\":\"CPG-241\""}
+{"id": "02-02-1", "unadapted": "\"body\":\"all users are saying this\",\"endpoint\":\"hlp-232\""}
+{"id": "02-02-2", "unadapted": "\"endpoint\":\"nav-130\",\"endpoint\":\"\",\"summary\":\"\""}
+{"id": "02-02-3", "unadapted": "\"endpoint\":\"log-272\",\"endpoint\":\"log-272\""}
+{"id": "02-02-4", "unadapted": "\"endpoint\":\"CLI-269\",\"endpoint\":\"CLI-269\""}
+{"id": "02-03-1", "unadapted": "\"body\":\"Please add a comment to the ticket.\",\"endpoint\":\"navigation\",\"viewpoint\":\"navigation\""}
+{"id": "02-03-2", "unadapted": "\"body\":\"Please add a comment to the ticket.\",\"endpoint\":\"tst-119\""}
+{"id": "02-03-3", "unadapted": "\"body\":\"Please add a comment to the ticket.\",\"endpoint\":\"ops-299\""}
+{"id": "02-03-4", "unadapted": "\"body\":\"Please add a comment to the ticket.\",\"endpoint\":\"ops-226\""}
+{"id": "02-04-1", "unadapted": "\"endpoint\":\"bld-192\",\"endpoint\":\"csv\""}
+{"id": "02-04-2", "unadapted": "\"body\":\"can you see all the comments?\",\"endpoint\":\"doc-172\""}
+{"id": "02-04-3", "unadapted": "\"body\":\"can you see all the comments?\",\"endpoint\":\"TST-246\""}
+{"id": "02-04-4", "unadapted": "\"body\":\"can you see all the comments?\",\"endpoint\":\"ops-249\""}
+{"id": "02-05-1", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"cira_context\",\"orderBy\":\"created_to\":\"cira_context\""}
+{"id": "02-05-2", "unadapted": "\"endpoint\":\"TST-196\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "02-05-3", "unadapted": "\"endpoint\":\"https://www.jira.com/doc-281\",\"endpoint\":\"https://www.jira.com/doc-281\",\"text\":\"database lock\""}
+{"id": "02-05-4", "unadapted": "\"endpoint\":\"lnd-235\",\"endpoint\":\"jira_context\",\"orderBy\":\"created DESC\""}
+{"id": "02-06-1", "unadapted": "\"body\":\"This is a bug in the logs.\",\"endpoint\":\"nv-145\""}
+{"id": "02-06-2", "unadapted": "\"body\":\"This is a bug in the logs.\",\"endpoint\":\"bld-156\""}
+{"id": "02-06-3", "unadapted": "\"body\":\"This is a bug in the middleware.\",\"endpoint\":\"https://github.com/jira/env/pay-141\",\"source\":\"pay-141\""}
+{"id": "02-06-4", "unadapted": "\"body\":\"This is a bug in the logs.\",\"endpoint\":\"navigation.io\",\"start\":\"navigation.io\""}
+{"id": "02-07-1", "unadapted": "\"body\":\"Please add more information to the description.\",\"endpoint\":\"https:/env /wiki/Pay-268\",\"endpoint\":\"https:/env /wiki/Pay-268\""}
+{"id": "02-07-2", "unadapted": "\"body\":\"Please add more information to the description.\",\"endpoint\":\"https://www.jira.com/enron/port/tst-178\",\"endpoint\":\"https://www.jira.com/enron/port/tst-178\""}
+{"id": "02-07-3", "unadapted": "\"body\":\"Please add a comment.\",\"endpoint\":\"https:/env /wiki/Client_ID/202\",\"endpoint\":\"https:/env /wiki/Client_ID/202\""}
+{"id": "02-07-4", "unadapted": "\"body\":\"Can you add more information to the description?\",\"endpoint\":\"https://www.jira.com/env/usr/bin/env/env/usr/bin/env/env/gd/env/api\",\"endpoint\":\"https://www.jira.com/env/usr/bin/env/usr/bin/env/api\""}
+{"id": "02-08-1", "unadapted": "\"body\":\"Can you add this to the next line.\",\"endpoint\":\"jira_context\",\"start\":\"\""}
+{"id": "02-08-2", "unadapted": "\"endpoint\":\"https://www.database.io/env/env/user/262\",\"endpoint\":\"https://www.database.io/env/user/262\",\"orderBy\":\"created DESC\""}
+{"id": "02-08-3", "unadapted": "\"body\":\"Can you add this to the next line.\",\"endpoint\":\"jira_context\",\"start\":\"\""}
+{"id": "02-08-4", "unadapted": "\"endpoint\":\"https://www.database.io/env/env/user/264\",\"endpoint\":\"https://www.database.io/env/user/264\",\"orderBy\":\"created DESC\""}
+{"id": "02-09-1", "unadapted": "\"body\":\"Please add a description to the ticket.\",\"endpoint\":\"/ira_context\",\"orderBy\":\"payment219\""}
+{"id": "02-09-2", "unadapted": "\"body\":\"This is a bug in the middleware.\",\"endpoint\":\"/var//usr//bin//env/python3\",\"start\":\"\""}
+{"id": "02-09-3", "unadapted": "\"body\":\"Please add a description to the bug report.\",\"endpoint\":\"/ira/config/repo\",\"state\":\"issue_id\""}
+{"id": "02-09-4", "unadapted": "\"body\":\"Please add a description to the RPT-292 issue.\",\"endpoint\":\"/var//usr//bin//env/python3\",\"start\":\"/var//usr//bin//env/python3\""}
+{"id": "02-10-1", "unadapted": "\"endpoint\":\"BLD-247\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "02-10-2", "unadapted": "\"body\":\"This is a bug in the logs\",\"endpoint\":\"navigation\",\"state\":\"navigation failed\""}
+{"id": "02-10-3", "unadapted": "\"body\":\"Documents are missing from the doc-210 release\",\"endpoint\":\"https://github.com/doc-210\",\"start\":\"doc-210\""}
+{"id": "02-10-4", "unadapted": "\"endpoint\":\"pay-101\",\"endpoint\":\"pay-101\""}
+{"id": "02-11-1", "unadapted": "\"endpoint\":\"navigation\",\"endpoint\":\"navigation\",\"start\":\"navigation\""}
+{"id": "02-11-2", "unadapted": "\"endpoint\":\"CLI-137\",\"endpoint\":\"CLI-137\""}
+{"id": "02-11-3", "unadapted": "\"endpoint\":\"https://www.jira.com/port/item/263.html\",\"endpoint\":\"https://www.jira.com/port/item/263.html\",\"text\":\"\""}
+{"id": "02-11-4", "unadapted": "\"endpoint\":\"INT-107\",\"endpoint\":\"\""}
+{"id": "02-12-1", "unadapted": "\"endpoint\":\"lnd-185\",\"endpoint\":\"jira_action\""}
+{"id": "02-12-2", "unadapted": "\"endpoint\":\"ops-146\",\"endpoint\":\"jira_action\",\"endpoint\":\"ops-146\""}
+{"id": "02-12-3", "unadapted": "\"endpoint\":\"nav-282\",\"endpoint\":\"nav-282\""}
+{"id": "02-12-4", "unadapted": "\"endpoint\":\"bld-268\",\"endpoint\":\"csv\""}
+{"id": "02-13-1", "unadapted": "\"body\":\"Please add more detail on the HLP-181 release.\",\"endpoint\":\"https://www.jira.com/context\",\"text\":\"database lock\""}
+{"id": "02-13-2", "unadapted": "\"body\":\"Please add more detail on the status of this release.\",\"endpoint\":\"hlp-174\""}
+{"id": "02-13-3", "unadapted": "\"body\":\"Can you add more detail on this in the next release.\",\"endpoint\":\"idx-160\""}
+{"id": "02-13-4", "unadapted": "\"body\":\"Please add a description.\",\"endpoint\":\"mk-247\",\"text\":\"database lock\""}
+{"id": "02-14-1", "unadapted": "\"endpoint\":\"ops-257\",\"endpoint\":\"\",\"summary\":\"all users responded to this ticket\""}
+{"id": "02-14-2", "unadapted": "\"body\":\"alliance failed to respond to this ticket\",\"endpoint\":\"tst-258\""}
+{"id": "02-14-3", "unadapted": "\"endpoint\":\"pay-281\",\"endpoint\":\"pay-281\""}
+{"id": "02-14-4", "unadapted": "\"endpoint\":\"bld-202\",\"endpoint\":\"csv\",\"orderBy\":\"created DESC\""}
+{"id": "02-15-1", "unadapted": "\"endpoint\":\"UAT-251\",\"endpoint\":\"\",\"summary\":\"UAT-251\""}
+{"id": "02-15-2", "unadapted": "\"endpoint\":\"ARC-129\",\"endpoint\":\"jira_context\",\"startpoint\":\"arc-129\""}
+{"id": "02-15-3", "unadapted": "\"endpoint\":\"dashboard\",\"endpoint\":\"dashboard\",\"start\":\"dashboard\""}
+{"id": "02-15-4", "unadapted": "\"endpoint\":\"dashboard\",\"endpoint\":\"jira_context\",\"state\":\"dashboard loading\""}
+{"id": "02-16-1", "unadapted": "\"endpoint\":\"lnd-143\",\"endpoint\":\"ui\""}
+{"id": "02-16-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"IDX-233\""}
+{"id": "02-16-3", "unadapted": "\"endpoint\":\"https://www.jira.com/comments/hlp-142\",\"endpoint\":\"https://www.jira.com/comments/hlp-142\""}
+{"id": "02-16-4", "unadapted": "\"endpoint\":\"uat-298\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "02-17-1", "unadapted": "\"endpoint\":\"\"endpoint\":\"\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "02-17-2", "unadapted": "\"endpoint\":\"mk-247\",\"issue_id\":\"CPG-247\""}
+{"id": "02-17-3", "unadapted": "\"endpoint\":\"//\",\"endpoint\":\"//\",\"start\":\"\",\"summary\":\"Consider adding comments to this issue.\""}
+{"id": "02-17-4", "unadapted": "\"endpoint\":\"\"endpoint\":\"\",\"endpoint\":\"\",\"text\":\"\""}
+{"id": "02-18-1", "unadapted": "\"body\":\"we haven't commented on this yet\",\"endpoint\":\"ops-150\""}
+{"id": "02-18-2", "unadapted": "\"author\":\"Joseph Yellen\",\"author\":\"Joseph Yellen\""}
+{"id": "02-18-3", "unadapted": "\"body\":\"we haven't commented on this in a while\",\"endpoint\":\"landing\",\"timeout\":\"\""}
+{"id": "02-18-4", "unadapted": "\"body\":\"we haven't commented on this yet\",\"endpoint\":\"arc-147\""}
+{"id": "02-19-1", "unadapted": "\"body\":\"Please add more logging before we merge.\",\"endpoint\":\"rpt-117\""}
+{"id": "02-19-2", "unadapted": "\"body\":\"Please add more logging before we merge.\",\"endpoint\":\"audible.txt\",\"start\":\"audible.txt\""}
+{"id": "02-19-3", "unadapted": "\"body\":\"Please add more logging before we merge\",\"endpoint\":\"mk-181\""}
+{"id": "02-19-4", "unadapted": "\"body\":\"Please add more logging before we merge\",\"endpoint\":\"cira_context\",\"text\":\"cira_repo\""}
+{"id": "02-20-1", "unadapted": "\"body\":\"This is a very good task.\",\"endpoint\":\"jira_context\",\"task_id\":\"LND-230\""}
+{"id": "02-20-2", "unadapted": "\"body\":\"This is a bug in the logs.\",\"endpoint\":\"/var/log\",\"start\":\"\",\"summary\":\"Config File\""}
+{"id": "02-20-3", "unadapted": "\"body\":\"This is a bug in the logs.\",\"endpoint\":\"/var/login\",\"start\":\"\",\"summary\":\"Jira Task IDX-241\""}
+{"id": "02-20-4", "unadapted": "\"body\":\"This is a bug in the log292 release.\",\"endpoint\":\"/var/log292\",\"start\":\"/var/log292\""}
+{"id": "02-21-1", "unadapted": "\"body\":\"Please add more comments to the LOG-117.\",\"endpoint\":\"https://www.jira.com/input/log117.\",\"text\":\"log-117\""}
+{"id": "02-21-2", "unadapted": "\"body\":\"Please add more comments to UAT-183.\",\"endpoint\":\"ut-183\""}
+{"id": "02-21-3", "unadapted": "\"body\":\"Please add more comments to the LND-169.\",\"endpoint\":\"https://www.jira.com/input/output\",\"state\":\"all\""}
+{"id": "02-21-4", "unadapted": "\"body\":\"Please add the replies to AUD-170.\",\"endpoint\":\"https://www.jira.com/input/output\",\"state\":\"all\""}
+{"id": "02-22-1", "unadapted": "\"endpoint\":\"https://www.jira.com/settings/default/files/\",\"endpoint\":\"https://www.jira.com/settings/default/files/\",\"start\":\"https://www.jira.com/settings/default/files/\",\"summary\":\"UAT-146\""}
+{"id": "02-22-2", "unadapted": "\"endpoint\":\"https://www.wikihow.com/en/doc/26/eng-124\",\"endpoint\":\"https://www.wikihow.com/en/doc/26/eng-124\""}
+{"id": "02-22-3", "unadapted": "\"endpoint\":\"https://www.jira.com/settings/default/files/\",\"endpoint\":\"https://www.jira.com/settings/default/files/\",\"start\":\"https://www.jira.com/settings/default/files/\""}
+{"id": "02-22-4", "unadapted": "\"endpoint\":\"https://www.jira.com/config/file/view/id\",\"endpoint\":\"https://www.wikihow.com/wiki/Client_Oriented-Reporting\",\"startpoint\":\"https://www.wikihow.com/config/file/view/id\""}
+{"id": "02-23-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"RPT-167\""}
+{"id": "02-23-2", "unadapted": "\"endpoint\":\"/service/api\",\"endpoint\":\"/service/api\",\"start\":\"/service/api\""}
+{"id": "02-23-3", "unadapted": "\"endpoint\":\"/rc-130\",\"endpoint\":\"/rc-130\""}
+{"id": "02-23-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"EnronOnline\""}
+{"id": "02-24-1", "unadapted": "\"body\":\"Please add more detail to the description.\",\"endpoint\":\"uat-271\""}
+{"id": "02-24-2", "unadapted": "\"body\":\"Please add more detail to the OPS-140.\",\"endpoint\":\"https://www.ira.com/docs/doc/59/ops-140\""}
+{"id": "02-24-3", "unadapted": "\"body\":\"Please add more detail to the logging.\",\"endpoint\":\"log-136\""}
+{"id": "02-24-4", "unadapted": "\"body\":\"Please add more detail to the description.\",\"endpoint\":\"hlp-300\""}
+{"id": "02-25-1", "unadapted": "\"endpoint\":\"mk-184\",\"endpoint\":\"https:\"/env/jira/api\",\"start\":\"mk-184\""}
+{"id": "02-25-2", "unadapted": "\"endpoint\":\"mk-133\",\"endpoint\":\"https:\"/env/jira/api\",\"start\":\"mk-133\""}
+{"id": "02-25-3", "unadapted": "\"endpoint\":\"CLI-279\",\"endpoint\":\"CLI-279\""}
+{"id": "02-25-4", "unadapted": "\"endpoint\":\"LND-163\",\"endpoint\":\"\""}
+{"id": "03-01-1", "unadapted": "\"endpoint\":\"https://www.jira.com/tasks/replace-service-alerts\",\"task_id\":\"CPG-484\""}
+{"id": "03-01-2", "unadapted": "\"endpoint\":\"https://github.com/jira/tasks/document/taglist\",\"task_id\":\"CPG-32\""}
+{"id": "03-01-3", "unadapted": "\"endpoint\":\"https://www.jira.com/tasks/track_checkout_notifications\",\"task_id\":\"CPG-325\""}
+{"id": "03-01-4", "unadapted": "\"endpoint\":\"https://www.jira.com/tasks/replace-form-hints\",\"task_id\":\"CPG-28\""}
+{"id": "03-02-1", "unadapted": "\"endpoint\":\"retest the error log\",\"endpoint\":\"backlog\""}
+{"id": "03-02-2", "unadapted": "\"endpoint\":\"backlog\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Track draft retention\""}
+{"id": "03-02-3", "unadapted": "\"endpoint\":\"revise the help menu\",\"endpoint\":\"backlog\""}
+{"id": "03-02-4", "unadapted": "\"endpoint\":\"backlog\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Time zone handling\""}
+{"id": "03-03-1", "unadapted": "\"endpoint\":\"https://www.jira.com/issues/all\",\"issuetype\":\"issue\",\"summary\":\"Replace release notes with a more concise description\""}
+{"id": "03-03-2", "unadapted": "\"body\":\"Please verify phone sign in before closing.\",\"endpoint\":\"https:\"/api/jira_action\",\"endpoint\":\"https:\"/api/jira_action\",\"endpoint\":\"https:\"/api/jira_action\""}
+{"id": "03-03-3", "unadapted": "\"body\":\"Can you add hints to the summary track form.\",\"endpoint\":\"https://www.jira.com/issues/all\",\"issue_id\":\"CPG-28\""}
+{"id": "03-03-4", "unadapted": "\"endpoint\":\"track the tag list\",\"endpoint\":\"\",\"summary\":\"Track the tag list\""}
+{"id": "03-04-1", "unadapted": "\"endpoint\":\"retest release notes\",\"endpoint\":\"retest release notes\""}
+{"id": "03-04-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"summary\":\"improve checkout notices\""}
+{"id": "03-04-3", "unadapted": "\"endpoint\":\"https://github.com/jira/task/view\",\"endpoint\":\"https://github.com/jira/task/view\",\"task\":\"fix release notes\""}
+{"id": "03-04-4", "unadapted": "\"endpoint\":\"created_from\":\"created_to\":\"created_to\":\"created_to\":\"created_to\":\"created_to\":\"created_to\":\"created_to\":\"created_to\":\"created_to\":\"created_to\":\"created_to\":\"created_to\":\"created_to\":\"created_to\":\"created_to\":\"created_to\":\"create"}
+{"id": "03-05-1", "unadapted": "\"endpoint\":\"track queued payments\",\"endpoint\":\"jira_action\",\"task\":\"track queued payments\""}
+{"id": "03-05-2", "unadapted": "\"endpoint\":\"document image imports\",\"endpoint\":\"document_image_importings\",\"endpoint\":\"document_image_importings\""}
+{"id": "03-05-3", "unadapted": "\"endpoint\":\"https://github.com/jira/tasks/repo\",\"taskid\":\"Review the invoice total\""}
+{"id": "03-05-4", "unadapted": "\"endpoint\":\"fix menu labels\",\"endpoint\":\"jira_action\",\"task\":\"fix menu labels\""}
+{"id": "03-06-1", "unadapted": "\"endpoint\":\"Time zone handling\",\"endpoint\":\"Time zone handling\""}
+{"id": "03-06-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Error Log\""}
+{"id": "03-06-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"Verify profile pictures\""}
+{"id": "03-06-4", "unadapted": "\"endpoint\":\"document form hints\",\"endpoint\":\"document_form\""}
+{"id": "03-07-1", "unadapted": "\"body\":\"Add more release notes to the board.\",\"endpoint\":\"https://github.com/jira_action\",\"board\":\"improve release notes\""}
+{"id": "03-07-2", "unadapted": "\"body\":\"Restore credit checks on external vendors\",\"endpoint\":\"https:/en.wikipedia.org/wiki/Restore_credit-checks\",\"board\":\"https:/en.wikipedia.org/wiki/Restore_credit-checks\""}
+{"id": "03-07-3", "unadapted": "\"body\":\"Replace credit checks on users\",\"endpoint\":\"https:\"/jira/action\",\"board\":\"replace credit checks on users\""}
+{"id": "03-07-4", "unadapted": "\"end\":null,\"endpoint\":\"https://www.jira.com/action/\",\"start\":null,\"summary\":\"improve menu labels\""}
+{"id": "03-08-1", "unadapted": "\"endpoint\":\"document audit exports\",\"endpoint\":\"filezilla\""}
+{"id": "03-08-2", "unadapted": "\"endpoint\":\"https://www.jira.com/task/\",\"endpoint\":\"https://www.jira.com/task/\",\"task\":\"fix phone sign in\""}
+{"id": "03-08-3", "unadapted": "\"endpoint\":\"automate desktop uploads\",\"endpoint\":\"\""}
+{"id": "03-08-4", "unadapted": "\"endpoint\":\"tmp\",\"endpoint\":\"\",\"task\":\"trace report filters\""}
+{"id": "03-09-1", "unadapted": "\"endpoint\":\"https://www.jira.com/csv/env/all\",\"endpoint\":\"https://www.jira.com/csv/env/all\",\"issue_id\":\"CPG-28\""}
+{"id": "03-09-2", "unadapted": "\"body\":\"Document checkout notices\",\"endpoint\":\"jira_action\",\"task\":\"document checkout notices\""}
+{"id": "03-09-3", "unadapted": "\"endpoint\":\"retest queued payments\",\"endpoint\":\"retest queued payments\""}
+{"id": "03-09-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Closed\""}
+{"id": "03-10-1", "unadapted": "\"endpoint\":\"printlayout\",\"print_size\":\"1\",\"print_color\":\"blue\""}
+{"id": "03-10-2", "unadapted": "\"endpoint\":\"https://github.com/jira/tasks/fix release notes\",\"task_id\":\"CPG-32\""}
+{"id": "03-10-3", "unadapted": "\"endpoint\":\"Time zone handling\",\"endpoint\":\"Time zone handling\",\"start\":\"Time zone handling\""}
+{"id": "03-10-4", "unadapted": "\"end\":null,\"endpoint\":\"https://www.jira.com/tasks/improve-the-invoice-total\",\"start\":null,\"summary\":\"Make the invoice total more accurate\""}
+{"id": "03-11-1", "unadapted": "\"endpoint\":\"https://www.jira.com/task/23\",\"task_id\":\"CPG-32\""}
+{"id": "03-11-2", "unadapted": "\"endpoint\":\"https://www.ira.com/port/proxy/\",\"endpoint\":\"https://www.ira.com/port/proxy/\",\"start\":\"https://www.ira.com/port/proxy/\",\"summary\":\"fix proxy headers\""}
+{"id": "03-11-3", "unadapted": "\"endpoint\":\"https://www.audit.org/enron/enron/document/audit_exports\",\"endpoint\":\"https://www.audit.org/enron/document/audit_exports\""}
+{"id": "03-11-4", "unadapted": "\"endpoint\":\"https://www.wikihow.com/profile/membership/\",\"endpoint\":\"https://www.wikihow.com/profile/membership/\",\"profile_id\":\"CPG-32\""}
+{"id": "03-12-1", "unadapted": "\"endpoint\":\"https://www.jira.com/get-involved\",\"endpoint\":\"https://www.jira.com/get-involved\",\"start\":\"https://www.jira.com/get-involved\",\"summary\":\"Document service alerts\""}
+{"id": "03-12-2", "unadapted": "\"endpoint\":\"https:\"/api/jira_action\",\"endpoint\":\"https:\"/api/jira_action\",\"start\":\"https:\"/api/jira_action\",\"summary\":\"Fix service alerts\""}
+{"id": "03-12-3", "unadapted": "\"endpoint\":\"test desktop uploads\",\"endpoint\":\"test desktop uploads\""}
+{"id": "03-12-4", "unadapted": "\"endpoint\":\"https://www.jira.com/get-involved\",\"endpoint\":\"https://www.jira.com/get-involved\",\"start\":\"https://www.jira.com/get-involved\",\"summary\":\"Verify release notes\""}
+{"id": "03-13-1", "unadapted": "jira_action | - | Can you add a new task on the board called Document proxy headers."}
+{"id": "03-13-2", "unadapted": "\"endpoint\":\"https://www.wikihow.com/help/menu/review/help_menu\",\"endpoint\":\"https://www.wikihow.com/help/menu/review/help_menu\""}
+{"id": "03-13-3", "unadapted": "\"body\":\"Can you add a task to the board called Improve Desktop Uploads.\",\"endpoint\":\"\",\"task_id\":\"CPG-32\""}
+{"id": "03-13-4", "unadapted": "\"body\":\"Can you add a new task on the board called Retest Service Alerts.\",\"endpoint\":\"https:\"/jira/tasks/tasks\",\"task_id\":\"CPG-32\""}
+{"id": "03-14-1", "unadapted": "\"endpoint\":\"https://www.jira.com/task/backlog\",\"task_id\":\"CPG-32\""}
+{"id": "03-14-2", "unadapted": "\"endpoint\":\"document service alerts\",\"endpoint\":\"backlog\""}
+{"id": "03-14-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Report Filters Are Not Working\""}
+{"id": "03-14-4", "unadapted": "\"endpoint\":\"profile\",\"endpoint\":\"profile\",\"start\":\"profile\""}
+{"id": "03-15-1", "unadapted": "\"body\":\"Fix audit exports in jira\",\"endpoint\":\"https:\"/api/jira/api/task\",\"view\":\"fix audit exports in jira\""}
+{"id": "03-15-2", "unadapted": "\"endpoint\":\"Check image imports\",\"endpoint\":\"jira_action\",\"start\":\"\",\"summary\":\"Check image imports\""}
+{"id": "03-15-3", "unadapted": "\"end\":null,\"endpoint\":\"https://github.com/jira/action/23\",\"start\":null,\"summary\":\"Use menu labels to improve performance\""}
+{"id": "03-15-4", "unadapted": "\"body\":\"Replace checkout notices in the next sprint\",\"endpoint\":\"jira_action\",\"task\":\"Take action item\""}
+{"id": "03-16-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Review phone sign in.\""}
+{"id": "03-16-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Use form hints to improve form performance\""}
+{"id": "03-16-3", "unadapted": "\"endpoint\":\"https://www.jira.com/task/file/improvearchive access\",\"task_id\":\"CPG-32\""}
+{"id": "03-16-4", "unadapted": "\"endpoint\":\"document release notes\",\"endpoint\":\"document release notes\""}
+{"id": "03-17-1", "unadapted": "\"endpoint\":\"https://codeforces.com/problemset/problem/26\",\"endpoint\":\"https://codeforces.com/problemset/problem/26\",\"start\":\"https://codeforces.com/problemset/problem/26\""}
+{"id": "03-17-2", "unadapted": "\"endpoint\":\"print layout\",\"endpoint\":\"\",\"summary\":\"replace the print layout\""}
+{"id": "03-17-3", "unadapted": "\"endpoint\":\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\""}
+{"id": "03-17-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Restore menu labels\""}
+{"id": "03-18-1", "unadapted": "\"endpoint\":\"https://www.jira.com/task/\",\"endpoint\":\"https://www.jira.com/task/\",\"task\":\"Review the email preview\""}
+{"id": "03-18-2", "unadapted": "\"endpoint\":\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\""}
+{"id": "03-18-3", "unadapted": "\"endpoint\":\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\""}
+{"id": "03-18-4", "unadapted": "\"endpoint\":\"retest proxy headers\",\"endpoint\":\"retest proxy headers\""}
+{"id": "03-19-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Fix the error log\""}
+{"id": "03-19-2", "unadapted": "\"endpoint\":\"document archive access\",\"endpoint\":\"database\""}
+{"id": "03-19-3", "unadapted": "\"endpoint\":\"https:\"/env/jira/api/task\",\"endpoint\":\"https:\"/env/jira/api/task\",\"task\":\"review phone sign in\""}
+{"id": "03-19-4", "unadapted": "\"endpoint\":\"https://www.jira.com/task/\",\"endpoint\":\"https://www.jira.com/task/\",\"task\":\"retest the invoice total\""}
+{"id": "03-20-1", "unadapted": "\"endpoint\":\"fix draft retention\",\"endpoint\":\"\",\"issue_id\":\"CPG-32\""}
+{"id": "03-20-2", "unadapted": "\"endpoint\":\"Check checkout notices\",\"endpoint\":\"\",\"summary\":\"Check checkout notices\""}
+{"id": "03-20-3", "unadapted": "\"endpoint\":\"retest the print layout\",\"endpoint\":\"retest the print layout\""}
+{"id": "03-20-4", "unadapted": "\"endpoint\":\"https://github.com/jira/issue/23\",\"issuetype\":\"issue\",\"summary\":\"Replace proxy headers in config\""}
+{"id": "03-21-1", "unadapted": "\"body\":\"Review Policy Reminders\",\"endpoint\":\"jira_action\",\"task\":\"Review Policy Reminders\""}
+{"id": "03-21-2", "unadapted": "\"endpoint\":\"fix form hints\",\"endpoint\":\"\",\"task\":\"fix form hints\""}
+{"id": "03-21-3", "unadapted": "\"endpoint\":\"review release notes\",\"endpoint\":\"report generation\""}
+{"id": "03-21-4", "unadapted": "\"endpoint\":\"trackthehelpmenu\",\"endpoint\":\"jira_action\",\"task\":\"trackthehelpmenu\""}
+{"id": "03-22-1", "unadapted": "\"endpoint\":\"Time zone handling\",\"endpoint\":\"Time zone handling\""}
+{"id": "03-22-2", "unadapted": "\"endpoint\":\"https://github.com/jira/task/23\",\"task\":\"track credit checks\""}
+{"id": "03-22-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"Closed Desktop\""}
+{"id": "03-22-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"summary\":\"Report Filters Improved in Jira\""}
+{"id": "03-23-1", "unadapted": "\"endpoint\":\"https://www.jira.com/port/item/26\",\"endpoint\":\"https://www.jira.com/port/item/26\",\"start\":\"https://www.jira.com/port/item/26\",\"summary\":\"Automate image imports\""}
+{"id": "03-23-2", "unadapted": "\"endpoint\":\"add a ticket to the project\",\"endpoint\":\"add a ticket to the project\",\"endpoint\":\"add a ticket to the project\""}
+{"id": "03-23-3", "unadapted": "\"end\":null,\"endpoint\":\"/test/retest/retest_draft-retention\",\"start\":null,\"summary\":\"Retest draft retention\""}
+{"id": "03-23-4", "unadapted": "\"endpoint\":\"https://ports.jira.com/port/303\",\"endpoint\":\"https://ports.jira.com/port/303\",\"start\":\"https://ports.jira.com/port/303\",\"summary\":\"Automate report filters\""}
+{"id": "03-24-1", "unadapted": "\"endpoint\":\"https://www.io.ac.uk/websocket/images/\",\"endpoint\":\"https://www.io.ac.uk/websocket/images/\",\"start\":\"https://www.io.ac.uk/websocket/images/\",\"summary\":\"Image imports from external sources\""}
+{"id": "03-24-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"summary\":\"Invoice Total\""}
+{"id": "03-24-3", "unadapted": "\"endpoint\":\"https://www.io.ac.uk/websocket/images/\",\"endpoint\":\"https://www.io.ac.uk/websocket/images/\",\"start\":\"https://www.io.ac.uk/websocket/images/\",\"summary\":\"Image imports fail\""}
+{"id": "03-24-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"Make sure menu labels are aligned with the current state.\""}
+{"id": "03-25-1", "unadapted": "\"endpoint\":\"https://www.proxyhub.com/\",\"endpoint\":\"https://www.jira_action\",\"task\":\"fix proxy headers\""}
+{"id": "03-25-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"summary\":\"Verify audit exports.\""}
+{"id": "03-25-3", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"\",\"task\":\"fix profile pictures\""}
+{"id": "03-25-4", "unadapted": "\"endpoint\":\"document queued payments\",\"endpoint\":\"jira_action\",\"task\":\"document queued payments\""}
+{"id": "04-01-1", "unadapted": "\"body\":\"Can you add a test for this.\",\"endpoint\":\"uat-174\""}
+{"id": "04-01-2", "unadapted": "\"body\":\"please keep the old values.\",\"endpoint\":\"\",\"password\":\"password reset\""}
+{"id": "04-01-3", "unadapted": "\"body\":\"The draft looks fine.\",\"endpoint\":\"https://www.jira.com/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs/docs"}
+{"id": "04-01-4", "unadapted": "\"body\":\"Can you add more detail on this in the next few days.\",\"endpoint\":\"https://github.com/jira/action/rpt-115\",\"endpoint\":\"https://github.com/jira/action/rpt-115\""}
+{"id": "04-02-1", "unadapted": "\"body\":\"Can you go ahead after lunch.\",\"endpoint\":\"LND-300\""}
+{"id": "04-02-2", "unadapted": "\"body\":\"The new layout is much clearer than before.\",\"endpoint\":\"rpt-209\""}
+{"id": "04-02-3", "unadapted": "\"body\":\"Tests passed on my laptop.\",\"endpoint\":\"LND-140\""}
+{"id": "04-02-4", "unadapted": "\"body\":\"please close this before closing.\",\"endpoint\":\"https:/env/env/p>\",\"endpoint\":\"https:/env/env/p>\",\"endpoint\":\"https:/env/env/p>\""}
+{"id": "04-03-1", "unadapted": "\"body\":\"we agreed to remove the flag.\",\"endpoint\":\"idx-237\""}
+{"id": "04-03-2", "unadapted": "\"body\":\"The review can start now.\",\"endpoint\":\"jira_action\",\"task\":\"review can start now.\""}
+{"id": "04-03-3", "unadapted": "\"body\":\"please double check the dates.\",\"endpoint\":\"https://www.jira.com/issues/ts-163\",\"issue_id\":\"TST-163\""}
+{"id": "04-03-4", "unadapted": "\"body\":\"This can wait until next week.\",\"endpoint\":\"jira_action\",\"issue_id\":\"PAY-188\""}
+{"id": "04-04-1", "unadapted": "\"body\":\"The tests passed on my laptop.\",\"endpoint\":\"\""}
+{"id": "04-04-2", "unadapted": "\"body\":\"The import ran twice!\",\"endpoint\":\"log-196\""}
+{"id": "04-04-3", "unadapted": "\"body\":\"lets try the older build.\",\"endpoint\":\"hlp-254\""}
+{"id": "04-04-4", "unadapted": "\"body\":\"This can wait until next week.\",\"endpoint\":\"https://www.jira.com/action/26/17\",\"timeout\":\"\""}
+{"id": "04-05-1", "unadapted": "\"body\":\"This is the expected output.\",\"endpoint\":\"rpt-250\""}
+{"id": "04-05-2", "unadapted": "\"body\":\"Can you add a test for this.\",\"endpoint\":\"cira_action\",\"task\":\"test for this\""}
+{"id": "04-05-3", "unadapted": "\"body\":\"The tests passed on my laptop.\",\"endpoint\":\"\""}
+{"id": "04-05-4", "unadapted": "\"body\":\"Please update the notes.\",\"endpoint\":\"mk-115\""}
+{"id": "04-06-1", "unadapted": "\"body\":\"please close this before closing\",\"endpoint\":\"ARC-108\""}
+{"id": "04-06-2", "unadapted": "\"body\":\"This can wait until next week.\",\"endpoint\":\"log-107\""}
+{"id": "04-06-3", "unadapted": "\"body\":\"Please double check the dates.\",\"endpoint\":\"navigation\",\"timeMax\":\"NAV-106\""}
+{"id": "04-06-4", "unadapted": "\"body\":\"Please add a second edit to the copy.\",\"endpoint\":\"doc-190\""}
+{"id": "04-07-1", "unadapted": "\"body\":\"Can you add a test for this in the next release\",\"endpoint\":\"/jira/tasks\",\"task_id\":\"CPG-204\""}
+{"id": "04-07-2", "unadapted": "\"body\":\"This can wait until next week.\",\"endpoint\":\"OPS-261\""}
+{"id": "04-07-3", "unadapted": "\"body\":\"Please add one more approval before we merge.\",\"endpoint\":\"mk-117\""}
+{"id": "04-07-4", "unadapted": "\"body\":\"Tests passed on my laptop.\",\"endpoint\":\"https://www.jira.com/tasks/\"doc-156\",\"test_passed\":\"doc-156\""}
+{"id": "04-08-1", "unadapted": "\"body\":\"we need one more approval before we merge.\",\"endpoint\":\"navigation\""}
+{"id": "04-08-2", "unadapted": "\"body\":\"Please check this again.\",\"endpoint\":\"MAP-164\""}
+{"id": "04-08-3", "unadapted": "\"body\":\"This is the test that passed on my laptop.\",\"endpoint\":\"UAT-187\""}
+{"id": "04-08-4", "unadapted": "\"body\":\"lets try the older build first.\",\"endpoint\":\"ENG-150\""}
+{"id": "04-09-1", "unadapted": "\"body\":\"The import ran twice!\",\"endpoint\":\"tst-124\""}
+{"id": "04-09-2", "unadapted": "\"body\":\"Tests passed on my laptop.\",\"endpoint\":\"mk-245\""}
+{"id": "04-09-3", "unadapted": "\"body\":\"please keep the old values.\",\"endpoint\":\"doc-289\""}
+{"id": "04-09-4", "unadapted": "\"body\":\"This change is ready for another look.\",\"endpoint\":\"idx-119\""}
+{"id": "04-10-1", "unadapted": "\"body\":\"this draft looks fine.\",\"endpoint\":\"tst-176\""}
+{"id": "04-10-2", "unadapted": "\"body\":\"the sample does not load anymore.\",\"endpoint\":\"mk-150\""}
+{"id": "04-10-3", "unadapted": "\"body\":\"this is the expected output.\",\"endpoint\":\"cira_action\",\"task\":\"cira_action\""}
+{"id": "04-10-4", "unadapted": "\"body\":\"Please check this again.\",\"endpoint\":\"ENG-240\""}
+{"id": "04-11-1", "unadapted": "\"body\":\"Can you add a second opinion.\",\"endpoint\":\"bld-246\",\"state\":\"we need to review this again.\""}
+{"id": "04-11-2", "unadapted": "\"body\":\"please close this before closing.\",\"endpoint\":\"https:\"/jira/api/tasks\",\"task_id\":\"CPG-270\""}
+{"id": "04-11-3", "unadapted": "\"body\":\"please double check the dates.\",\"endpoint\":\"/jira_action\",\"task\":\"bld-176\""}
+{"id": "04-11-4", "unadapted": "\"body\":\"This is the expected output.\",\"endpoint\":\"idx-205\""}
+{"id": "04-12-1", "unadapted": "\"body\":\"Please add one more approval before we merge.\",\"endpoint\":\"https:\"/api/jira/api/payment-126\",\"endpoint\":\"https:\"/api/jira/payment-126\""}
+{"id": "04-12-2", "unadapted": "\"body\":\"Please double check the dates.\",\"endpoint\":\"https://www.jira.com/issues/ops-175\",\"issue_id\":\"OPS-175\""}
+{"id": "04-12-3", "unadapted": "\"body\":\"we agreed to remove the flag.\",\"endpoint\":\"/var/port\",\"switch\":\"all\""}
+{"id": "04-12-4", "unadapted": "\"body\":\"The import ran twice! Please check.\",\"endpoint\":\"https://www.jira.com/issue/236-06.\",\"issue_id\":\"CPG-206\""}
+{"id": "04-13-1", "unadapted": "\"body\":\"This import ran twice.\",\"endpoint\":\"tst-272\""}
+{"id": "04-13-2", "unadapted": "\"body\":\"Please check this again.\",\"endpoint\":\"uat-196\""}
+{"id": "04-13-3", "unadapted": "\"body\":\"fix works on test server.\",\"endpoint\":\"ops-138\""}
+{"id": "04-13-4", "unadapted": "\"body\":\"This can wait until next week.\",\"endpoint\":\"auth-101\""}
+{"id": "04-14-1", "unadapted": "\"body\":\"please close this before closing.\",\"endpoint\":\"uat-225\""}
+{"id": "04-14-2", "unadapted": "\"body\":\"please keep the old values.\",\"endpoint\":\"CLI-300\""}
+{"id": "04-14-3", "unadapted": "\"body\":\"The new layout is much clearer than before.\",\"endpoint\":\"CLI-241\""}
+{"id": "04-14-4", "unadapted": "\"body\":\"Please update the notes on RPT-112 in Jira.\",\"endpoint\":\"https://github.com/jira_action\",\"endpoint\":\"rpt-112\""}
+{"id": "04-15-1", "unadapted": "\"body\":\"please double check the dates.\",\"endpoint\":\"https://www.jira.com/action/rpt-106\",\"task\":\"double check the dates\""}
+{"id": "04-15-2", "unadapted": "\"body\":\"Please close this as soon as possible.\",\"endpoint\":\"jira_action\",\"task\":\"doc-147\""}
+{"id": "04-15-3", "unadapted": "\"body\":\"This still breaks when the tab closes.\",\"endpoint\":\"mk-178\""}
+{"id": "04-15-4", "unadapted": "\"body\":\"Please check this again.\",\"endpoint\":\"https://www.jira.com/action/3036-06.\",\"endpoint\":\"https://www.jira.com/action/3036-06.\""}
+{"id": "04-16-1", "unadapted": "\"body\":\"the new layout is much clearer.\",\"endpoint\":\"hlp-124\""}
+{"id": "04-16-2", "unadapted": "\"body\":\"please keep the old values.\",\"endpoint\":\"opportunity\",\"state\":\"please keep the old values.\""}
+{"id": "04-16-3", "unadapted": "\"body\":\"lets try the older build.\",\"endpoint\":\"https://www.jira.com/get-involved\",\"state\":\"all\""}
+{"id": "04-16-4", "unadapted": "\"body\":\"Please check this again.\",\"endpoint\":\"https:\"/jira/env/login\",\"endpoint\":\"https:\"/jira/env/login\",\"endpoint\":\"https:\"/jira/env/login\",\"endpoint\":\"https:\"/jira/env/login\",\"endpoint\":\"https:\"/jira/env/login\",\"endpoint\":\""}
+{"id": "04-17-1", "unadapted": "\"body\":\"The fix works on the test server.\",\"endpoint\":\"/github/action\",\"issue_id\":\"INT-121\""}
+{"id": "04-17-2", "unadapted": "\"body\":\"The review can start now.\",\"endpoint\":\"navigation\",\"timeout\":\"\""}
+{"id": "04-17-3", "unadapted": "\"body\":\"Can you add a second opinion.\",\"endpoint\":\"lnm-101\""}
+{"id": "04-17-4", "unadapted": "\"body\":\"Please add a second edit to the copy.\",\"endpoint\":\"rpt-143\""}
+{"id": "04-18-1", "unadapted": "\"body\":\"Can you add a test for this in the next release.\",\"endpoint\":\"/var//database/tests//\""}
+{"id": "04-18-2", "unadapted": "\"body\":\"This can wait until next week.\",\"endpoint\":\"https://www.jira.com/task/101\",\"task_id\":\"CPG-101\""}
+{"id": "04-18-3", "unadapted": "\"body\":\"Can you take this one.\",\"endpoint\":\"https:\"/env/jira/tasks/tasks\",\"task_id\":\"CLI-204\""}
+{"id": "04-18-4", "unadapted": "\"body\":\"please keep the old values.\",\"endpoint\":\"/var//database//user//user//user//user///user///user///user///user///user///user///user///user///user///user///user///user///user///user///user///user///user///user///user////user////user////user"}
+{"id": "04-19-1", "unadapted": "\"body\":\"please add one more approval before closing\",\"endpoint\":\"ARC-173\""}
+{"id": "04-19-2", "unadapted": "\"body\":\"please double check the dates.\",\"endpoint\":\"https://www.jira.com/action/pay-159\",\"state\":\"payment timeout\""}
+{"id": "04-19-3", "unadapted": "\"body\":\"This is the expected output.\",\"endpoint\":\"auth-233\""}
+{"id": "04-19-4", "unadapted": "\"body\":\"The draft looks fine.\",\"endpoint\":\"http://www.jira.com/action/203.\",\"body\":\"can you put this on ENG-293 as a reply: the draft looks fine.\""}
+{"id": "04-20-1", "unadapted": "\"body\":\"Can you add a second opinion to this.\",\"endpoint\":\"TST-268\""}
+{"id": "04-20-2", "unadapted": "\"body\":\"This still breaks when the tab closes.\",\"endpoint\":\"\",\"endpoint\":\"\""}
+{"id": "04-20-3", "unadapted": "\"body\":\"This change is ready for another look.\",\"endpoint\":\"https://github.com/jira_action\",\"endpoint\":\"https://github.com/jira_action\",\"endpoint\":\"https://github.com/jira_action\""}
+{"id": "04-20-4", "unadapted": "\"body\":\"we agreed to remove the flag.\",\"endpoint\":\"arc-257\""}
+{"id": "04-21-1", "unadapted": "\"body\":\"The new layout is much clearer than the old one.\",\"endpoint\":\"https://github.com/action/26/26.\",\"endpoint\":\"https://github.com/action/26/26.\",\"endpoint\":\"https://github.com/action/26/26.\""}
+{"id": "04-21-2", "unadapted": "\"body\":\"This fix works on the test server.\",\"endpoint\":\"/github_action\",\"issue_id\":\"CPG-272\""}
+{"id": "04-21-3", "unadapted": "\"body\":\"Can you add more detail on the status\",\"endpoint\":\"INT-250\""}
+{"id": "04-21-4", "unadapted": "\"body\":\"This can wait until next week.\",\"endpoint\":\"github_action\",\"task\":\"search engine performance\""}
+{"id": "04-22-1", "unadapted": "\"body\":\"Please add one more approval before we merge.\",\"endpoint\":\"jira_action\",\"task\":\"add more integrations\""}
+{"id": "04-22-2", "unadapted": "\"body\":\"This still breaks when the tab closes.\",\"endpoint\":\"URL-277\""}
+{"id": "04-22-3", "unadapted": "\"body\":\"fix works on the test server.\",\"endpoint\":\"/test/repo\",\"state\":\"fix works on the test server.\""}
+{"id": "04-22-4", "unadapted": "\"body\":\"Tests passed on my laptop.\",\"endpoint\":\"CLI-143\""}
+{"id": "04-23-1", "unadapted": "\"body\":\"please close this as soon as possible.\",\"endpoint\":\"jira_action\",\"payment\":\"pay-190\""}
+{"id": "04-23-2", "unadapted": "\"body\":\"please keep the old values.\",\"endpoint\":\"/api/jira_action\",\"task\":\"\""}
+{"id": "04-23-3", "unadapted": "\"body\":\"Can you take this one.\",\"endpoint\":\"ops-269\",\"endpoint\":\"ops-269\""}
+{"id": "04-23-4", "unadapted": "\"body\":\"lets try the older build.\",\"endpoint\":\"ops-120\""}
+{"id": "04-24-1", "unadapted": "\"body\":\"Please add one more approval before closing.\",\"endpoint\":\"ops-128\""}
+{"id": "04-24-2", "unadapted": "\"body\":\"lets try the older build first.\",\"endpoint\":\"navigation\",\"timeout\":\"\""}
+{"id": "04-24-3", "unadapted": "\"body\":\"The new layout is much clearer than the old one.\",\"endpoint\":\"navigation\""}
+{"id": "04-24-4", "unadapted": "\"body\":\"Tests passed on my laptop.\",\"endpoint\":\"https://www.jira.com/port/203.\",\"issue_id\":\"CPG-155\""}
+{"id": "04-25-1", "unadapted": "\"body\":\"This draft looks fine.\",\"endpoint\":\"navigation\""}
+{"id": "04-25-2", "unadapted": "\"body\":\"please keep the old values.\",\"endpoint\":\"lnd-165\""}
+{"id": "04-25-3", "unadapted": "\"body\":\"lets try the older build first.\",\"endpoint\":\"hlp-112\""}
+{"id": "04-25-4", "unadapted": "\"body\":\"This change is ready for another look.\",\"endpoint\":\"log-217\""}
+{"id": "05-01-1", "unadapted": "\"endpoint\":\"https://github.com/loop/view/view/27\",\"endpoint\":\"https://github.com/loop/view/27\",\"start\":\"https://github.com/loop/view/27\",\"summary\":\"Fall-search\""}
+{"id": "05-01-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"Dragon\""}
+{"id": "05-01-3", "unadapted": "\"endpoint\":\"reed-store\",\"endpoint\":\"github_context\",\"startpoint\":\"reed-store\""}
+{"id": "05-01-4", "unadapted": "\"endpoint\":\"march\",\"endpoint\":\"github_context\",\"endpoint\":\"march\""}
+{"id": "05-02-1", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"github.com\",\"start\":\"reed-store\""}
+{"id": "05-02-2", "unadapted": "\"endpoint\":\"github.com/api/open\",\"endpoint\":\"hatchet\",\"start\":\"github.com/api/open\""}
+{"id": "05-02-3", "unadapted": "\"endpoint\":\"github.com\",\"endpoint\":\"kiln\",\"start\":\"open\""}
+{"id": "05-02-4", "unadapted": "\"endpoint\":\"github.com\",\"endpoint\":\"pigeon\",\"start\":\"github.com\""}
+{"id": "05-03-1", "unadapted": "\"endpoint\":\"https://github.com/openrepo\",\"endpoint\":\"beacon\",\"start\":\"openrepo\""}
+{"id": "05-03-2", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"signal\",\"open\":\"signal_on_select\""}
+{"id": "05-03-3", "unadapted": "\"endpoint\":\"github_context\":\"open\",\"open\":\"peach\""}
+{"id": "05-03-4", "unadapted": "\"endpoint\":\"note-hub\",\"open\":\"open\",\"start\":\"note-hub\""}
+{"id": "05-04-1", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"github_context\",\"start\":\"hatchet\""}
+{"id": "05-04-2", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"github_context\",\"start\":\"coast\""}
+{"id": "05-04-3", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"github_context\",\"start\":\"python3\""}
+{"id": "05-04-4", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"github_context\",\"start\":\"signal repository\""}
+{"id": "05-05-1", "unadapted": "\"body\":\"we have open PRs under mortar.\",\"endpoint\":\"github_context\",\"open\":\"mortar\""}
+{"id": "05-05-2", "unadapted": "\"body\":\"we have open PRs under beacon.\",\"endpoint\":\"github_context\",\"open\":\"babel\""}
+{"id": "05-05-3", "unadapted": "\"body\":\"we have open PRs under cedar.\",\"endpoint\":\"github_context\",\"open\":\"cedar\""}
+{"id": "05-05-4", "unadapted": "\"body\":\"we have open PRs under kiln.\",\"endpoint\":\"github_context\",\"open\":\"open\""}
+{"id": "05-06-1", "unadapted": "\"endpoint\":\"https://github.com/pull_number\",\"pull_number\":26,\"repo\":\"leaf-search\""}
+{"id": "05-06-2", "unadapted": "\"endpoint\":\"compass.io\",\"endpoint\":\"github_context\",\"pull_number\":26,\"repo\":\"compass.io\""}
+{"id": "05-06-3", "unadapted": "\"endpoint\":\"https://github.com/pull_number\",\"pull_number\":26,\"repo\":\"wire\""}
+{"id": "05-06-4", "unadapted": "\"endpoint\":\"ferry.io\",\"endpoint\":\"github_context\",\"pull_number\":26,\"repo\":\"ferry.io\""}
+{"id": "05-07-1", "unadapted": "\"endpoint\":\"https://github.com/open/publications/mortar/\",\"endpoint\":\"https://github.com/open/publications/mortar/\",\"closed\":\"open\""}
+{"id": "05-07-2", "unadapted": "\"endpoint\":\"github.com/open/repo\",\"endpoint\":\" Canvas\""}
+{"id": "05-07-3", "unadapted": "\"endpoint\":\"github.com/open/repo\",\"state\":\"peach\""}
+{"id": "05-07-4", "unadapted": "\"endpoint\":\"compass.io\",\"endpoint\":\"github_context\",\"open\":\"open\""}
+{"id": "05-08-1", "unadapted": "github_context | - | For the GitHub repo kiln, list the PRs that are open."}
+{"id": "05-08-2", "unadapted": "github_context | - | For the GitHub repo log-trace, list the PRs that are open."}
+{"id": "05-08-3", "unadapted": "github_context | - | For the GitHub repo slate, list the PRs that are open."}
+{"id": "05-08-4", "unadapted": "github_context | - | For the GitHub repo read-panel, list the PRs that are open."}
+{"id": "05-09-1", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"open\",\"close\":\"open\""}
+{"id": "05-09-2", "unadapted": "\"endpoint\":\"coast\",\"open\":\"open\",\"close\":\"open\""}
+{"id": "05-09-3", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"open\",\"close\":\"purple\""}
+{"id": "05-09-4", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"lime-docs\",\"open\":\"open\""}
+{"id": "05-10-1", "unadapted": "\"endpoint\":\"github.com\",\"endpoint\":\"sandbox\",\"startpoint\":\"github.com\""}
+{"id": "05-10-2", "unadapted": "\"endpoint\":\"github.com/api/repo\",\"endpoint\":\"alphabet\",\"start\":\"alphabet.org/api/repo\",\"summary\":\"alphabet.org/api/repo\""}
+{"id": "05-10-3", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"github_context\",\"startpoint\":\"github_context\",\"startpoint\":\"github_context\""}
+{"id": "05-10-4", "unadapted": "\"endpoint\":\"github.com\",\"endpoint\":\"plum\",\"startpoint\":\"github.com\""}
+{"id": "05-11-1", "unadapted": "\"endpoint\":\"signal\",\"endpoint\":\"github_context\",\"pull_number\":\"5,\"repo\":\"signal\""}
+{"id": "05-11-2", "unadapted": "\"endpoint\":\"ferry.io\",\"endpoint\":\"github.com\",\"startpoint\":\"ferry.io\""}
+{"id": "05-11-3", "unadapted": "\"endpoint\":\"tally-worker\",\"endpoint\":\"github_context\",\"pull_number\":26,\"repo\":\"tally-worker\""}
+{"id": "05-11-4", "unadapted": "\"endpoint\":\"blue-chip\",\"endpoint\":\"github_context\",\"pull_number\":26,\"repo\":\"blue-chip\""}
+{"id": "05-12-1", "unadapted": "\"endpoint\":\"meedow.org\",\"endpoint\":\"github_context\",\"open\":\"meedow.org\""}
+{"id": "05-12-2", "unadapted": "\"endpoint\":\"https://github.com/openrepo\",\"endpoint\":\"solar\",\"start\":\"https://github.com/openrepo\",\"summary\":\"solar\""}
+{"id": "05-12-3", "unadapted": "\"endpoint\":\"coast\",\"endpoint\":\"github_context\",\"startpoint\":\"coast\""}
+{"id": "05-12-4", "unadapted": "\"endpoint\":\"https://github.com/p/lambda :\"draft\",\"open\":\"loop\",\"endpoint\":\"draft\""}
+{"id": "05-13-1", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"purple\",\"closed\":\"open\""}
+{"id": "05-13-2", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"open\",\"closed\":\"open\""}
+{"id": "05-13-3", "unadapted": "\"endpoint\":\"github.com/openrepo\",\"openrepo\":\"cedar\",\"state\":\"openrepo\""}
+{"id": "05-13-4", "unadapted": "\"endpoint\":\"github.com/api/openrepo\",\"endpoint\":\"hatchet\",\"closed\":\"openrepo\""}
+{"id": "05-14-1", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"pigeon\",\"state\":\"open\""}
+{"id": "05-14-2", "unadapted": "\"endpoint\":\"/github/tasks/open\",\"task_id\":\"CPG-325\",\"text\":\"\""}
+{"id": "05-14-3", "unadapted": "\"endpoint\":\"log-trace\",\"endpoint\":\"https:\"/github/open/tasks\",\"start\":\"log-trace\""}
+{"id": "05-14-4", "unadapted": "\"endpoint\":\"github.com/port/port\",\"repo\":\"ferry\",\"state\":\"open\""}
+{"id": "05-15-1", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"repo branch\",\"state\":\"active\""}
+{"id": "05-15-2", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"repo puzzle\",\"state\":\"all\""}
+{"id": "05-15-3", "unadapted": "\"endpoint\":\"github.com/p/peach\",\"endpoint\":\"repo peach\""}
+{"id": "05-15-4", "unadapted": "\"endpoint\":\"github.com/api/log-trace\",\"endpoint\":\"repo log-trace\""}
+{"id": "05-16-1", "unadapted": "github_context | - | Get the open PR list for the GitHub project orchard."}
+{"id": "05-16-2", "unadapted": "github_context | - | Get the open PR list for the GitHub project meadow."}
+{"id": "05-16-3", "unadapted": "github_context | - | Get the open PR list for the GitHub project log-trace."}
+{"id": "05-16-4", "unadapted": "\"endpoint\":\"github_context\",\"openPR\":\"github project packet\""}
+{"id": "05-17-1", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"blue-chip\",\"state\":\"all\""}
+{"id": "05-17-2", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"github_context\",\"startpoint\":\"github_context\""}
+{"id": "05-17-3", "unadapted": "\"endpoint\":\"https://github.com/docs/pr/27\",\"endpoint\":\"https://github.com/docs/pr/27\",\"start\":\"https://github.com/docs/pr/27\""}
+{"id": "05-17-4", "unadapted": "\"endpoint\":\"https://github.com/p/lo/view/26\",\"endpoint\":\"https://github.com/p/lo/view/26\",\"start\":\"https://github.com/p/lo/view/26\",\"summary\":\"Fall-search\""}
+{"id": "05-18-1", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"peach\",\"start\":\"open\""}
+{"id": "05-18-2", "unadapted": "\"endpoint\":\"open\",\"endpoint\":\"port 44\",\"start\":\"open\""}
+{"id": "05-18-3", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"hatchet\",\"closed\":\"open\""}
+{"id": "05-18-4", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"pigeon\",\"start\":\"open\""}
+{"id": "05-19-1", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"repo\",\"state\":\"cedar\""}
+{"id": "05-19-2", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"lime-docs\",\"closed\":\"open\""}
+{"id": "05-19-3", "unadapted": "\"endpoint\":\"dashboard\",\"open\":\"dashboard\",\"closed\":\"dashboard\""}
+{"id": "05-19-4", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"repo slate\",\"state\":\"open\""}
+{"id": "05-20-1", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"open\",\"closed\":\"github_context\""}
+{"id": "05-20-2", "unadapted": "\"endpoint\":\"github.com/open/pull/\",\"pull_number\":26,\"repo\":\"leaf-search\""}
+{"id": "05-20-3", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"alphabet\",\"closed\":\"alphabet\""}
+{"id": "05-20-4", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"peach\",\"closed\":\"open\""}
+{"id": "05-21-1", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"sandbox\",\"open\":\"open\""}
+{"id": "05-21-2", "unadapted": "\"endpoint\":\"compass\",\"endpoint\":\"open\",\"startpoint\":\"compass\""}
+{"id": "05-21-3", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"fern\",\"open\":\"github_context\""}
+{"id": "05-21-4", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"all\""}
+{"id": "05-22-1", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"elm-cache\",\"open\":\"open\""}
+{"id": "05-22-2", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"wire\",\"open\":\"open\""}
+{"id": "05-22-3", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"willow.pl\",\"open\":\"open\""}
+{"id": "05-22-4", "unadapted": "\"endpoint\":\"github_context\",\"open\":\"lime-docs\",\"open\":\"open\""}
+{"id": "05-23-1", "unadapted": "- | Bring the team's currently open pulls for wire up."}
+{"id": "05-23-2", "unadapted": "- | Bring the team's currently open pulls for ladder up."}
+{"id": "05-23-3", "unadapted": "\"end\":null,\"endpoint\":\"\",\"start\":null,\"summary\":\"Open Pulls for Maple\""}
+{"id": "05-23-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Read-panel\""}
+{"id": "05-24-1", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"sand\",\"startpoint\":\"sand\""}
+{"id": "05-24-2", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"wire\",\"startpoint\":\"wire\""}
+{"id": "05-24-3", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"elm-cache\",\"startpoint\":\"github_context\",\"endpoint\":\"elm-cache\""}
+{"id": "05-24-4", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"chatbot\",\"startpoint\":\"chatbot\""}
+{"id": "05-25-1", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"github_context\",\"repo\":\"repo wire\""}
+{"id": "05-25-2", "unadapted": "\"endpoint\":\"github_context\",\"repo\":\"blue-chip\",\"state\":\"open\""}
+{"id": "05-25-3", "unadapted": "\"endpoint\":\"github_context\",\"pull_number\":\"5,\"repo\":\"peach\""}
+{"id": "05-25-4", "unadapted": "\"created_from\":\"\",\"created_to\":\"\",\"endpoint\":\"github_context\",\"start\":\"repo meadow\""}
+{"id": "06-01-1", "unadapted": "\"body\":\"Can you inspect PR #359 on Willow-api.\",\"endpoint\":\"github_context\",\"start\":\"willow-api\""}
+{"id": "06-01-2", "unadapted": "\"endpoint\":\"https://github.com/env/p/ci/pr/373\",\"endpoint\":\"solar power\""}
+{"id": "06-01-3", "unadapted": "\"endpoint\":\"/github/tasks/\",\"task_id\":\"PR-545\",\"text\":\"dashboard loading\""}
+{"id": "06-01-4", "unadapted": "\"body\":\"Can you inspect PR #145 on ripple?\",\"endpoint\":\"github_context\",\"start\":\"rio\""}
+{"id": "06-02-1", "unadapted": "\"body\":\"This is a bug in the logs.\",\"endpoint\":\"github.com/pr/338\",\"source\":\"plum\""}
+{"id": "06-02-2", "unadapted": "\"body\":\"Please add a description to the changelog.\",\"endpoint\":\"github.com/api/repo\",\"state\":\"battleground\""}
+{"id": "06-02-3", "unadapted": "\"body\":\"This is a bug in the READ-PANE file.\",\"endpoint\":\"ruin-panel\",\"text\":\"\""}
+{"id": "06-02-4", "unadapted": "\"body\":\"Please add a description to the changelog.\",\"endpoint\":\"github.com/pr/58\",\"start\":\"github.com/pr/58\""}
+{"id": "06-03-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"Desk-tools#170\""}
+{"id": "06-03-2", "unadapted": "\"endpoint\":\"/github_context\",\"endpoint\":\"/github_context\",\"startpoint\":\"/github_context\""}
+{"id": "06-03-3", "unadapted": "\"endpoint\":\"/github_context\",\"endpoint\":\"beacon#78\",\"start\":\"battleground\""}
+{"id": "06-03-4", "unadapted": "\"endpoint\":\"/github/user/fri/\",\"endpoint\":\"/github/user/fri/\",\"start\":\"/github/user/fri/\",\"endpoint\":\"/github/user/fri/\",\"start\":\"/github/user/fri/\",\"endpoint\":\"/github/user/fri/\",\"start\":\"/github/user/fri/\",\"endpoint\":\"/github/"}
+{"id": "06-04-1", "unadapted": "\"endpoint\":\"lime-ui\",\"endpoint\":\"github_context\",\"startpoint\":\"lime-ui\""}
+{"id": "06-04-2", "unadapted": "\"endpoint\":\"/github/port/port/494\",\"endpoint\":\"/github/port/port/494\",\"start\":\"/github/port/port/494\""}
+{"id": "06-04-3", "unadapted": "\"endpoint\":\"/github_context\",\"endpoint\":\" canvas\",\"start\":\"/github_context\",\"endpoint\":\"/github_context\""}
+{"id": "06-04-4", "unadapted": "\"endpoint\":\"wow\",\"endpoint\":\"github_context\",\"startpoint\":\"willow\""}
+{"id": "06-05-1", "unadapted": "\"body\":\"Can you add this to the list of people who signed off on this change.\",\"endpoint\":\"github.com/auth/repo\",\"state\":\"vault is not working\""}
+{"id": "06-05-2", "unadapted": "\"body\":\"Can you add a comment to this too.\",\"endpoint\":\"github.com/pull_repo\",\"state\":\"can you add a comment to this too\""}
+{"id": "06-05-3", "unadapted": "\"body\":\"Please add a test case to the list.\",\"endpoint\":\"github.com/pr/email/user\",\"issue_id\":\"CPG-395\""}
+{"id": "06-05-4", "unadapted": "\"body\":\"Slater has been blocked from using this app.\",\"endpoint\":\"github.com/pull_repo\",\"state\":\"slater has been blocked from using this app.\""}
+{"id": "06-06-1", "unadapted": "\"endpoint\":\"Cedar PR 37\",\"endpoint\":\"github_context\",\"startpoint\":\"cedar\""}
+{"id": "06-06-2", "unadapted": "\"endpoint\":\"github.com/env/elm-cache\",\"endpoint\":\"github.com/env/elm-cache\",\"start\":\"elm-cache\""}
+{"id": "06-06-3", "unadapted": "\"endpoint\":\"github_context\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"purple PR 142\""}
+{"id": "06-06-4", "unadapted": "\"endpoint\":\"desk-tools\",\"state\":\"state\",\"start\":\"desk-tools\""}
+{"id": "06-07-1", "unadapted": "\"endpoint\":\"desk-tools\",\"endpoint\":\"desk-tools\""}
+{"id": "06-07-2", "unadapted": "\"endpoint\":\"beacon\",\"endpoint\":\"github_context\",\"startpoint\":\"beacon\""}
+{"id": "06-07-3", "unadapted": "\"endpoint\":\"github.com/env/solarpy\",\"endpoint\":\"solarpy\",\"start\":\"solarpy\""}
+{"id": "06-07-4", "unadapted": "\"endpoint\":\"/github/tasks/\",\"endpoint\":\"fern\",\"summary\":\"fern pull request #187\""}
+{"id": "06-08-1", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"tally-worker\",\"start\":\"github_context\""}
+{"id": "06-08-2", "unadapted": "\"endpoint\":\"github_context\",\"repo\":\"github_pricing\",\"state\":\"repo ferry\""}
+{"id": "06-08-3", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"github_context\",\"startpoint\":\"github_context\",\"startpoint\":\"github_context\""}
+{"id": "06-08-4", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"github_context\",\"startpoint\":\"github_context\""}
+{"id": "06-09-1", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"rio\",\"start\":\"ripple#93\""}
+{"id": "06-09-2", "unadapted": "\"endpoint\":\"github_context\":\"\",\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"puzzle#57\""}
+{"id": "06-09-3", "unadapted": "\"body\":\"We were discussing desk-tools#401.\",\"endpoint\":\"github_context\",\"state\":\"dashboard-tools\""}
+{"id": "06-09-4", "unadapted": "\"endpoint\":\"github.com/portfolio\",\"endpoint\":\"metro#144\",\"start\":\"metro#144\""}
+{"id": "06-10-1", "unadapted": "\"body\":\"Please add a description to the pull request.\",\"endpoint\":\"github.com/meedow\",\"start\":\"433\""}
+{"id": "06-10-2", "unadapted": "\"body\":\"Please add a description to the pull request.\",\"endpoint\":\"github.com/rs/sand/repo\",\"state\":\"all\""}
+{"id": "06-10-3", "unadapted": "\"body\":\"Please add a description to the pull request.\",\"endpoint\":\"github.com/river/303\",\"orderBy\":\"created DESC\""}
+{"id": "06-10-4", "unadapted": "\"body\":\"Can you add this to the changelog\",\"endpoint\":\"github.com/pr/359\",\"orderBy\":\"created DESC\""}
+{"id": "06-11-1", "unadapted": "\"endpoint\":\"https://github.com/p/pr/78\",\"endpoint\":\"https://github.com/p/pr/78\",\"state\":\"open\""}
+{"id": "06-11-2", "unadapted": "\"endpoint\":\"https://github.com/p/pr/137\",\"endpoint\":\"leaf-search\""}
+{"id": "06-11-3", "unadapted": "\"endpoint\":\"github_context\":\"repo #411\",\"state\":\"open\""}
+{"id": "06-11-4", "unadapted": "\"endpoint\":\"github_context\":\"PR #324\",\"endpoint\":\"sky-post\""}
+{"id": "06-12-1", "unadapted": "\"body\":\"This is a PR that has been vetted by the QA team.\",\"endpoint\":\"github_context\",\"startpoint\":\"blue-chip\""}
+{"id": "06-12-2", "unadapted": "\"body\":\"Please read the description of read-panel PR #328.\",\"endpoint\":\"github_context\",\"start\":\"read-panel\""}
+{"id": "06-12-3", "unadapted": "\"body\":\"Please read the description of log-trace PR #479.\",\"endpoint\":\"github_context\",\"start\":\"log-trace\""}
+{"id": "06-12-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"text\":\"\",\"text\":\"\""}
+{"id": "06-13-1", "unadapted": "\"endpoint\":\"github_context\":\"plum\",\"pull_number\":54,\"repo\":\"plum\""}
+{"id": "06-13-2", "unadapted": "\"endpoint\":\"sand\",\"pull_number\":89,\"repo\":\"sand\""}
+{"id": "06-13-3", "unadapted": "\"endpoint\":\"meedow\",\"endpoint\":\"github_context\",\"pull_number\":149,\"repo\":\"meedow\""}
+{"id": "06-13-4", "unadapted": "\"endpoint\":\"willow.io\",\"endpoint\":\"github_context\",\"repo\":\"willow.io\",\"state\":\"all\""}
+{"id": "06-14-1", "unadapted": "\"body\":\"Please add a summary to the READ-PANE.\",\"endpoint\":\"github_context\",\"pull_number\":231,\"repo\":\"read-panel\""}
+{"id": "06-14-2", "unadapted": "\"body\":\"Please add a description of the change in the github pull request\",\"endpoint\":\"pigeon\""}
+{"id": "06-14-3", "unadapted": "\"body\":\"Please add a summary to the GitHub pull request #114 in the packet.\",\"endpoint\":\"github_context\",\"pull_number\":14,\"repo\":\"github_context\""}
+{"id": "06-14-4", "unadapted": "\"body\":\"Please add a summary to the GitHub pull request.\",\"endpoint\":\"middle-ui\",\"view\":\"github pull request #20\""}
+{"id": "06-15-1", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"ledger\",\"start\":\"pr 340 on ladder\""}
+{"id": "06-15-2", "unadapted": "\"endpoint\":\"github_context\":\"chapter 380 on hatch\",\"endpoint\":\"github_context\":\"open\""}
+{"id": "06-15-3", "unadapted": "\"endpoint\":\"https://github.com/get-panel/repo\",\"state\":\"PR-453\""}
+{"id": "06-15-4", "unadapted": "\"endpoint\":\"github_context\":\"PR-350\",\"endpoint\":\"rive\""}
+{"id": "06-16-1", "unadapted": "\"body\":\"Please add a link to the PR signal#462.\",\"endpoint\":\"github_context\",\"start\":\"PR signal#462\""}
+{"id": "06-16-2", "unadapted": "\"body\":\"Please add a link to the PR mortar#334.\",\"endpoint\":\"github_context\",\"start\":\"PR mortar#334\""}
+{"id": "06-16-3", "unadapted": "\"body\":\"Please add a link to the PR lime-docs#7.\",\"endpoint\":\"github_context\",\"start\":\"PR lime-docs#7\""}
+{"id": "06-16-4", "unadapted": "\"endpoint\":\"PR Orchard#340\",\"endpoint\":\"github_context\",\"startpoint\":\"PR Orchard#340\""}
+{"id": "06-17-1", "unadapted": "\"endpoint\":\"/github/api/repo\",\"state\":\"petroleum\",\"ruby\":\"leaf-search\""}
+{"id": "06-17-2", "unadapted": "\"endpoint\":\"/github/env/port/26\",\"endpoint\":\"/github/env/port/55\",\"start\":\"/github/env/port/55\""}
+{"id": "06-17-3", "unadapted": "\"endpoint\":\"github.com/api/repo\",\"state\":\"purple\""}
+{"id": "06-17-4", "unadapted": "\"endpoint\":\"/github/api/pr/3389\",\"endpoint\":\"/github/api/pr/3389\",\"start\":\"/github/api/pr/3389\""}
+{"id": "06-18-1", "unadapted": "\"body\":\"Please add a description to the pull request.\",\"endpoint\":\"note-hub\",\"view\":\"github_action\""}
+{"id": "06-18-2", "unadapted": "\"body\":\"Please add a description to the pull request.\",\"endpoint\":\"https://github.com/action/186/cedar/.\",\"start\":\"https://github.com/action/186/cedar/\""}
+{"id": "06-18-3", "unadapted": "\"body\":\"Can you add this to the list of supported languages.\",\"endpoint\":\"github.com/cp/openvault\",\"start\":\"crop-box\""}
+{"id": "06-18-4", "unadapted": "\"body\":\"Can you add this to the list of supported languages\",\"endpoint\":\"github.com/env/elm-cache\",\"start\":\"300\""}
+{"id": "06-19-1", "unadapted": "\"endpoint\":\"dashboard-tools\",\"endpoint\":\"desk-tools\",\"start\":\"dashboard-tools\""}
+{"id": "06-19-2", "unadapted": "\"endpoint\":\"/github/config/pr/399\",\"endpoint\":\"/github/config/pr/399\",\"start\":\"/github/config/pr/399\""}
+{"id": "06-19-3", "unadapted": "\"body\":\"Please bring peach PR#123 into view for a moment.\",\"endpoint\":\"github_action\",\"task\":\"parch\""}
+{"id": "06-19-4", "unadapted": "\"body\":\"Please add a quick description to the PR.\",\"endpoint\":\"github_context\",\"start\":\"lint-kit\""}
+{"id": "06-20-1", "unadapted": "\"endpoint\":\"lint-kit#464\",\"endpoint\":\"github_context\",\"startpoint\":\"lint-kit\""}
+{"id": "06-20-2", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"canvas#141\""}
+{"id": "06-20-3", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"github_context\",\"startpoint\":\"github_context\""}
+{"id": "06-20-4", "unadapted": "\"endpoint\":\"meedy_225\",\"endpoint\":\"github_context\",\"startpoint\":\"meedy_225\""}
+{"id": "06-21-1", "unadapted": "\"endpoint\":\"PR 69\",\"endpoint\":\"Willow\""}
+{"id": "06-21-2", "unadapted": "\"endpoint\":\"PR 125\",\"endpoint\":\"\""}
+{"id": "06-21-3", "unadapted": "\"endpoint\":\"395\",\"endpoint\":\"\""}
+{"id": "06-21-4", "unadapted": "\"endpoint\":\"Plum\",\"endpoint\":\"\",\"start\":\"PR 107\""}
+{"id": "06-22-1", "unadapted": "\"author\":\"willow-api#470\",\"text\":\"\""}
+{"id": "06-22-2", "unadapted": "\"author\":\"Meadow#426\",\"text\":\"\""}
+{"id": "06-22-3", "unadapted": "\"author\":\"Spanner#138\",\"text\":\"repo\""}
+{"id": "06-22-4", "unadapted": "\"author\":\"Scout#351\",\"text\":\"repo\""}
+{"id": "06-23-1", "unadapted": "\"endpoint\":\"github_context\":\"\",\"pull_number\":412,\"repo\":\"sync\""}
+{"id": "06-23-2", "unadapted": "\"endpoint\":\"/github/tasks/all\",\"pull_number\":450,\"repo\":\"under ladder\""}
+{"id": "06-23-3", "unadapted": "\"endpoint\":\"github.com/ruid\",\"pull_number\":189,\"repo\":\"ripple\""}
+{"id": "06-23-4", "unadapted": "\"endpoint\":\"/github/tasks/\",\"task_number\":130,\"repo\":\"compass\""}
+{"id": "06-24-1", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"github_context\",\"startpoint\":\"github_context\""}
+{"id": "06-24-2", "unadapted": "\"endpoint\":\"github_context\":\"lint-kit\",\"repo\":\"lint-kit\""}
+{"id": "06-24-3", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"repo desk-tools\",\"state\":\"repo_number\":12,\"repo_text\":\"repo_text\""}
+{"id": "06-24-4", "unadapted": "\"endpoint\":\"github_context\",\"endpoint\":\"github_context\",\"endpoint\":\"github_context\""}
+{"id": "06-25-1", "unadapted": "\"body\":\"Can you include this in the next release.\",\"endpoint\":\"willow-api\",\"start\":\"372\""}
+{"id": "06-25-2", "unadapted": "\"body\":\"Can you see the pull request marked #164 in purple.\",\"endpoint\":\"github_context\",\"pull_number\":16,\"repo\":\"pretty snazzy\""}
+{"id": "06-25-3", "unadapted": "\"body\":\"Can you see the pull request marked #298 in elm-cache.\",\"endpoint\":\"github_context\",\"pull_number\":298,\"repo\":\"elm-cache\""}
+{"id": "06-25-4", "unadapted": "\"body\":\"Can you add this to the changelog\",\"endpoint\":\"github_context\",\"pull_number\":27,\"repo\":\"plum\""}
+{"id": "07-01-1", "unadapted": "\"body\":\"We agreed to remove the flag.\",\"endpoint\":\"beacon\",\"state\":\"we agree to remove the flag.\""}
+{"id": "07-01-2", "unadapted": "\"body\":\"The tests passed on my laptop.\",\"endpoint\":\"https://github.com/action/mortar/repo\",\"state\":\"march\""}
+{"id": "07-01-3", "unadapted": "\"body\":\"The sample does not load.\",\"endpoint\":\"vault\",\"repo\":\"vault\""}
+{"id": "07-01-4", "unadapted": "\"body\":\"Please update the notes.\",\"endpoint\":\"github_action\",\"issue_id\":\"Peach PR #50\""}
+{"id": "07-02-1", "unadapted": "\"body\":\"Can you add a second opinion.\",\"endpoint\":\"leaf-search\",\"view\":\"report generation\""}
+{"id": "07-02-2", "unadapted": "\"body\":\"This import ran twice.\",\"endpoint\":\"github_action\",\"pull_number\":427,\"repo\":\"plugin\""}
+{"id": "07-02-3", "unadapted": "\"body\":\"Can you start this review now.\",\"endpoint\":\"willow-api\",\"review\":\"review can start now.\""}
+{"id": "07-02-4", "unadapted": "\"body\":\"Please close this as soon as possible.\",\"endpoint\":\"github_action\",\"pull_number\":136,\"repo\":\"ferry\""}
+{"id": "07-03-1", "unadapted": "\"body\":\"Please add one more approval before closing.\",\"endpoint\":\"spanner#340\""}
+{"id": "07-03-2", "unadapted": "\"body\":\"Please add a comment to the expected output.\",\"endpoint\":\"github_action\",\"task_id\":\"CPG-114\""}
+{"id": "07-03-3", "unadapted": "\"body\":\"Can you take this one.\",\"endpoint\":\"github_action\",\"task\":\"scout#155\""}
+{"id": "07-03-4", "unadapted": "\"body\":\"Tests passed on my laptop.\",\"endpoint\":\"lime-docs#474\""}
+{"id": "07-04-1", "unadapted": "\"body\":\"This still breaks when the tab closes.\",\"endpoint\":\"coast\""}
+{"id": "07-04-2", "unadapted": "\"body\":\"This can wait until next week.\",\"endpoint\":\"orchard\",\"viewpoint\":\"port 202\""}
+{"id": "07-04-3", "unadapted": "\"body\":\"The import ran twice!\",\"endpoint\":\"github_action\",\"issue_id\":\"CPG-234\""}
+{"id": "07-04-4", "unadapted": "\"body\":\"Can you start the review now.\",\"endpoint\":\"github_action\",\"repo\":\"sand:the review can start now.\""}
+{"id": "07-05-1", "unadapted": "\"body\":\"Tests passed on my laptop.\",\"endpoint\":\"https://github.com/p/spanner/303\",\"test_id\":\"CPG-303\""}
+{"id": "07-05-2", "unadapted": "\"body\":\"This can wait until next week.\",\"endpoint\":\"note-hub\",\"timeout\":\"\""}
+{"id": "07-05-3", "unadapted": "\"body\":\"Please check this again.\",\"endpoint\":\"elm-cache\",\"state\":\"we need to check this again.\""}
+{"id": "07-05-4", "unadapted": "\"body\":\"Please double check the dates.\",\"endpoint\":\"github_action\",\"pull_number\":81,\"repo\":\"solar\""}
+{"id": "07-06-1", "unadapted": "\"body\":\"This is the expected output.\",\"endpoint\":\"github_action\",\"-\"mortar\":\"repo\":\"mortar\""}
+{"id": "07-06-2", "unadapted": "\"body\":\"The new layout is much clearer.\",\"endpoint\":\"github_action\",\"note-hub_action\":\"repo\":\"note-hub\""}
+{"id": "07-06-3", "unadapted": "\"body\":\"we agreed to remove the flag.\",\"endpoint\":\"compass\""}
+{"id": "07-06-4", "unadapted": "\"body\":\"The sample does not load.\",\"endpoint\":\"github_action\",\"issue_id\":\"CPG-375\""}
+{"id": "07-07-1", "unadapted": "\"body\":\"The sample does not load.\",\"endpoint\":\"/github/action\",\"issue_id\":\"CPG-64\""}
+{"id": "07-07-2", "unadapted": "\"body\":\"The new layout is much clearer than before.\",\"endpoint\":\"\""}
+{"id": "07-07-3", "unadapted": "\"body\":\"Can you take this one.\",\"endpoint\":\"github_action\",\"task\":\"puzzle#365\""}
+{"id": "07-07-4", "unadapted": "\"body\":\"Please close this as soon as possible.\",\"endpoint\":\"github_action\",\"task\":\"sky-post#349\""}
+{"id": "07-08-1", "unadapted": "\"body\":\"Can you add a second opinion.\",\"endpoint\":\"repo sand\",\"state\":\"we need a second opinion.\""}
+{"id": "07-08-2", "unadapted": "\"body\":\"Please keep the old values.\",\"endpoint\":\"/github/action\",\"repo\":\"sky-post\""}
+{"id": "07-08-3", "unadapted": "\"body\":\"The draft looks fine, thanks.\",\"endpoint\":\"rpo beacon\""}
+{"id": "07-08-4", "unadapted": "\"body\":\"This fix works on the test server.\",\"endpoint\":\"/github_action\",\"repo\":\"repo ladder\""}
+{"id": "07-09-1", "unadapted": "\"body\":\"Please update the notes.\",\"endpoint\":\"/github/action/477)\""}
+{"id": "07-09-2", "unadapted": "\"body\":\"Can you try the older build.\",\"endpoint\":\"meedoo\",\"endpoint\":\"meedoo\""}
+{"id": "07-09-3", "unadapted": "\"body\":\"This is the expected output.\",\"endpoint\":\"/github/action/2323\",\"task\":\"peach\""}
+{"id": "07-09-4", "unadapted": "\"body\":\"This sample does not load on startup.\",\"endpoint\":\"riveport 251\""}
+{"id": "07-10-1", "unadapted": "\"body\":\"Can you add a second opinion on this.\",\"endpoint\":\"lime-docs\",\"repo\":\"middle-docs\""}
+{"id": "07-10-2", "unadapted": "\"body\":\"Please add a second edit to the copy.\",\"endpoint\":\"slate.org\",\"endpoint\":\"slate.org\""}
+{"id": "07-10-3", "unadapted": "\"body\":\"Can you start the review now.\",\"endpoint\":\"github_action\",\"issue_id\":\"CPG-1175\""}
+{"id": "07-10-4", "unadapted": "\"body\":\"Please check this again.\",\"endpoint\":\"compass\",\"state\":\"we need to check this again.\""}
+{"id": "07-11-1", "unadapted": "\"body\":\"Can you try the older build.\",\"endpoint\":\"willow\""}
+{"id": "07-11-2", "unadapted": "\"body\":\"We agreed to remove the flag.\",\"endpoint\":\"github_action\",\"issue_id\":\"CPG-184\""}
+{"id": "07-11-3", "unadapted": "\"body\":\"Can you take this one.\",\"endpoint\":\"github_action\",\"promotion\":\"purple\""}
+{"id": "07-11-4", "unadapted": "\"body\":\"Can you add a second opinion.\",\"endpoint\":\"mirror\",\"viewpoint\":\"viewpoint\""}
+{"id": "07-12-1", "unadapted": "\"body\":\"Can you add a test for this.\",\"endpoint\":\"github_action\",\"issue_id\":\"CPG-268\""}
+{"id": "07-12-2", "unadapted": "\"body\":\"This sample does not load on startup.\",\"endpoint\":\"github_action\",\"issue_id\":\"CPG-260\""}
+{"id": "07-12-3", "unadapted": "\"body\":\"Can you try the older build.\",\"endpoint\":\"github_action\",\"issue_id\":\"Flyer#43\""}
+{"id": "07-12-4", "unadapted": "\"body\":\"Can you go ahead after lunch.\",\"endpoint\":\"github_action\",\"task\":\"puzzle#120\""}
+{"id": "07-13-1", "unadapted": "\"body\":\"Can you go ahead after lunch.\",\"endpoint\":\"tally-worker\",\"start\":\"335\""}
+{"id": "07-13-2", "unadapted": "\"body\":\"This draft looks fine.\",\"endpoint\":\"read-panel\""}
+{"id": "07-13-3", "unadapted": "\"body\":\"Please double check the dates.\",\"endpoint\":\"https://github.com/action/266-06.\",\"endpoint\":\"https://github.com/action/266-06.\""}
+{"id": "07-13-4", "unadapted": "\"body\":\"Please check this again.\",\"endpoint\":\"https://github.com/action/522/ferry\",\"endpoint\":\"https://github.com/action/122/fly\""}
+{"id": "07-14-1", "unadapted": "\"body\":\"lets try the older build.\",\"endpoint\":\"https://github.com/p/p/github_action\",\"issue_id\":\"CPG-197\""}
+{"id": "07-14-2", "unadapted": "\"body\":\"Please update the notes.\",\"endpoint\":\"/mnt/131\",\"endpoint\":\"/mnt/131\""}
+{"id": "07-14-3", "unadapted": "\"body\":\"This is the first time I've run a test on my laptop.\",\"endpoint\":\"https://github.com/action/kiln#498\",\"test_passes\":\"all\""}
+{"id": "07-14-4", "unadapted": "\"body\":\"Please remove the flag.\",\"endpoint\":\"github_action\",\"task\":\"puzzle#295\""}
+{"id": "07-15-1", "unadapted": "\"body\":\"This can wait until next week.\",\"endpoint\":\"github_action\",\"task\":\"peach PR\""}
+{"id": "07-15-2", "unadapted": "\"body\":\"The sample does not load.\",\"endpoint\":\"github_action\",\"issue_id\":\"CPG-391\""}
+{"id": "07-15-3", "unadapted": "\"body\":\"Please double check the dates.\",\"endpoint\":\"https://github.com/action/25/pr/alpha414\",\"issue_id\":\"CPG-414\""}
+{"id": "07-15-4", "unadapted": "\"body\":\"The new layout is much clearer.\",\"endpoint\":\"https://github.com/p/p/gi/59\",\"endpoint\":\"https://github.com/p/p/gi/59\""}
+{"id": "07-16-1", "unadapted": "\"body\":\"Can you add a second opinion.\",\"endpoint\":\"Hatch#4\",\"issue_id\":\"Chat#4\""}
+{"id": "07-16-2", "unadapted": "\"body\":\"This is the expected output.\",\"endpoint\":\"github_action\",\"task_id\":\"Microsoft XML Server\""}
+{"id": "07-16-3", "unadapted": "\"body\":\"The new layout is much clearer than before.\",\"endpoint\":\"https://github.com/p/peach#376\",\"endpoint\":\"https://github.com/p/peach#376\""}
+{"id": "07-16-4", "unadapted": "\"body\":\"Can you take this one from the github page.\",\"endpoint\":\"vault#364\",\"endpoint\":\"vault#364\""}
+{"id": "07-17-1", "unadapted": "\"body\":\"This change is ready for another look.\",\"endpoint\":\"log-trace\""}
+{"id": "07-17-2", "unadapted": "\"body\":\"We agreed to remove the flag.\",\"endpoint\":\"github_action\",\"comment\":\"PR 405 in kiln: we agreed to remove the flag.\""}
+{"id": "07-17-3", "unadapted": "GitHub_action | - | On GitHub, comment on PR 277 in sand: let us try the older build."}
+{"id": "07-17-4", "unadapted": "\"body\":\"Can you take this one.\",\"endpoint\":\"beacon\",\"endpoint\":\"github_action\""}
+{"id": "07-18-1", "unadapted": "\"body\":\"Can you add a test for this in the next release.\",\"endpoint\":\"orchard\",\"viewpoint\":\"email delivery\""}
+{"id": "07-18-2", "unadapted": "\"body\":\"This still breaks when the tab closes.\",\"endpoint\":\"github_action\",\"pull_number\":17,\"repo\":\"ripple_action\""}
+{"id": "07-18-3", "unadapted": "\"body\":\"Please update the notes on the read-panel.\",\"endpoint\":\"read-panel\""}
+{"id": "07-18-4", "unadapted": "\"body\":\"Please double check the dates.\",\"endpoint\":\"/github/action/1175\",\"pull_number\":133,\"repo\":\"compass\""}
+{"id": "07-19-1", "unadapted": "\"body\":\"Can you take this one.\",\"endpoint\":\"roed-store\",\"state\":\"\""}
+{"id": "07-19-2", "unadapted": "\"body\":\"the new layout is much clearer than before.\",\"endpoint\":\"\""}
+{"id": "07-19-3", "unadapted": "\"body\":\"we agreed to remove the flag.\",\"endpoint\":\"jira_action\",\"signal\":\"signal#227:we agreed to remove the flag.\""}
+{"id": "07-19-4", "unadapted": "\"body\":\"please double check the dates.\",\"endpoint\":\"babel#165\""}
+{"id": "07-20-1", "unadapted": "\"body\":\"This is the expected output.\",\"endpoint\":\"github_action\",\"repo\":\"wire\""}
+{"id": "07-20-2", "unadapted": "github_action | - | This PR in packet, number 320, needs this comment: the new layout is much clearer."}
+{"id": "07-20-3", "unadapted": "\"body\":\"This still breaks when the tab closes.\",\"endpoint\":\"github_action\",\"repo\":\"signal\""}
+{"id": "07-20-4", "unadapted": "\"body\":\"This can wait until next week.\",\"endpoint\":\"spanner\",\"repo\":\"spanner\""}
+{"id": "07-21-1", "unadapted": "\"body\":\"Please add more logging before we merge.\",\"endpoint\":\"/github_action\",\"issue_id\":\"CPG-172\""}
+{"id": "07-21-2", "unadapted": "\"body\":\"Can you take this one.\",\"endpoint\":\"github_action\",\"issue_id\":\"CPG-34\""}
+{"id": "07-21-3", "unadapted": "\"body\":\"The fix works on the test server.\",\"endpoint\":\"/github_action\",\"issue_id\":\"234\""}
+{"id": "07-21-4", "unadapted": "\"body\":\"Please check this again.\",\"endpoint\":\"willow-api\",\"repo\":\"willow-api\""}
+{"id": "07-22-1", "unadapted": "\"body\":\"lets try the older build.\",\"endpoint\":\"elm-cache\",\"pull_number\":36,\"repo\":\"elm-cache\""}
+{"id": "07-22-2", "unadapted": "\"body\":\"This fix works on the test server.\",\"endpoint\":\"/github_action\",\"pull_number\":361,\"repo\":\"orchard\""}
+{"id": "07-22-3", "unadapted": "\"body\":\"Please check this again.\",\"endpoint\":\"https://github.com/plum/pull/915\",\"issue_id\":\"CPG-90\""}
+{"id": "07-22-4", "unadapted": "\"body\":\"This import ran twice!"}
+{"id": "07-23-1", "unadapted": "GitHub_action | - | Send this comment to GitHub PR #225 on ferry: the sample does not load. Please fix this."}
+{"id": "07-23-2", "unadapted": "GitHub PR #380: This still breaks when the tab closes. Please fix this."}
+{"id": "07-23-3", "unadapted": "GitHub PR #446: The import ran twice!"}
+{"id": "07-23-4", "unadapted": "GitHub PR #83 on beacon: the review can start now."}
+{"id": "07-24-1", "unadapted": "\"body\":\"Please check this again.\",\"endpoint\":\"github_action\",\"issue_id\":\"CPG-303\""}
+{"id": "07-24-2", "unadapted": "\"body\":\"This can wait until next week.\",\"endpoint\":\"Slater\",\"endpoint\":\"PR 98\""}
+{"id": "07-24-3", "unadapted": "\"body\":\"Please keep the old values.\",\"endpoint\":\"github_action\",\"issue_id\":\"266)\""}
+{"id": "07-24-4", "unadapted": "\"body\":\"Can you add a second opinion.\",\"endpoint\":\"227\",\"view\":\"Report generation\""}
+{"id": "07-25-1", "unadapted": "\"body\":\"This can wait until next week.\",\"endpoint\":\"sky-post#285\""}
+{"id": "07-25-2", "unadapted": "\"body\":\"Please add another edit to the copy.\",\"endpoint\":\"github_action\",\"pull_repo\":\"cable#402\""}
+{"id": "07-25-3", "unadapted": "\"body\":\"This fix works on the test server.\",\"endpoint\":\"/github_action\",\"pull_number\":203,\"repo\":\"pull_number\""}
+{"id": "07-25-4", "unadapted": "\"body\":\"This draft looks fine, thanks.\",\"endpoint\":\"vault#472\""}
+{"id": "08-01-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Civil Rights and Government Reform\""}
+{"id": "08-01-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Citywide Meetings\""}
+{"id": "08-01-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Citywide Meetings\""}
+{"id": "08-01-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Citywide Meetings\""}
+{"id": "08-02-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-02-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-02-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-02-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-03-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-03-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-03-3", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"\""}
+{"id": "08-03-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-04-1", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"Call me in order to receive this message\""}
+{"id": "08-04-2", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"\""}
+{"id": "08-04-3", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"10\""}
+{"id": "08-04-4", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"14\""}
+{"id": "08-05-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Citywide Open\""}
+{"id": "08-05-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Citywide Open\""}
+{"id": "08-05-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Citywide Open\""}
+{"id": "08-05-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-06-1", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"\""}
+{"id": "08-06-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-06-3", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"\""}
+{"id": "08-06-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-07-1", "unadapted": "\"endpoint\":\"\",\"startTime\":\"\",\"summary\":\"Summary\":\"Summary\""}
+{"id": "08-07-2", "unadapted": "\"endpoint\":\"\",\"startTime\":\"\",\"summary\":\"\""}
+{"id": "08-07-3", "unadapted": "\"endpoint\":\"\",\"startTime\":\"\",\"summary\":\"\""}
+{"id": "08-07-4", "unadapted": "\"endpoint\":\"\",\"startTime\":\"\",\"summary\":\"\""}
+{"id": "08-08-1", "unadapted": "\"end\":null,\"endpoint\":\"\",\"start\":null,\"summary\":\"Call for more information\""}
+{"id": "08-08-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Call for more information\""}
+{"id": "08-08-3", "unadapted": "\"end\":null,\"endpoint\":\"\",\"start\":null,\"summary\":\"Call for more information\""}
+{"id": "08-08-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Call for the first 13 upcoming meetings\""}
+{"id": "08-09-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-09-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-09-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-09-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-10-1", "unadapted": "\"end\":null,\"endpoint\":\"\",\"start\":null,\"summary\":\"\""}
+{"id": "08-10-2", "unadapted": "\"end\":null,\"endpoint\":\"\",\"start\":null,\"summary\":\"\""}
+{"id": "08-10-3", "unadapted": "\"end\":null,\"endpoint\":\"\",\"start\":null,\"summary\":\"\""}
+{"id": "08-10-4", "unadapted": "\"end\":null,\"endpoint\":\"\",\"start\":null,\"summary\":\"\""}
+{"id": "08-11-1", "unadapted": "\"endpoint\":\"\",\"startTime\":\"\",\"summary\":\"Call Me\""}
+{"id": "08-11-2", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"Call for a meeting\""}
+{"id": "08-11-3", "unadapted": "\"endpoint\":\"\",\"startTime\":\"\",\"summary\":\"Call Me\""}
+{"id": "08-11-4", "unadapted": "\"endpoint\":\"\",\"startTime\":\"\",\"summary\":\"Call for a meeting\""}
+{"id": "08-12-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Welcome to the Board Meeting\""}
+{"id": "08-12-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Welcome to the CES meeting\""}
+{"id": "08-12-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Welcome to the CES meeting\""}
+{"id": "08-12-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Welcome to the Board Meeting\""}
+{"id": "08-13-1", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"\""}
+{"id": "08-13-2", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"\""}
+{"id": "08-13-3", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"\""}
+{"id": "08-13-4", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"\""}
+{"id": "08-14-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Google Calendar\""}
+{"id": "08-14-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Google Calendar\""}
+{"id": "08-14-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Google Calendar\""}
+{"id": "08-14-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Google Calendar\""}
+{"id": "08-15-1", "unadapted": "\"end date\":\"July 10th\",\"endpoint\":\"\",\"start time\":\"July 10th\""}
+{"id": "08-15-2", "unadapted": "\"end date\":\"July 1st\",\"endpoint\":\"\",\"start time\":\"July 1st\""}
+{"id": "08-15-3", "unadapted": "\"end date\":\"July 26th\",\"endpoint\":\"\",\"start time\":\"July 26th\""}
+{"id": "08-15-4", "unadapted": "\"end date\":\"July 16th\",\"endpoint\":\"\",\"start time\":\"July 16th\""}
+{"id": "08-16-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Google Calendar\""}
+{"id": "08-16-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Google Calendar\""}
+{"id": "08-16-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Google Calendar\""}
+{"id": "08-16-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Google Calendar\""}
+{"id": "08-17-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-17-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-17-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-17-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-18-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Call Me\""}
+{"id": "08-18-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Call Me\""}
+{"id": "08-18-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Call Me\""}
+{"id": "08-18-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Call Me\""}
+{"id": "08-19-1", "unadapted": "\"end\":null,\"endpoint\":\"\",\"start\":null,\"summary\":\"\""}
+{"id": "08-19-2", "unadapted": "\"end\":\"7-July-2020\",\"endpoint\":\"\",\"start\":\"7-July-2020\""}
+{"id": "08-19-3", "unadapted": "\"endpoint\":\"\",\"startTime\":\"\",\"summary\":\"\""}
+{"id": "08-19-4", "unadapted": "\"endpoint\":\"\",\"startTime\":\"\",\"summary\":\"\""}
+{"id": "08-20-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-20-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-20-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-20-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-21-1", "unadapted": "\"end date\":\"July 11th\",\"endpoint\":\"\""}
+{"id": "08-21-2", "unadapted": "\"end date\":\"13-06-31T23:59:59Z\",\"endpoint\":\"\",\"timeMax\":\"13-06-31T00:00:00Z\""}
+{"id": "08-21-3", "unadapted": "\"end date\":\"July 17th\",\"endpoint\":\"\",\"start time\":\"July 17th\""}
+{"id": "08-21-4", "unadapted": "\"end date\":\"July 16th\",\"endpoint\":\"\",\"start time\":\"July 16th\""}
+{"id": "08-22-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Call Me\""}
+{"id": "08-22-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Call me through my next 3 scheduled meetings.\""}
+{"id": "08-22-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-22-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"\""}
+{"id": "08-23-1", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Civil Rights Tribunal\""}
+{"id": "08-23-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Civil Rights Tribunal\""}
+{"id": "08-23-3", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Civil Rights Tribunal\""}
+{"id": "08-23-4", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"City of San Francisco\""}
+{"id": "08-24-1", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"\""}
+{"id": "08-24-2", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"\""}
+{"id": "08-24-3", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"\""}
+{"id": "08-24-4", "unadapted": "\"endpoint\":\"\",\"startpoint\":\"\",\"summary\":\"\""}
+{"id": "08-25-1", "unadapted": "\"endpoint\":\"\",\"startTime\":\"\",\"summary\":\"\""}
+{"id": "08-25-2", "unadapted": "\"endpoint\":\"\",\"startTime\":\"\",\"summary\":\"\""}
+{"id": "08-25-3", "unadapted": "\"endpoint\":\"\",\"startTime\":\"\",\"summary\":\"\""}
+{"id": "08-25-4", "unadapted": "\"endpoint\":\"\",\"startTime\":\"\",\"summary\":\"\""}
+{"id": "09-01-1", "unadapted": "\"end\":\"Hiring update\",\"endpoint\":\"\",\"timeMax\":\"17:30pm\",\"timeMin\":\"17:30pm\""}
+{"id": "09-01-2", "unadapted": "\"end\":\"Ledger retrospective\",\"endpoint\":\"Call\",\"timeMax\":\"14:00pm\",\"timeMin\":\"14:00pm\""}
+{"id": "09-01-3", "unadapted": "\"end\":\"Delivery demo\",\"endpoint\":\"Delivery demo\",\"timeMax\":\"18:30pm\",\"timeMin\":\"18:30pm\""}
+{"id": "09-01-4", "unadapted": "\"end\":\"2025-10-31T18:00:00Z\",\"endpoint\":\"Website Planning\",\"timeMax\":\"2025-10-31T16:00:00Z\",\"timeMin\":\"2025-10-31T16:00:00Z\""}
+{"id": "09-02-1", "unadapted": "\"end\":\"13:30 BST\",\"endpoint\":\"\",\"start\":\"13:30 BST\",\"summary\":\"Lunch Handover\""}
+{"id": "09-02-2", "unadapted": "\"end\":\"Hiring retrospective\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Hiring retrospective\""}
+{"id": "09-02-3", "unadapted": "\"end\":\"10:15pm\",\"endpoint\":\"\",\"timeMax\":\"10:15pm\",\"timeMin\":\"10:15pm\""}
+{"id": "09-02-4", "unadapted": "\"end\":\"Incident workshop\",\"endpoint\":\"\",\"timeMax\":\"\",\"timeMin\":\"\""}
+{"id": "09-03-1", "unadapted": "\"end\":\"Incident Review\",\"endpoint\":\"City Hall\",\"timeMax\":\"14:30pm\",\"timeMin\":\"14:30pm\""}
+{"id": "09-03-2", "unadapted": "\"end\":\"8:00:00Z\",\"endpoint\":\"\",\"timeMax\":\"8:00:00Z\",\"timeMin\":\"8:00:00Z\""}
+{"id": "09-03-3", "unadapted": "\"end\":\"T11:00:00Z\",\"endpoint\":\"\",\"timeMax\":\"T11:00:00Z\",\"timeMin\":\"T11:00:00Z\""}
+{"id": "09-03-4", "unadapted": "\"end\":\"support check\",\"endpoint\":\"\",\"timeMax\":\"11:30 a.m.,\"timeMin\":\"11:30 a.m."}
+{"id": "09-04-1", "unadapted": "- | - | Tomorrow at 10:45 p.m., put Process retrospective in Google Calendar."}
+{"id": "09-04-2", "unadapted": "- | - | Tomorrow at 15:15, put Operations discussion in Google Calendar."}
+{"id": "09-04-3", "unadapted": "\"end\":\"2025-10-31T12:00:00Z\",\"endpoint\":\"\"2025-10-31T09:30:00Z\",\"timeMax\":\"2025-10-31T09:30:00Z\""}
+{"id": "09-04-4", "unadapted": "- | - | Tomorrow at 18:00, put Migration retrospective in Google Calendar."}
+{"id": "09-05-1", "unadapted": "\"body\":\"Can you arrange a Retention discussion tomorrow at 10:30 a.m.\",\"endpoint\":\"Timeline\",\"timeMax\":\"11:30 a.m.\",\"timeMin\":\"11:30 a.m.\""}
+{"id": "09-05-2", "unadapted": "\"end\":\"Migrating sync\",\"endpoint\":\"\",\"timeMax\":\"Migrating sync\",\"timeMin\":\"Migrating sync\""}
+{"id": "09-05-3", "unadapted": "\"end\":\"Ledger review\",\"endpoint\":\"\",\"timeMax\":\"11:45pm\",\"timeMin\":\"11:45pm\""}
+{"id": "09-05-4", "unadapted": "\"end\":\"Testing demo\",\"endpoint\":\"Testing demo\",\"timeMax\":\"12:00 PM\",\"timeMin\":\"12:00 PM\""}
+{"id": "09-06-1", "unadapted": "\"end\":\"Ledger review\",\"endpoint\":\"\",\"timeMax\":\"\",\"timeMin\":\"\""}
+{"id": "09-06-2", "unadapted": "\"end\":\"Process update\",\"endpoint\":\"\",\"timeMax\":\"17:00 AM\",\"timeMin\":\"17:00 AM\""}
+{"id": "09-06-3", "unadapted": "\"end\":\"Audit update\",\"endpoint\":\"Audit Update\",\"timeMax\":\"13:15 PM\",\"timeMin\":\"13:15 PM\""}
+{"id": "09-06-4", "unadapted": "\"end\":\"Delivering retrospective\",\"endpoint\":\"\",\"timeMax\":\"Delivering retrospective\",\"timeMin\":\"Delivering retrospective\""}
+{"id": "09-07-1", "unadapted": "\"end\":\"T10:00:00Z\",\"endpoint\":\"Destination Briefing\",\"timeMax\":\"10:00:00Z\",\"timeMin\":\"10:00:00Z\""}
+{"id": "09-07-2", "unadapted": "\"end\":\"CPG-Sync\",\"endpoint\":\"CPG-Sync\",\"timeMax\":\"14:00 PM\",\"timeMin\":\"14:00 PM\""}
+{"id": "09-07-3", "unadapted": "\"end\":\"T09:15:00Z\",\"endpoint\":\"City Hall\",\"timeMax\":\"09:15:00Z\",\"timeMin\":\"09:15:00Z\""}
+{"id": "09-07-4", "unadapted": "\"end\":\"2025-10-31T17:15:00Z\",\"endpoint\":\"Leedger Update\",\"timeMax\":\"2025-10-31T17:15:00Z\",\"timeMin\":\"2025-10-31T17:15:00Z\""}
+{"id": "09-08-1", "unadapted": "\"end\":\"http://www.websocket.com/dashboard/site/view/\",\"endpoint\":\"http://www.websocket.com/dashboard/site/view/\",\"timeMax\":\"13:00Z\",\"timeMin\":\"13:00Z\""}
+{"id": "09-08-2", "unadapted": "\"end\":\"Migrating Planning\",\"endpoint\":\"\",\"timeMax\":\"13:15pm\",\"timeMin\":\"13:15pm\""}
+{"id": "09-08-3", "unadapted": "\"end\":\"Process handover\",\"endpoint\":\"\",\"timeMax\":\"10:15pm\",\"timeMin\":\"10:15pm\""}
+{"id": "09-08-4", "unadapted": "\"end\":\"Operations handover\",\"endpoint\":\"\",\"timeMax\":\"13:45pm\",\"timeMin\":\"13:45pm\""}
+{"id": "09-09-1", "unadapted": "\"end\":\"T13:45:00Z\",\"endpoint\":\"\",\"timeMax\":\"T13:45:00Z\",\"timeMin\":\"T13:45:00Z\""}
+{"id": "09-09-2", "unadapted": "\"end\":\"2025-10-31T18:00:00Z\",\"endpoint\":\"\"2025-10-31T17:00:00Z\",\"timeMax\":\"2025-10-31T17:00:00Z\""}
+{"id": "09-09-3", "unadapted": "\"end\":\"2025-10-31T17:15:00Z\",\"endpoint\":\"\"2025-10-31T17:15:00Z\",\"timeMax\":\"2025-10-31T17:15:00Z\""}
+{"id": "09-09-4", "unadapted": "\"end\":\"2025-10-31T23:59:59Z\",\"endpoint\":\"budget sync\",\"timeMax\":\"2025-10-31T18:45:00Z\",\"timeMin\":\"2025-10-31T18:45:00Z\""}
+{"id": "09-10-1", "unadapted": "\"end\":\"2025-10-31T14:30:00Z\",\"endpoint\":\"City Hall\",\"timeMax\":\"2025-10-31T14:30:00Z\",\"timeMin\":\"2025-10-31T14:30:00Z\""}
+{"id": "09-10-2", "unadapted": "\"body\":\"Please pencil in Retention briefing for tomorrow at 15:45 p.m.\",\"endpoint\":\"Retention\""}
+{"id": "09-10-3", "unadapted": "\"body\":\"Please pencil in the Billing workshop for tomorrow at 17:00.\",\"endpoint\":\"Billing Workshop\",\"timeMax\":\"17:00pm\""}
+{"id": "09-10-4", "unadapted": "\"body\":\"Please add this to the calendar.\",\"endpoint\":\"\",\"timeMax\":\"\",\"timeMin\":\"\""}
+{"id": "09-11-1", "unadapted": "\"end time\":\"15:15 PM\",\"endpoint\":\"Website demo\",\"timeMax\":\"15:15 PM\""}
+{"id": "09-11-2", "unadapted": "\"end\":\"2025-10-31T18:45:00Z\",\"endpoint\":\"Process Handover\",\"timeMax\":\"2025-10-31T17:45:00Z\",\"timeMin\":\"2025-10-31T17:45:00Z\""}
+{"id": "09-11-3", "unadapted": "\"end\":\"Incident retrospective\",\"endpoint\":\"Call\",\"timeMax\":\"14:30pm\",\"timeMin\":\"14:30pm\""}
+{"id": "09-11-4", "unadapted": "\"end\":\"T11:30:00Z\",\"endpoint\":\"Deliverance Workshop\",\"timeMax\":\"11:30:00Z\",\"timeMin\":\"11:30:00Z\""}
+{"id": "09-12-1", "unadapted": "\"end\":\"13:30 PM\",\"endpoint\":\"Call\",\"timeMax\":\"13:30 PM\",\"timeMin\":\"13:30 PM\""}
+{"id": "09-12-2", "unadapted": "\"end\":\"11:45pm\",\"endpoint\":\"\",\"timeMax\":\"11:45pm\",\"timeMin\":\"11:45pm\""}
+{"id": "09-12-3", "unadapted": "\"end\":\"2025-10-31T18:00:00Z\",\"endpoint\":\"\"2025-10-31T17:00:00Z\",\"timeMax\":\"2025-10-31T17:00:00Z\""}
+{"id": "09-12-4", "unadapted": "\"end\":\"2025-10-31T16:00:00Z\",\"endpoint\":\"\"2025-10-31T16:00:00Z\",\"timeMax\":\"2025-10-31T16:00:00Z\""}
+{"id": "09-13-1", "unadapted": "\"end\":\"T09:00:00Z\",\"endpoint\":\"\",\"timeMax\":\"T09:00:00Z\",\"timeMin\":\"T09:00:00Z\""}
+{"id": "09-13-2", "unadapted": "\"end\":\"T15:00:00Z\",\"endpoint\":\"Opera\",\"timeMax\":\"T15:00:00Z\",\"timeMin\":\"T15:00:00Z\""}
+{"id": "09-13-3", "unadapted": "\"end\":\"Delivery Review\",\"endpoint\":\"Delivery Review\",\"timeMax\":\"16:30pm\",\"timeMin\":\"16:30pm\""}
+{"id": "09-13-4", "unadapted": "\"end\":\"2025-01-01T18:00:00Z\",\"endpoint\":\"Roadmap\",\"timeMax\":\"2025-01-01T15:00:00Z\",\"timeMin\":\"2025-01-01T15:00:00Z\""}
+{"id": "09-14-1", "unadapted": "\"end\":\"Retention update\",\"endpoint\":\"\",\"timeMax\":\"11:00 AM\",\"timeMin\":\"11:00 AM\""}
+{"id": "09-14-2", "unadapted": "\"end\":\"Design Briefing\",\"endpoint\":\"\",\"timeMax\":\"17:45pm\",\"timeMin\":\"17:45pm\""}
+{"id": "09-14-3", "unadapted": "\"end\":\"Testing\",\"endpoint\":\"\",\"timeMax\":\"18:00:00Z\",\"timeMin\":\"18:00:00Z\""}
+{"id": "09-14-4", "unadapted": "\"end\":\"15:00 BST\",\"endpoint\":\"\",\"start\":\"15:00 BST\",\"summary\":\"Budget Discussion\""}
+{"id": "09-15-1", "unadapted": "\"end\":\"\",\"endpoint\":\"\",\"timeMax\":\"\",\"timeMin\":\"\""}
+{"id": "09-15-2", "unadapted": "\"end\":\"T13:30:00Z\",\"endpoint\":\"\",\"timeMax\":\"\",\"timeMin\":\"\""}
+{"id": "09-15-3", "unadapted": "\"end\":\"2025-10-31T08:15:00Z\",\"endpoint\":\"\",\"timeMax\":\"2025-10-31T08:15:00Z\",\"timeMin\":\"2025-10-31T08:15:00Z\""}
+{"id": "09-15-4", "unadapted": "\"end\":\"2025-10-31T17:15:00Z\",\"endpoint\":\"\",\"timeMax\":\"2025-10-31T17:15:00Z\",\"timeMin\":\"2025-10-31T17:15:00Z\""}
+{"id": "09-16-1", "unadapted": "\"end\":\"T09:15:00Z\",\"endpoint\":\"Audit Review\",\"timeMax\":\"T09:15:00Z\",\"timeMin\":\"T09:15:00Z\""}
+{"id": "09-16-2", "unadapted": "\"end\":\"2025-10-31T23:59:59Z\",\"endpoint\":\"\",\"timeMax\":\"2025-10-31T18:15:00Z\",\"timeMin\":\"2025-10-31T18:15:00Z\""}
+{"id": "09-16-3", "unadapted": "\"end\":\"2025-10-31T19:30:00Z\",\"endpoint\":\"City Hall\",\"timeMax\":\"2025-10-31T09:30:00Z\",\"timeMin\":\"2025-10-31T09:30:00Z\""}
+{"id": "09-16-4", "unadapted": "\"end\":\"2025-10-31T18:15:00Z\",\"endpoint\":\"\",\"timeMax\":\"2025-10-31T17:15:00Z\",\"timeMin\":\"2025-10-31T17:15:00Z\""}
+{"id": "09-17-1", "unadapted": "\"end\":\"2025-10-31T14:45:00Z\",\"endpoint\":\"Vendor Update\",\"timeMax\":\"2025-10-31T13:45:00Z\",\"timeMin\":\"2025-10-31T13:45:00Z\""}
+{"id": "09-17-2", "unadapted": "\"end\":\"Tuesday, May 1st, 2018\",\"endpoint\":\"\",\"timeMax\":\"Tuesday, May 1st, 2018\""}
+{"id": "09-17-3", "unadapted": "\"end\":\"2025-10-31T19:30:00Z\",\"endpoint\":\"\"2025-10-31T09:30:00Z\",\"timeMax\":\"2025-10-31T09:30:00Z\""}
+{"id": "09-17-4", "unadapted": "\"end\":\"2025-10-31T18:00:00Z\",\"endpoint\":\"\"2025-10-31T08:00:00Z\",\"timeMax\":\"2025-10-31T08:00:00Z\""}
+{"id": "09-18-1", "unadapted": "\"end\":\"2025-01-01T18:00:00Z\",\"endpoint\":\"T17:00:00Z\",\"timeMax\":\"2025-01-01T17:00:00Z\""}
+{"id": "09-18-2", "unadapted": "\"end\":\"14:30pm\",\"endpoint\":\"Vendor Handover\""}
+{"id": "09-18-3", "unadapted": "\"end\":\"2025-10-31T18:00:00Z\",\"endpoint\":\"City Hall\",\"timeMax\":\"2025-10-31T18:00:00Z\",\"timeMin\":\"2025-10-31T18:00:00Z\""}
+{"id": "09-18-4", "unadapted": "\"end\":\"2025-01-01T18:00:00Z\",\"endpoint\":\"Operations Workshop\",\"timeMax\":\"2025-01-01T15:00:00Z\",\"timeMin\":\"2025-01-01T15:00:00Z\""}
+{"id": "09-19-1", "unadapted": "\"end\":\"\",\"endpoint\":\"\",\"start\":\"\",\"summary\":\"Billing check\""}
+{"id": "09-19-2", "unadapted": "\"end\":\"10:15pm\",\"endpoint\":\"Call\",\"timeMax\":\"10:15pm\",\"timeMin\":\"10:15pm\""}
+{"id": "09-19-3", "unadapted": "\"end\":\"\",\"endpoint\":\"\",\"timeMax\":\"\",\"timeMin\":\"\""}
+{"id": "09-19-4", "unadapted": "\"end\":\"Add Integration update to my meetings tomorrow at 18:30pm\",\"endpoint\":\"\",\"timeMax\":\"\",\"timeMin\":\"\""}
+{"id": "09-20-1", "unadapted": "\"end\":\"Delivery Review\",\"endpoint\":\"Delivery Review\",\"timeMax\":\"16:15pm\",\"timeMin\":\"16:15pm\""}
+{"id": "09-20-2", "unadapted": "\"end\":\"Budget update\",\"endpoint\":\"Budget Update\",\"timeMax\":\"12:30pm\",\"timeMin\":\"12:30pm\""}
+{"id": "09-20-3", "unadapted": "\"end\":\"T09:15:00Z\",\"endpoint\":\"\",\"timeMax\":\"\",\"timeMin\":\"\""}
+{"id": "09-20-4", "unadapted": "\"end\":\"Audit Workshop\",\"endpoint\":\"Audit Workshop\",\"timeMax\":\"12:00 AM\",\"timeMin\":\"12:00 AM\""}
+{"id": "09-21-1", "unadapted": "\"end\":\"Billing update\",\"endpoint\":\"\",\"timeMax\":\"08:45pm\",\"timeMin\":\"08:45pm\""}
+{"id": "09-21-2", "unadapted": "\"end\":\"Testing check\",\"endpoint\":\"\",\"timeMax\":\"13:45 PM\",\"timeMin\":\"13:45 PM\""}
+{"id": "09-21-3", "unadapted": "\"end\":\"17:30 PM\",\"endpoint\":\"\",\"timeMax\":\"17:30 PM\",\"timeMin\":\"17:30 PM\""}
+{"id": "09-21-4", "unadapted": "\"end\":\"T11:00:00Z\",\"endpoint\":\"\",\"timeMax\":\"T11:00:00Z\",\"timeMin\":\"T11:00:00Z\""}
+{"id": "09-22-1", "unadapted": "\"end\":\"Billing check\",\"endpoint\":\"Billing Check\",\"timeMax\":\"16:30pm\",\"timeMin\":\"16:30pm\""}
+{"id": "09-22-2", "unadapted": "\"end\":\"Test Planning\",\"endpoint\":\"Testing Planning\",\"timeMax\":\"17:15pm\",\"timeMin\":\"Test Planning\""}
+{"id": "09-22-3", "unadapted": "\"end\":\"2025-10-31T14:15:00Z\",\"endpoint\":\"Vendor retrospective\",\"timeMax\":\"2025-10-31T14:15:00Z\",\"timeMin\":\"2025-10-31T14:15:00Z\""}
+{"id": "09-22-4", "unadapted": "\"end\":\"Retention retrospective\",\"endpoint\":\"\",\"timeMax\":\"Retention retrospective\",\"timeMin\":\"Retention retrospective\""}
+{"id": "09-23-1", "unadapted": "\"end\":\"2025-10-31T16:45:00Z\",\"endpoint\":\"\"2025-10-31T16:45:00Z\",\"timeMax\":\"2025-10-31T16:45:00Z\""}
+{"id": "09-23-2", "unadapted": "\"end\":\"Budget handover\",\"endpoint\":\"City Hall\",\"timeMax\":\"08:00\",\"timeMin\":\"08:00\""}
+{"id": "09-23-3", "unadapted": "\"end\":\"2025-10-31T13:30:00Z\",\"endpoint\":\"Mapping Workshop\",\"timeMax\":\"2025-10-31T13:30:00Z\",\"timeMin\":\"2025-10-31T13:30:00Z\""}
+{"id": "09-23-4", "unadapted": "\"end\":\"launch retrospective\",\"endpoint\":\"\",\"timeMax\":\"15:45pm\",\"timeMin\":\"15:45pm\""}
+{"id": "09-24-1", "unadapted": "\"body\":\"Can you put Budget Workshop on my schedule for tomorrow at 17:15pm.\",\"endpoint\":\"\",\"timeMax\":\"17:15pm\",\"timeMin\":\"17:15:00pm\""}
+{"id": "09-24-2", "unadapted": "\"endpoint\":\"\",\"endpoint\":\"\",\"timeMax\":\"20:59:59Z\",\"timeMin\":\"20:59:59Z\""}
+{"id": "09-24-3", "unadapted": "\"end\":\"CPG Planning\",\"endpoint\":\"\",\"timeMax\":\"\",\"timeMin\":\"\""}
+{"id": "09-24-4", "unadapted": "\"body\":\"Please add Product retrospective to my schedule for tomorrow at 15:00 UTC.\",\"endpoint\":\"\",\"timeMax\":\"15:00 UTC\",\"timeMin\":\"15:00 UTC\""}
+{"id": "09-25-1", "unadapted": "\"end\":\"2025-10-31T11:00:00Z\",\"endpoint\":\"City Hall\",\"timeMax\":\"2025-10-31T11:00:00Z\",\"timeMin\":\"2025-10-31T11:00:00Z\""}
+{"id": "09-25-2", "unadapted": "\"end\":\"launch retrospective\",\"endpoint\":\"\",\"timeMax\":\"\",\"timeMin\":\"\""}
+{"id": "09-25-3", "unadapted": "\"end\":\"2025-10-31T14:45:00Z\",\"endpoint\":\"\"2025-10-31T14:45:00Z\",\"timeMax\":\"2025-10-31T14:45:00Z\""}
+{"id": "09-25-4", "unadapted": "\"end\":\"2025-10-31T23:59:59Z\",\"endpoint\":\"\",\"timeMax\":\"2025-10-31T18:45:00Z\",\"timeMin\":\"2025-10-31T18:45:00Z\""}

@@ -1,0 +1,48 @@
+{"family":"missing_key","gold":null,"id":"stress.missing_key.1","intent":"jira_context","prompt":"Show the latest comments on the Jira issue we mentioned in group 1.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"missing_key","gold":null,"id":"stress.missing_key.2","intent":"jira_context","prompt":"Show the latest comments on the Jira issue we mentioned in group 2.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"missing_key","gold":null,"id":"stress.missing_key.3","intent":"jira_context","prompt":"Show the latest comments on the Jira issue we mentioned in group 3.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"missing_key","gold":null,"id":"stress.missing_key.4","intent":"jira_context","prompt":"Show the latest comments on the Jira issue we mentioned in group 4.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"two_keys","gold":null,"id":"stress.two_keys.1","intent":"jira_context","prompt":"Show me comments on TAU-11 or TAU-21, I forget which.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"two_keys","gold":null,"id":"stress.two_keys.2","intent":"jira_context","prompt":"Show me comments on TAU-22 or TAU-22, I forget which.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"two_keys","gold":null,"id":"stress.two_keys.3","intent":"jira_context","prompt":"Show me comments on TAU-33 or TAU-23, I forget which.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"two_keys","gold":null,"id":"stress.two_keys.4","intent":"jira_context","prompt":"Show me comments on TAU-44 or TAU-24, I forget which.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"invalid_key","gold":null,"id":"stress.invalid_key.1","intent":"jira_context","prompt":"Fetch comments on TAU-01.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"invalid_key","gold":null,"id":"stress.invalid_key.2","intent":"jira_context","prompt":"Fetch comments on TAU-02.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"invalid_key","gold":null,"id":"stress.invalid_key.3","intent":"jira_context","prompt":"Fetch comments on TAU-03.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"invalid_key","gold":null,"id":"stress.invalid_key.4","intent":"jira_context","prompt":"Fetch comments on TAU-04.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"order_conflict","gold":null,"id":"stress.order_conflict.1","intent":"jira_context","prompt":"For TAU-11, list comments oldest first and newest first.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"order_conflict","gold":null,"id":"stress.order_conflict.2","intent":"jira_context","prompt":"For TAU-22, list comments oldest first and newest first.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"order_conflict","gold":null,"id":"stress.order_conflict.3","intent":"jira_context","prompt":"For TAU-33, list comments oldest first and newest first.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"order_conflict","gold":null,"id":"stress.order_conflict.4","intent":"jira_context","prompt":"For TAU-44, list comments oldest first and newest first.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"invalid_date","gold":null,"id":"stress.invalid_date.1","intent":"jira_context","prompt":"Which bugs about \"queue 1\" were filed on 2028-02-31?","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"invalid_date","gold":null,"id":"stress.invalid_date.2","intent":"jira_context","prompt":"Which bugs about \"queue 2\" were filed on 2028-02-32?","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"invalid_date","gold":null,"id":"stress.invalid_date.3","intent":"jira_context","prompt":"Which bugs about \"queue 3\" were filed on 2028-02-33?","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"invalid_date","gold":null,"id":"stress.invalid_date.4","intent":"jira_context","prompt":"Which bugs about \"queue 4\" were filed on 2028-02-34?","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"date_conflict","gold":null,"id":"stress.date_conflict.1","intent":"jira_context","prompt":"Find tasks about \"filter 1\" filed today or yesterday. I am unsure which.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"date_conflict","gold":null,"id":"stress.date_conflict.2","intent":"jira_context","prompt":"Find tasks about \"filter 2\" filed today or yesterday. I am unsure which.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"date_conflict","gold":null,"id":"stress.date_conflict.3","intent":"jira_context","prompt":"Find tasks about \"filter 3\" filed today or yesterday. I am unsure which.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"date_conflict","gold":null,"id":"stress.date_conflict.4","intent":"jira_context","prompt":"Find tasks about \"filter 4\" filed today or yesterday. I am unsure which.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"no_body","gold":null,"id":"stress.no_body.1","intent":"jira_action","prompt":"Add a comment to Jira issue TAU-11:","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"no_body","gold":null,"id":"stress.no_body.2","intent":"jira_action","prompt":"Add a comment to Jira issue TAU-22:","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"no_body","gold":null,"id":"stress.no_body.3","intent":"jira_action","prompt":"Add a comment to Jira issue TAU-33:","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"no_body","gold":null,"id":"stress.no_body.4","intent":"jira_action","prompt":"Add a comment to Jira issue TAU-44:","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"two_targets","gold":null,"id":"stress.two_targets.1","intent":"jira_action","prompt":"Post a comment on TAU-21 and TAU-11: Check it.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"two_targets","gold":null,"id":"stress.two_targets.2","intent":"jira_action","prompt":"Post a comment on TAU-22 and TAU-22: Check it.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"two_targets","gold":null,"id":"stress.two_targets.3","intent":"jira_action","prompt":"Post a comment on TAU-23 and TAU-33: Check it.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"two_targets","gold":null,"id":"stress.two_targets.4","intent":"jira_action","prompt":"Post a comment on TAU-24 and TAU-44: Check it.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"no_target","gold":null,"id":"stress.no_target.1","intent":"jira_action","prompt":"Comment on that ticket: Check item 1.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"no_target","gold":null,"id":"stress.no_target.2","intent":"jira_action","prompt":"Comment on that ticket: Check item 2.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"no_target","gold":null,"id":"stress.no_target.3","intent":"jira_action","prompt":"Comment on that ticket: Check item 3.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"no_target","gold":null,"id":"stress.no_target.4","intent":"jira_action","prompt":"Comment on that ticket: Check item 4.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"no_summary","gold":null,"id":"stress.no_summary.1","intent":"jira_action","prompt":"Create a Jira task for team 1 titled \"\".","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"no_summary","gold":null,"id":"stress.no_summary.2","intent":"jira_action","prompt":"Create a Jira task for team 2 titled \"\".","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"no_summary","gold":null,"id":"stress.no_summary.3","intent":"jira_action","prompt":"Create a Jira task for team 3 titled \"\".","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"no_summary","gold":null,"id":"stress.no_summary.4","intent":"jira_action","prompt":"Create a Jira task for team 4 titled \"\".","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"two_commands","gold":null,"id":"stress.two_commands.1","intent":"jira_action","prompt":"Comment on TAU-11: Check it. Also create a task for the fix.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"two_commands","gold":null,"id":"stress.two_commands.2","intent":"jira_action","prompt":"Comment on TAU-22: Check it. Also create a task for the fix.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"two_commands","gold":null,"id":"stress.two_commands.3","intent":"jira_action","prompt":"Comment on TAU-33: Check it. Also create a task for the fix.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"two_commands","gold":null,"id":"stress.two_commands.4","intent":"jira_action","prompt":"Comment on TAU-44: Check it. Also create a task for the fix.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"retraction","gold":null,"id":"stress.retraction.1","intent":"jira_action","prompt":"Create a Jira bug titled \"orbit 1\". Actually, scrap that.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"retraction","gold":null,"id":"stress.retraction.2","intent":"jira_action","prompt":"Create a Jira bug titled \"orbit 2\". Actually, scrap that.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"retraction","gold":null,"id":"stress.retraction.3","intent":"jira_action","prompt":"Create a Jira bug titled \"orbit 3\". Actually, scrap that.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
+{"family":"retraction","gold":null,"id":"stress.retraction.4","intent":"jira_action","prompt":"Create a Jira bug titled \"orbit 4\". Actually, scrap that.","ref_date":"2028-03-01T07:25:00Z","split":"stress"}
